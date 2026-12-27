@@ -1,3 +1,7 @@
 # Generated shorts, previews, stills, and per-scene build files
 films/out/
 .github/skills/cartoon-shorts/engine/build/
+
+# Local voice references and the Chatterbox virtual environment
+assets/narration_voice/
+chatterbox-env/

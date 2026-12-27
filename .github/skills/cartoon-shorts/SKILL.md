@@ -1,6 +1,6 @@
 ---
 name: cartoon-shorts
-description: Makes animated vertical Shorts (1080x1920, 30 frames a second) in an inked cut-out cartoon style with real 3D sets, camera moves, cars, weather and acting. The user describes a scene in plain words; write the scene as a C++ file and render it to MP4 with the bundled engine. Use when somebody asks for a cartoon Short, an animated scene, a story with cartoon characters, a driving scene, a talking character, or wants to change, retime or re-render one made with this skill.
+description: Makes animated vertical Shorts (1080x1920, 30 frames a second) in an inked cut-out cartoon style with real 3D sets, camera moves, cars, weather and acting. The user describes a scene in plain words; write the scene as a C++ file and render it to MP4 with the bundled engine. Can generate voice-matched narration from text with the local Chatterbox environment and an authorized voice reference. Use when somebody asks for a cartoon Short, an animated scene, a story with cartoon characters, a driving scene, narration, a talking character, or wants to change, retime or re-render one made with this skill.
 ---
 
 # Cartoon Shorts
@@ -33,6 +33,7 @@ You are the director, the animator and the camera. The person tells you what sho
 | `SHORT sheet <scene.cpp>` | contact sheet; `--shot react`, `--every 0.1` for a closer look; also takes a finished `.mp4` |
 | `SHORT shot <scene.cpp> react` | one shot as mp4; `--half` |
 | `SHORT preview <scene.cpp>` / `SHORT film <scene.cpp>` | the whole film, half or full size; `--voice voice.mp3` lays a recording under it |
+| `SHORT narrate <text.txt>` | generate a voice-matched WAV with the local Chatterbox environment |
 
 ## How a scene is built
 
@@ -80,7 +81,9 @@ The order of the lines is the order of the film. For "make it a bit longer", "sw
 
 ## Voice and captions
 
-- With a recording: get its length (`ffprobe`) and its pauses (`ffmpeg -i voice.mp3 -af silencedetect=noise=-35dB:d=0.2 -f null -`), set the shot lengths so that a new picture comes with a new thought, then `SHORT film my_film.cpp --voice voice.mp3`. The film decides the length; the command says when the voice is longer.
+- For generated narration, save the spoken text as UTF-8 in `films/narration.txt`, then run `SHORT narrate films/narration.txt`. It uses `assets/narration_voice/zd3.wav` as the default reference and writes `films/narration.wav`. Use only a voice recording you own or have permission to clone.
+- To add the generated narration, align shot lengths to the spoken text, then run `SHORT preview my_film.cpp --voice films/narration.wav`; use `SHORT film` for full size. The voice is cut off if it is longer than the film, so lengthen the timing file when needed.
+- With a supplied recording instead, get its length (`ffprobe`) and pauses (`ffmpeg -i voice.mp3 -af silencedetect=noise=-35dB:d=0.2 -f null -`), align the shots, then pass it using `--voice`.
 - Captions: `Film f = joinShots({...}); f.captions = {{"I", 0, 0.2}, {"found", 0.2, 0.45}}; return f;` in seconds of the film. One or two words, a new one about three times a second, no gaps. They stand at 70 % of the height: keep faces, hands and anything important out of the band from 62 to 78 %.
 
 ## The look

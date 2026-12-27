@@ -9,6 +9,7 @@ import argparse, concurrent.futures, hashlib, os, platform, re, shutil, subproce
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
+PROJECT = SKILL.parents[2]
 ENGINE = SKILL / "engine"
 TEMPLATES = SKILL / "templates"
 FLAGS = ["-std=c++20", "-O2", "-w"]
@@ -361,6 +362,33 @@ def cmd_new(a):
     print(f'\nFirst look: short.py sheet "{target}"\n')
 
 
+def cmd_narrate(a):
+    text = Path(a.text_file).expanduser().resolve()
+    if not text.is_file():
+        stop(f"There is no narration text file {text}")
+    reference = Path(a.reference).expanduser().resolve() if a.reference else PROJECT / "assets" / "narration_voice" / "zd3.wav"
+    if not reference.is_file():
+        stop(f"There is no voice reference file {reference}")
+    output = Path(a.output).expanduser().resolve() if a.output else text.with_suffix(".wav")
+    if output == reference:
+        stop("The narration output cannot overwrite the voice reference.")
+    env = Path(os.environ.get("CHATTERBOX_ENV", PROJECT / "chatterbox-env")).expanduser().resolve()
+    python = env / ("Scripts/python.exe" if WINDOWS else "bin/python")
+    if not python.is_file():
+        stop(f"Chatterbox Python was not found at {python}. Set CHATTERBOX_ENV to the Chatterbox environment folder.")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    result = run([
+        python, SKILL / "scripts/narrate.py",
+        "--text-file", text,
+        "--reference", reference,
+        "--output", output,
+        "--exaggeration", a.exaggeration,
+    ])
+    if result.returncode:
+        stop("Chatterbox narration failed; see the error above.")
+    print(f"Narration: {output}")
+
+
 def cmd_build(a):
     s = Scene(a.scene)
     print(f"{s.stem} is ready.")
@@ -526,6 +554,7 @@ def main():
     add("check", cmd_check, "look whether everything a film needs is on this computer")
     add("templates", cmd_templates, "list the templates")
     q = add("new", cmd_new, "start a film from a template"); q.add_argument("template"); q.add_argument("name"); q.add_argument("--to", help="folder for the film (default: a new folder with the film's name, here)")
+    q = add("narrate", cmd_narrate, "generate narration with the local Chatterbox voice reference"); q.add_argument("text_file", help="UTF-8 text file containing the narration"); q.add_argument("--reference", help="voice reference WAV (default: assets/narration_voice/zd3.wav)"); q.add_argument("--output", help="output WAV (default: next to the text file)"); q.add_argument("--exaggeration", type=float, default=0.5, help="delivery intensity from 0 to 1 (default: 0.5)")
     q = add("build", cmd_build, "only compile a scene"); q.add_argument("scene")
     q = add("shots", cmd_shots, "list the shots with their place in the film"); q.add_argument("scene")
     q = add("stills", cmd_stills, "render single pictures"); q.add_argument("scene"); q.add_argument("times", help="0,0.5,walk:1.2"); q.add_argument("--full", action="store_true", help="1080 x 1920 instead of half size"); q.add_argument("--cols", type=int, default=5); q.add_argument("--width", type=int, default=360)
@@ -541,7 +570,7 @@ def main():
     if not a.cmd:
         p.print_help()
         return
-    if a.cmd not in ("check", "templates", "new") and not shutil.which("ffmpeg"):
+    if a.cmd not in ("check", "templates", "new", "narrate") and not shutil.which("ffmpeg"):
         stop(f"FFmpeg is missing. Install: {install_hint('ffmpeg')}")
     a.fn(a)
 

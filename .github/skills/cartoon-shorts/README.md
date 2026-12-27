@@ -15,3 +15,15 @@ Generated scenes go in the repository's `films/` directory. The skill's
 `reference/`, `templates/`, and `cookbook/` folders explain the scene API and
 show working examples; `scripts/short.py` drives the bundled renderer in
 `engine/`.
+
+To make a voice-matched narration clip, save the spoken text as UTF-8 in
+`films/narration.txt`, then run:
+
+```powershell
+py .github\skills\cartoon-shorts\scripts\short.py narrate films\narration.txt
+py .github\skills\cartoon-shorts\scripts\short.py preview films\my_film.cpp --voice films\narration.wav
+```
+
+The default voice reference is `assets/narration_voice/zd3.wav`; the local
+Chatterbox environment is `chatterbox-env/`. Only use a reference recording
+with the speaker's permission.

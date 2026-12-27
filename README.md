@@ -17,6 +17,21 @@ uses the bundled C++ renderer to produce 1080 x 1920, 30 fps videos.
 Scenes and timing files belong in `films/`. Rendered files and intermediate
 builds go under `films/out/` and are ignored by Git.
 
+## Voice narration
+
+Put narration text in a UTF-8 file and generate a WAV with the local Chatterbox
+environment. By default, the `zd3.wav` voice reference is used:
+
+```powershell
+py .github\skills\cartoon-shorts\scripts\short.py narrate films\narration.txt
+py .github\skills\cartoon-shorts\scripts\short.py preview films\my_film.cpp --voice films\narration.wav
+```
+
+The generated WAV is saved beside the text file. You can set a different
+reference with `--reference` or a different output with `--output`. The voice
+reference and Chatterbox environment are local-only and excluded from Git.
+Use a recording only when you have permission to clone that speaker's voice.
+
 To run the renderer directly from the repository root:
 
 ```powershell
