@@ -1,0 +1,271 @@
+{
+ "id": "night_baker",
+ "title": "The Burglar Who Fixed Everything",
+ "logline": "Somebody breaks into Gus's bakery every night and repairs things. The trap he sets catches the last person he expected.",
+ "voice": {
+  "exaggeration": 0.55,
+  "tempo": 1.07,
+  "gap": 0.14,
+  "tail": 1.5
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "shots": [
+    {
+     "shot": "creep",
+     "say": "Every night, somebody breaks into Gus's bakery."
+    },
+    {
+     "shot": "nothing",
+     "say": "And nothing is ever stolen."
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "shots": [
+    {
+     "shot": "door",
+     "say": "On Monday, the squeaky front door stops squeaking."
+    }
+   ]
+  },
+  {
+   "id": "oven",
+   "shots": [
+    {
+     "shot": "oven",
+     "say": "On Tuesday, the oven that's been dead for eleven years is baking bread."
+    }
+   ]
+  },
+  {
+   "id": "taxes",
+   "shots": [
+    {
+     "shot": "taxes",
+     "say": "By Thursday, the burglar has done Gus's taxes."
+    }
+   ]
+  },
+  {
+   "id": "police",
+   "shots": [
+    {
+     "shot": "police",
+     "say": "So Gus calls the police."
+    },
+    {
+     "shot": "notes",
+     "say": "The officer checks her notes."
+    },
+    {
+     "shot": "arrest",
+     "say": "Sir, you want me to arrest a handyman?"
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "shots": [
+    {
+     "shot": "flour",
+     "say": "So Gus sets a trap. He covers the floor in flour,"
+    },
+    {
+     "shot": "baguette",
+     "say": "hides a camera in a baguette,"
+    },
+    {
+     "shot": "bed",
+     "say": "and goes upstairs to bed."
+    }
+   ]
+  },
+  {
+   "id": "click",
+   "shots": [
+    {
+     "shot": "click",
+     "say": "At two in the morning, click."
+    }
+   ]
+  },
+  {
+   "id": "prints",
+   "shots": [
+    {
+     "shot": "prints",
+     "say": "At sunrise, there are footprints. Bare ones."
+    },
+    {
+     "shot": "trail",
+     "say": "They go past the register, up the stairs,"
+    },
+    {
+     "shot": "bedroom",
+     "say": "and straight into his own bedroom."
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "gap": 0.75,
+   "shots": [
+    {
+     "shot": "photo",
+     "say": "Then he looks at the photo. It's a man in a nightcap, holding a wrench, fast asleep."
+    },
+    {
+     "shot": "itsgus",
+     "say": "It's Gus."
+    }
+   ]
+  },
+  {
+   "id": "asleep",
+   "shots": [
+    {
+     "shot": "lamp",
+     "say": "He's been sleepwalking. And asleep, he's the best repairman in town."
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "shots": [
+    {
+     "shot": "doctor",
+     "say": "The doctor says she can cure him by Friday."
+    },
+    {
+     "shot": "think",
+     "say": "Gus thinks about it."
+    },
+    {
+     "shot": "monday",
+     "say": "Could we make it Monday?"
+    },
+    {
+     "shot": "roof",
+     "say": "The roof still leaks."
+    }
+   ]
+  }
+ ],
+ "music": {
+  "asset": "audio.sneaky_pizzicato",
+  "gain": -19
+ },
+ "sounds": [
+  {
+   "asset": "audio.door_bell",
+   "shot": "door",
+   "at": 0.3,
+   "gain": -20
+  },
+  {
+   "asset": "audio.door_bell",
+   "shot": "door",
+   "at": 1.9,
+   "gain": -22
+  },
+  {
+   "asset": "audio.oven_whoomp",
+   "shot": "oven",
+   "at": 3.4,
+   "gain": -9
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "taxes",
+   "at": 1.2,
+   "gain": -20
+  },
+  {
+   "asset": "audio.siren_chirp",
+   "shot": "police",
+   "at": 0.1,
+   "gain": -24
+  },
+  {
+   "asset": "audio.flour_pour",
+   "shot": "flour",
+   "at": 1.55,
+   "gain": -21
+  },
+  {
+   "asset": "audio.poof",
+   "shot": "flour",
+   "at": 1.8,
+   "gain": -14
+  },
+  {
+   "asset": "audio.camera_click",
+   "shot": "click",
+   "at": 1.3,
+   "gain": -8
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "trail",
+   "at": 1.4,
+   "gain": -19
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "photo",
+   "at": 1.35,
+   "gain": -14
+  },
+  {
+   "asset": "audio.sting",
+   "shot": "itsgus",
+   "at": 0.2,
+   "gain": -8
+  },
+  {
+   "asset": "audio.metal_clang",
+   "shot": "lamp",
+   "at": 2.72,
+   "gain": -13
+  },
+  {
+   "asset": "audio.lamp_on",
+   "shot": "lamp",
+   "at": 2.8,
+   "gain": -14
+  },
+  {
+   "asset": "audio.hammer_tap",
+   "shot": "roof",
+   "at": 0.275,
+   "gain": -17
+  },
+  {
+   "asset": "audio.hammer_tap",
+   "shot": "roof",
+   "at": 0.8250000000000001,
+   "gain": -17
+  },
+  {
+   "asset": "audio.hammer_tap",
+   "shot": "roof",
+   "at": 1.375,
+   "gain": -17
+  },
+  {
+   "asset": "audio.hammer_tap",
+   "shot": "roof",
+   "at": 1.9250000000000003,
+   "gain": -17
+  },
+  {
+   "asset": "audio.hammer_tap",
+   "shot": "roof",
+   "at": 2.475,
+   "gain": -17
+  }
+ ]
+}

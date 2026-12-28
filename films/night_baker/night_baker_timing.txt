@@ -1,0 +1,23 @@
+# Written by studio.py time from the spoken words. Do not edit: change story.json. night_baker.cpp
+creep        3.0000 1
+nothing      1.7333 1
+door         3.4333 1
+oven         4.7333 1
+taxes        3.0667 1
+police       1.6667 1
+notes        1.6333 1
+arrest       2.7000 1
+flour        3.6000 1
+baguette     1.9333 1
+bed          1.6667 1
+click        1.8000 1
+prints       2.9667 1
+trail        2.2667 1
+bedroom      1.8667 1
+photo        5.0000 1
+itsgus       1.4333 1
+lamp         4.2667 1
+doctor       2.3667 1
+think        1.2000 1
+monday       1.4000 1
+roof         2.6667 1

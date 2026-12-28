@@ -1,0 +1,1081 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "asset_id": "character.gus",
+      "asset_type": "character",
+      "name": "Gus",
+      "description": "Baker. Bald with white tufts, white moustache, mustard cardigan, red bow tie.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/people_cast.cpp",
+      "tags": [
+        "man",
+        "old",
+        "baker",
+        "bald",
+        "moustache",
+        "shopkeeper"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "gus",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "bald, white tufts",
+        "clothes": "mustard cardigan, shirt, red bow tie",
+        "colors": [
+          "#dfa632",
+          "#b8342f"
+        ],
+        "height_scale": 0.94
+      },
+      "hash": "9efa154811c4"
+    },
+    {
+      "asset_id": "character.ivy",
+      "asset_type": "character",
+      "name": "Ivy",
+      "description": "Dark bob, coral coat, mustard scarf, gold earrings.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/people_cast.cpp",
+      "tags": [
+        "woman",
+        "young",
+        "coat",
+        "bob"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "ivy",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "dark violet bob",
+        "clothes": "coral coat, scarf",
+        "colors": [
+          "#e8625a",
+          "#f2b53c"
+        ],
+        "height_scale": 1
+      },
+      "hash": "9efa154811c4"
+    },
+    {
+      "asset_id": "character.leo",
+      "asset_type": "character",
+      "name": "Leo",
+      "description": "Dark curls, cream shirt with navy stripes.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/people_cast.cpp",
+      "tags": [
+        "man",
+        "young",
+        "curls",
+        "stripes"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "leo",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "dark curls",
+        "clothes": "striped shirt",
+        "colors": [
+          "#f3ead8",
+          "#2f4a86"
+        ],
+        "height_scale": 1
+      },
+      "hash": "9efa154811c4"
+    },
+    {
+      "asset_id": "character.max",
+      "asset_type": "character",
+      "name": "Max",
+      "description": "Copper quiff, round glasses, teal zip jacket.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/people_cast.cpp",
+      "tags": [
+        "man",
+        "young",
+        "glasses",
+        "quiff",
+        "jacket"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "max",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "copper quiff",
+        "clothes": "teal jacket",
+        "colors": [
+          "#1fa5a1",
+          "#b4552a"
+        ],
+        "height_scale": 1
+      },
+      "hash": "9efa154811c4"
+    },
+    {
+      "asset_id": "character.gus_night",
+      "asset_type": "character",
+      "name": "Gus in pyjamas",
+      "description": "The same Gus in blue striped pyjamas and a red nightcap. Head and proportions are copied from character.gus.",
+      "file_path": "assets/library/characters/gus_night.h",
+      "tags": [
+        "man",
+        "old",
+        "pyjamas",
+        "nightcap",
+        "sleepwalker",
+        "night"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [
+        "character.gus"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "gus_night",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "bald, white tufts",
+        "clothes": "striped pyjamas, red nightcap",
+        "colors": [
+          "#dfe7f2",
+          "#5b7fb8",
+          "#c0453c"
+        ],
+        "height_scale": 0.94
+      },
+      "hash": "0eac43ad09a0"
+    },
+    {
+      "asset_id": "character.mystery_figure",
+      "asset_type": "character",
+      "name": "Mystery figure",
+      "description": "Plain dark silhouette with a floppy cap: an intruder nobody can recognise yet.",
+      "file_path": "assets/library/characters/gus_night.h",
+      "tags": [
+        "silhouette",
+        "burglar",
+        "shadow",
+        "intruder",
+        "thief",
+        "unknown",
+        "night"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "walk",
+        "sneak"
+      ],
+      "dependencies": [
+        "character.gus"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "mystery_figure",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "none",
+        "clothes": "all dark",
+        "colors": [
+          "#14141f"
+        ],
+        "height_scale": 0.94
+      },
+      "hash": "0eac43ad09a0"
+    },
+    {
+      "asset_id": "character.officer_dot",
+      "asset_type": "character",
+      "name": "Officer Dot",
+      "description": "Town police officer. Auburn bob, navy uniform, peaked cap with a gold badge.",
+      "file_path": "assets/library/characters/officer_dot.h",
+      "tags": [
+        "woman",
+        "police",
+        "officer",
+        "cop",
+        "uniform",
+        "cap",
+        "guard"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [
+        "character.ivy"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "officer_dot",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "auburn bob",
+        "clothes": "navy uniform, peaked cap",
+        "colors": [
+          "#2f4a80",
+          "#8a3f28",
+          "#f0c33c"
+        ],
+        "height_scale": 1
+      },
+      "hash": "fe2ab5cf21ca"
+    },
+    {
+      "asset_id": "character.doctor_fern",
+      "asset_type": "character",
+      "name": "Doctor Fern",
+      "description": "Doctor. Silver curls, round red glasses, white coat, green jumper, stethoscope.",
+      "file_path": "assets/library/characters/doctor_fern.h",
+      "tags": [
+        "woman",
+        "old",
+        "doctor",
+        "nurse",
+        "scientist",
+        "coat",
+        "glasses"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head"
+      ],
+      "dependencies": [
+        "character.leo"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "identity": {
+        "actor_name": "doctor_fern",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses of the engine",
+        "hair": "silver curls",
+        "clothes": "white coat, green jumper",
+        "colors": [
+          "#f2f1ec",
+          "#3f8f6b",
+          "#8a3440"
+        ],
+        "height_scale": 1
+      },
+      "hash": "d49ca6f08fd2"
+    },
+    {
+      "asset_id": "environment.city_street",
+      "asset_type": "environment",
+      "name": "City street",
+      "description": "Long shopping street with bakery, books, square and traffic. Day, night, rain, fog and snow by light and air.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/city.cpp",
+      "tags": [
+        "street",
+        "city",
+        "town",
+        "shops",
+        "exterior",
+        "day",
+        "night"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "hash": "a5468341f0db"
+    },
+    {
+      "asset_id": "environment.bakery_room",
+      "asset_type": "environment",
+      "name": "Bakery interior",
+      "description": "Maple & Rye inside: oven, bread shelves, counter with till, stairs, street door that opens. Day or night, flour on the floor, any time on the clock.",
+      "file_path": "assets/library/environments/bakery_room.h",
+      "tags": [
+        "bakery",
+        "shop",
+        "interior",
+        "room",
+        "counter",
+        "kitchen",
+        "stairs",
+        "day",
+        "night"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.bread",
+        "prop.wall_clock"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4b17afe6eb31"
+    },
+    {
+      "asset_id": "environment.attic_bedroom",
+      "asset_type": "environment",
+      "name": "Attic bedroom",
+      "description": "Small wooden bedroom with bed, window, nightstand, rug and doorway. Day or night, bed made or thrown back; layDown() puts any character to sleep.",
+      "file_path": "assets/library/environments/attic_bedroom.h",
+      "tags": [
+        "bedroom",
+        "bed",
+        "room",
+        "house",
+        "interior",
+        "sleep",
+        "day",
+        "night"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "7bf6188d9dac"
+    },
+    {
+      "asset_id": "environment.doctor_office",
+      "asset_type": "environment",
+      "name": "Doctor office",
+      "description": "Mint surgery with eye chart, cabinet, exam bench, window.",
+      "file_path": "assets/library/environments/doctor_office.h",
+      "tags": [
+        "doctor",
+        "hospital",
+        "office",
+        "clinic",
+        "interior",
+        "room"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "85cd0b9684a2"
+    },
+    {
+      "asset_id": "environment.rooftop_night",
+      "asset_type": "environment",
+      "name": "Rooftop at night",
+      "description": "Flat roof with chimney, water tower, skyline with lit windows, big moon, a patch being repaired.",
+      "file_path": "assets/library/environments/rooftop_night.h",
+      "tags": [
+        "roof",
+        "rooftop",
+        "city",
+        "night",
+        "moon",
+        "exterior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "608765aed8d3"
+    },
+    {
+      "asset_id": "prop.wrench",
+      "asset_type": "prop",
+      "name": "Wrench",
+      "description": "Red and steel spanner, 0.42 m.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "tool",
+        "spanner",
+        "repair"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.toolbox",
+      "asset_type": "prop",
+      "name": "Toolbox",
+      "description": "Red metal toolbox.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "tool",
+        "repair",
+        "box"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.bread",
+      "asset_type": "prop",
+      "name": "Bread",
+      "description": "Baguette, round loaf or bun.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "food",
+        "baguette",
+        "loaf",
+        "bun",
+        "bakery"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.baguette_camera",
+      "asset_type": "prop",
+      "name": "Baguette camera",
+      "description": "A baguette with a spy camera inside and a red blinking light.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "camera",
+        "spy",
+        "hidden",
+        "food",
+        "gadget"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.flour_bag",
+      "asset_type": "prop",
+      "name": "Flour bag",
+      "description": "Paper sack of flour.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "food",
+        "bag",
+        "sack",
+        "bakery"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.paper_stack",
+      "asset_type": "prop",
+      "name": "Paper stack",
+      "description": "Pile of forms with any heading and stamp.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "paper",
+        "documents",
+        "taxes",
+        "office",
+        "bureaucracy"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.notepad",
+      "asset_type": "prop",
+      "name": "Notepad",
+      "description": "Small spiral pad with handwritten notes.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "paper",
+        "notes",
+        "police",
+        "reporter"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.photo_print",
+      "asset_type": "prop",
+      "name": "Instant photo",
+      "description": "Photo print of any character in any pose, with own background.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "photo",
+        "picture",
+        "evidence"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.wall_clock",
+      "asset_type": "prop",
+      "name": "Wall clock",
+      "description": "Round clock that shows any time.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "clock",
+        "time"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "prop.police_car",
+      "asset_type": "prop",
+      "name": "Police car",
+      "description": "White patrol car with flashing light bar.",
+      "file_path": "assets/library/props/props.h",
+      "tags": [
+        "car",
+        "police",
+        "vehicle"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "4d68d1ec7fcc"
+    },
+    {
+      "asset_id": "effect.zzz",
+      "asset_type": "effect",
+      "name": "Sleep letters",
+      "description": "Z letters that rise from a sleeper.",
+      "file_path": "assets/library/effects/effects.h",
+      "tags": [
+        "sleep",
+        "night"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "d2554a188b21"
+    },
+    {
+      "asset_id": "effect.puffs",
+      "asset_type": "effect",
+      "name": "Puffs",
+      "description": "Soft balls of flour, dust, steam or smoke.",
+      "file_path": "assets/library/effects/effects.h",
+      "tags": [
+        "dust",
+        "smoke",
+        "steam",
+        "flour",
+        "cloud"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "d2554a188b21"
+    },
+    {
+      "asset_id": "effect.camera_flash",
+      "asset_type": "effect",
+      "name": "Camera flash",
+      "description": "White flash that dies away in five frames.",
+      "file_path": "assets/library/effects/effects.h",
+      "tags": [
+        "flash",
+        "photo",
+        "light"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "d2554a188b21"
+    },
+    {
+      "asset_id": "effect.footprints",
+      "asset_type": "effect",
+      "name": "Footprints",
+      "description": "Bare footprints along any path, any colour.",
+      "file_path": "assets/library/effects/effects.h",
+      "tags": [
+        "feet",
+        "tracks",
+        "trail"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "d2554a188b21"
+    },
+    {
+      "asset_id": "audio.door_bell",
+      "asset_type": "audio",
+      "name": "Door bell",
+      "description": "Small shop bell.",
+      "file_path": "assets/library/audio/door_bell.wav",
+      "tags": [
+        "sound",
+        "bell",
+        "shop",
+        "ding"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "d58a4a35ced0"
+    },
+    {
+      "asset_id": "audio.camera_click",
+      "asset_type": "audio",
+      "name": "Camera click",
+      "description": "Shutter and flash whine.",
+      "file_path": "assets/library/audio/camera_click.wav",
+      "tags": [
+        "sound",
+        "photo",
+        "shutter"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "c5c03f4352a8"
+    },
+    {
+      "asset_id": "audio.oven_whoomp",
+      "asset_type": "audio",
+      "name": "Oven whoomp",
+      "description": "Fire catches.",
+      "file_path": "assets/library/audio/oven_whoomp.wav",
+      "tags": [
+        "sound",
+        "fire",
+        "ignite"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "e65dafcc8fe0"
+    },
+    {
+      "asset_id": "audio.flour_pour",
+      "asset_type": "audio",
+      "name": "Flour pour",
+      "description": "Powder pouring.",
+      "file_path": "assets/library/audio/flour_pour.wav",
+      "tags": [
+        "sound",
+        "pour",
+        "sand"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "738c12676788"
+    },
+    {
+      "asset_id": "audio.poof",
+      "asset_type": "audio",
+      "name": "Poof",
+      "description": "Soft dust puff.",
+      "file_path": "assets/library/audio/poof.wav",
+      "tags": [
+        "sound",
+        "dust"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "bab5b556865f"
+    },
+    {
+      "asset_id": "audio.siren_chirp",
+      "asset_type": "audio",
+      "name": "Siren chirp",
+      "description": "Short police siren.",
+      "file_path": "assets/library/audio/siren_chirp.wav",
+      "tags": [
+        "sound",
+        "police",
+        "siren"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "376eb23ac7ef"
+    },
+    {
+      "asset_id": "audio.metal_clang",
+      "asset_type": "audio",
+      "name": "Metal clang",
+      "description": "Wrench on a pole.",
+      "file_path": "assets/library/audio/metal_clang.wav",
+      "tags": [
+        "sound",
+        "metal",
+        "hit"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "fdab85fb2582"
+    },
+    {
+      "asset_id": "audio.lamp_on",
+      "asset_type": "audio",
+      "name": "Lamp on",
+      "description": "Lamp flickers on with a hum.",
+      "file_path": "assets/library/audio/lamp_on.wav",
+      "tags": [
+        "sound",
+        "electric",
+        "light"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "7cb39ef352fb"
+    },
+    {
+      "asset_id": "audio.hammer_tap",
+      "asset_type": "audio",
+      "name": "Hammer tap",
+      "description": "Hammer on wood.",
+      "file_path": "assets/library/audio/hammer_tap.wav",
+      "tags": [
+        "sound",
+        "repair",
+        "wood"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "8cfc1b420743"
+    },
+    {
+      "asset_id": "audio.whoosh",
+      "asset_type": "audio",
+      "name": "Whoosh",
+      "description": "Fast camera move.",
+      "file_path": "assets/library/audio/whoosh.wav",
+      "tags": [
+        "sound",
+        "transition"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "06f158e1f39d"
+    },
+    {
+      "asset_id": "audio.sting",
+      "asset_type": "audio",
+      "name": "Sting",
+      "description": "Dark accent for a reveal.",
+      "file_path": "assets/library/audio/sting.wav",
+      "tags": [
+        "sound",
+        "reveal",
+        "shock",
+        "drama"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "8371da92373b"
+    },
+    {
+      "asset_id": "audio.paper_flip",
+      "asset_type": "audio",
+      "name": "Paper flip",
+      "description": "Paper turning over.",
+      "file_path": "assets/library/audio/paper_flip.wav",
+      "tags": [
+        "sound",
+        "paper"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "6c1dcb4fe689"
+    },
+    {
+      "asset_id": "audio.sneaky_pizzicato",
+      "asset_type": "audio",
+      "name": "Sneaky pizzicato",
+      "description": "Tiptoe music, 17 s loop, D minor.",
+      "file_path": "assets/library/audio/sneaky_pizzicato.wav",
+      "tags": [
+        "sound",
+        "music",
+        "loop",
+        "comedy",
+        "mystery"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "night_baker",
+      "reusable": true,
+      "version": 1,
+      "hash": "1802c57d0e03"
+    }
+  ]
+}

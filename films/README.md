@@ -10,6 +10,11 @@ Start a scene from the repository root:
 py .github\skills\cartoon-shorts\scripts\short.py new walker my_film --to films
 ```
 
+A narrated story has its own folder, for example `night_baker/`: `story.json` and
+`storyboard.json` are written by hand, `<name>_timing.txt`, `captions.inc`,
+`subtitles.srt`, `narration.wav`, `asset_manifest.json` and `production_report.md`
+by `studio.py`. The finished film is `night_baker/out/night_baker_final.mp4`.
+
 For narration, create a UTF-8 text file and generate a voice-matched WAV:
 
 ```powershell

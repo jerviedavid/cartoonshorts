@@ -470,24 +470,25 @@ def fingerprint(s, shot, half):
     return h.hexdigest()
 
 
-def render_shot(s, number, shot, half, again=False):
+def render_shot(s, number, shot, half, again=False, hold=False):
     name, t0, t1, speed = shot
     folder = s.out / ("shots_preview" if half else "shots")
     target = folder / f"{number:02d}_{name}.mp4"
     key = folder / ".keys" / f"{name}.txt"
     mark = fingerprint(s, shot, half)
-    if key.exists() and key.read_text().split() == [mark]:
+    if hold or (key.exists() and key.read_text().split() == [mark]):
         old = next((p for p in folder.glob(f"[0-9][0-9]_{name}.mp4")), None)
         if old and not again:
             if old != target:
                 old.replace(target)
-            print(f"  {name:<14} unchanged, kept")
+            print(f"  {name:<14} {'kept as it is' if hold else 'unchanged, kept'}")
             return target
     for p in folder.glob(f"[0-9][0-9]_{name}.mp4"):
         p.unlink()
     took = render(s, target, ["--shot", name] + (["--half"] if half else []))
     key.parent.mkdir(parents=True, exist_ok=True)
     key.write_text(mark)
+    key.with_suffix(".seconds").write_text(f"{took:.1f}")
     print(f"  {name:<14} {t1 - t0:5.2f} s of film, rendered in {took:.0f} s", flush=True)
     return target
 
@@ -516,10 +517,14 @@ def make_film(a, half):
     target = s.out / (s.stem + ("_preview" if half else "") + ".mp4")
     target.parent.mkdir(parents=True, exist_ok=True)
     print(f"{s.stem}: {'half size 540 x 960' if half else 'full size 1080 x 1920'}, 30 frames a second")
+    only = [n.strip() for n in a.only.split(",")] if a.only else None
+    unknown = [n for n in only or [] if n not in [q[0] for q in shots]]
+    if unknown:
+        stop(f"{s.stem} has no shot called {', '.join(unknown)}")
     with scratch() as tmp:
         silent = os.path.join(tmp, "film.mp4")
         folder = s.out / ("shots_preview" if half else "shots")
-        files = [render_shot(s, k + 1, q, half) for k, q in enumerate(shots)]
+        files = [render_shot(s, k + 1, q, half, hold=bool(only) and q[0] not in only) for k, q in enumerate(shots)]
         for p in folder.glob("[0-9][0-9]_*.mp4"):  # shots that are no longer in the film
             if p not in files:
                 p.unlink()
@@ -560,8 +565,8 @@ def main():
     q = add("stills", cmd_stills, "render single pictures"); q.add_argument("scene"); q.add_argument("times", help="0,0.5,walk:1.2"); q.add_argument("--full", action="store_true", help="1080 x 1920 instead of half size"); q.add_argument("--cols", type=int, default=5); q.add_argument("--width", type=int, default=360)
     q = add("sheet", cmd_sheet, "contact sheet of a scene, one shot or a finished mp4"); q.add_argument("scene"); q.add_argument("--shot"); q.add_argument("--every", type=float, help="seconds between two pictures"); q.add_argument("--cols", type=int, default=8); q.add_argument("--width", type=int, default=230)
     q = add("shot", cmd_shot, "render one shot as an mp4"); q.add_argument("scene"); q.add_argument("name"); q.add_argument("--half", action="store_true")
-    q = add("preview", lambda a: make_film(a, True), "render the whole film at half size"); q.add_argument("scene"); q.add_argument("--voice", help="sound file to lay under the film")
-    q = add("film", lambda a: make_film(a, False), "render the whole film at full size, one file per shot plus the joined film"); q.add_argument("scene"); q.add_argument("--voice", help="sound file to lay under the film")
+    q = add("preview", lambda a: make_film(a, True), "render the whole film at half size"); q.add_argument("scene"); q.add_argument("--voice", help="sound file to lay under the film"); q.add_argument("--only", help="shots to render again, with commas; every other shot keeps its last file")
+    q = add("film", lambda a: make_film(a, False), "render the whole film at full size, one file per shot plus the joined film"); q.add_argument("scene"); q.add_argument("--voice", help="sound file to lay under the film"); q.add_argument("--only", help="shots to render again, with commas; every other shot keeps its last file")
     a = p.parse_args()
     if WINDOWS:
         find_fresh_installs()

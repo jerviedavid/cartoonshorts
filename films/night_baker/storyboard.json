@@ -1,0 +1,701 @@
+{
+  "story_id": "night_baker",
+  "scenes": [
+    {
+      "scene_id": "creep",
+      "environment_id": "environment.city_street",
+      "characters": [
+        {
+          "asset_id": "character.mystery_figure",
+          "animation": "walk",
+          "expression": "hidden",
+          "screen_position": "left"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "A dark figure tiptoes along the street to the bakery door.",
+      "transition": "hard_cut",
+      "start": 0.0,
+      "end": 3.0,
+      "narration": "Every night, somebody breaks into Gus's bakery.",
+      "subtitles": [
+        "Every night,",
+        "somebody breaks",
+        "into Gus's",
+        "bakery."
+      ]
+    },
+    {
+      "scene_id": "nothing",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "shrug",
+          "expression": "surprised",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "creep_in"
+      },
+      "action": "Gus checks the full till and shrugs.",
+      "transition": "hard_cut",
+      "start": 3.0,
+      "end": 4.733,
+      "narration": "And nothing is ever stolen.",
+      "subtitles": [
+        "And nothing",
+        "is ever",
+        "stolen."
+      ]
+    },
+    {
+      "scene_id": "door",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "look_around",
+          "expression": "suspicious to surprised",
+          "screen_position": "left"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "creep_in"
+      },
+      "action": "Gus swings the door, listens for the squeak, there is none.",
+      "transition": "hard_cut",
+      "start": 4.733,
+      "end": 8.167,
+      "narration": "On Monday, the squeaky front door stops squeaking.",
+      "subtitles": [
+        "On Monday,",
+        "the squeaky",
+        "front door",
+        "stops",
+        "squeaking."
+      ]
+    },
+    {
+      "scene_id": "oven",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "react",
+          "expression": "tired to shock",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "fast_push_in"
+      },
+      "action": "The dead oven roars to life, its sign drops.",
+      "transition": "hard_cut",
+      "start": 8.167,
+      "end": 12.9,
+      "narration": "On Tuesday, the oven that's been dead for eleven years is baking bread.",
+      "subtitles": [
+        "On Tuesday,",
+        "the oven",
+        "that's been",
+        "dead for",
+        "eleven years",
+        "is baking",
+        "bread."
+      ]
+    },
+    {
+      "scene_id": "taxes",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "react",
+          "expression": "dazed to shock",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.paper_stack"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "tilt_up"
+      },
+      "action": "From the finished tax papers up to a stunned Gus.",
+      "transition": "hard_cut",
+      "start": 12.9,
+      "end": 15.967,
+      "narration": "By Thursday, the burglar has done Gus's taxes.",
+      "subtitles": [
+        "By Thursday,",
+        "the burglar",
+        "has done",
+        "Gus's taxes."
+      ]
+    },
+    {
+      "scene_id": "police",
+      "environment_id": "environment.city_street",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "wave",
+          "expression": "worried",
+          "screen_position": "left"
+        }
+      ],
+      "props": [
+        "prop.police_car"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "wide",
+        "movement": "creep_in"
+      },
+      "action": "A police car brakes in front of the shop.",
+      "transition": "hard_cut",
+      "start": 15.967,
+      "end": 17.633,
+      "narration": "So Gus calls the police.",
+      "subtitles": [
+        "So Gus",
+        "calls the",
+        "police."
+      ]
+    },
+    {
+      "scene_id": "notes",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.officer_dot",
+          "animation": "idle",
+          "expression": "stern to suspicious",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.notepad"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium_close",
+        "movement": "creep_in"
+      },
+      "action": "Officer Dot reads her notes and doubts them.",
+      "transition": "hard_cut",
+      "start": 17.633,
+      "end": 19.267,
+      "narration": "The officer checks her notes.",
+      "subtitles": [
+        "The officer",
+        "checks her",
+        "notes."
+      ]
+    },
+    {
+      "scene_id": "arrest",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.officer_dot",
+          "animation": "talk",
+          "expression": "deadpan",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.gus",
+          "animation": "react",
+          "expression": "hopeful to nervous",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "two_shot",
+        "movement": "creep_in"
+      },
+      "action": "Dot asks, Gus nods, then notices how it sounds.",
+      "transition": "hard_cut",
+      "start": 19.267,
+      "end": 21.967,
+      "narration": "Sir, you want me to arrest a handyman?",
+      "subtitles": [
+        "Sir,",
+        "you want",
+        "me to",
+        "arrest a",
+        "handyman?"
+      ]
+    },
+    {
+      "scene_id": "flour",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "pour",
+          "expression": "mean to laugh",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.flour_bag"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "pull_back_up"
+      },
+      "action": "Gus empties a bag of flour over the whole floor.",
+      "transition": "hard_cut",
+      "start": 21.967,
+      "end": 25.567,
+      "narration": "So Gus sets a trap. He covers the floor in flour,",
+      "subtitles": [
+        "So Gus",
+        "sets a",
+        "trap.",
+        "He covers",
+        "the floor",
+        "in flour,"
+      ]
+    },
+    {
+      "scene_id": "baguette",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "place",
+          "expression": "smug to wink",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.baguette_camera"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "creep_in"
+      },
+      "action": "He turns the spy baguette to the lens and winks.",
+      "transition": "hard_cut",
+      "start": 25.567,
+      "end": 27.5,
+      "narration": "hides a camera in a baguette,",
+      "subtitles": [
+        "hides a",
+        "camera in",
+        "a baguette,"
+      ]
+    },
+    {
+      "scene_id": "bed",
+      "environment_id": "environment.attic_bedroom",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "asleep",
+          "expression": "asleep",
+          "screen_position": "left"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.zzz"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "creep_in"
+      },
+      "action": "Gus sleeps. A nightcap hangs on the bedpost.",
+      "transition": "hard_cut",
+      "start": 27.5,
+      "end": 29.167,
+      "narration": "and goes upstairs to bed.",
+      "subtitles": [
+        "and goes",
+        "upstairs to",
+        "bed."
+      ]
+    },
+    {
+      "scene_id": "click",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.mystery_figure",
+          "animation": "walk",
+          "expression": "hidden",
+          "screen_position": "left"
+        }
+      ],
+      "props": [
+        "prop.baguette_camera"
+      ],
+      "effects": [
+        "effect.camera_flash"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "creep_in"
+      },
+      "action": "Two o clock: the figure crosses the flour, the camera flashes.",
+      "transition": "flash_cut",
+      "start": 29.167,
+      "end": 30.967,
+      "narration": "At two in the morning, click.",
+      "subtitles": [
+        "At two",
+        "in the",
+        "morning,",
+        "click."
+      ]
+    },
+    {
+      "scene_id": "prints",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "duck",
+          "expression": "spot to nervous",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.footprints"
+      ],
+      "camera": {
+        "shot": "close_up",
+        "movement": "track_right"
+      },
+      "action": "Along the footprints to Gus.",
+      "transition": "hard_cut",
+      "start": 30.967,
+      "end": 33.933,
+      "narration": "At sunrise, there are footprints. Bare ones.",
+      "subtitles": [
+        "At sunrise,",
+        "there are",
+        "footprints.",
+        "Bare ones."
+      ]
+    },
+    {
+      "scene_id": "trail",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "walk",
+          "expression": "suspicious",
+          "screen_position": "left"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.footprints"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "fly_up_stairs"
+      },
+      "action": "The camera follows the prints past the till and up the stairs.",
+      "transition": "hard_cut",
+      "start": 33.933,
+      "end": 36.2,
+      "narration": "They go past the register, up the stairs,",
+      "subtitles": [
+        "They go",
+        "past the",
+        "register,",
+        "up the",
+        "stairs,"
+      ]
+    },
+    {
+      "scene_id": "bedroom",
+      "environment_id": "environment.attic_bedroom",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "walk",
+          "expression": "shock",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.footprints"
+      ],
+      "camera": {
+        "shot": "high_wide",
+        "movement": "creep_in"
+      },
+      "action": "The white prints end at his own empty bed.",
+      "transition": "hard_cut",
+      "start": 36.2,
+      "end": 38.067,
+      "narration": "and straight into his own bedroom.",
+      "subtitles": [
+        "and straight",
+        "into his",
+        "own bedroom."
+      ]
+    },
+    {
+      "scene_id": "photo",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "hold",
+          "expression": "suspicious",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.photo_print"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "push_in"
+      },
+      "action": "The instant photo turns round and develops from below, the face last.",
+      "transition": "hard_cut",
+      "start": 38.067,
+      "end": 43.067,
+      "narration": "Then he looks at the photo. It's a man in a nightcap, holding a wrench, fast asleep.",
+      "subtitles": [
+        "Then he",
+        "looks at",
+        "the photo.",
+        "It's a",
+        "man in",
+        "a nightcap,",
+        "holding a",
+        "wrench,",
+        "fast asleep."
+      ]
+    },
+    {
+      "scene_id": "itsgus",
+      "environment_id": "environment.bakery_room",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "scared",
+          "expression": "terror",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "snap_push_in"
+      },
+      "action": "He recognises himself.",
+      "transition": "hard_cut",
+      "start": 43.067,
+      "end": 44.5,
+      "narration": "It's Gus.",
+      "subtitles": [
+        "It's Gus."
+      ]
+    },
+    {
+      "scene_id": "lamp",
+      "environment_id": "environment.city_street",
+      "characters": [
+        {
+          "asset_id": "character.gus_night",
+          "animation": "repair",
+          "expression": "asleep",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.wrench"
+      ],
+      "effects": [
+        "effect.zzz"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "pull_back_up"
+      },
+      "action": "Asleep, he knocks once on a dead street lamp and the whole street lights up.",
+      "transition": "hard_cut",
+      "start": 44.5,
+      "end": 48.767,
+      "narration": "He's been sleepwalking. And asleep, he's the best repairman in town.",
+      "subtitles": [
+        "He's been",
+        "sleepwalking.",
+        "And asleep,",
+        "he's the",
+        "best repairman",
+        "in town."
+      ]
+    },
+    {
+      "scene_id": "doctor",
+      "environment_id": "environment.doctor_office",
+      "characters": [
+        {
+          "asset_id": "character.doctor_fern",
+          "animation": "talk",
+          "expression": "cheerful",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.gus",
+          "animation": "idle",
+          "expression": "tired to spot",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "two_shot",
+        "movement": "creep_in"
+      },
+      "action": "Doctor Fern promises a cure.",
+      "transition": "hard_cut",
+      "start": 48.767,
+      "end": 51.133,
+      "narration": "The doctor says she can cure him by Friday.",
+      "subtitles": [
+        "The doctor",
+        "says she",
+        "can cure",
+        "him by",
+        "Friday."
+      ]
+    },
+    {
+      "scene_id": "think",
+      "environment_id": "environment.doctor_office",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "think",
+          "expression": "suspicious",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "creep_in"
+      },
+      "action": "Gus calculates.",
+      "transition": "hard_cut",
+      "start": 51.133,
+      "end": 52.333,
+      "narration": "Gus thinks about it.",
+      "subtitles": [
+        "Gus thinks",
+        "about it."
+      ]
+    },
+    {
+      "scene_id": "monday",
+      "environment_id": "environment.doctor_office",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "talk",
+          "expression": "grin",
+          "screen_position": "right"
+        },
+        {
+          "asset_id": "character.doctor_fern",
+          "animation": "react",
+          "expression": "surprised",
+          "screen_position": "left"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "two_shot",
+        "movement": "creep_in"
+      },
+      "action": "He asks for a few more nights.",
+      "transition": "hard_cut",
+      "start": 52.333,
+      "end": 53.733,
+      "narration": "Could we make it Monday?",
+      "subtitles": [
+        "Could we",
+        "make it",
+        "Monday?"
+      ]
+    },
+    {
+      "scene_id": "roof",
+      "environment_id": "environment.rooftop_night",
+      "characters": [
+        {
+          "asset_id": "character.gus_night",
+          "animation": "repair",
+          "expression": "asleep",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.wrench",
+        "prop.toolbox"
+      ],
+      "effects": [
+        "effect.zzz"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "pull_back_up"
+      },
+      "action": "Under the moon he mends the roof, fast asleep.",
+      "transition": "hard_cut",
+      "start": 53.733,
+      "end": 56.4,
+      "narration": "The roof still leaks.",
+      "subtitles": [
+        "The roof",
+        "still leaks."
+      ]
+    }
+  ],
+  "duration": 56.4
+}

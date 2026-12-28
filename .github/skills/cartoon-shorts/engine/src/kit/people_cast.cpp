@@ -113,8 +113,8 @@ void drawHat(Canvas& c, double yaw, const Light& L, double tumble) {
 }
 
 // ------------------------------------------------------------------ the cast
-static const std::map<std::string, Cast>& cast() {
-  static const std::map<std::string, Cast> lib = [] {
+static std::map<std::string, Cast>& cast() {
+  static std::map<std::string, Cast> lib = [] {
     std::map<std::string, Cast> m; auto add = [&](Cast c) { m[c.name] = std::move(c); };
     { Cast c; c.name = "max"; c.body = {.wt = 56, .wm = 62, .wb = 65, .h = 182, .col = "#1fa5a1"}; c.hair = quiff(); c.glasses.on = true; c.eyeX = 34; c.eyeY = 4; c.eyeS = 1.12; c.browY = -14; c.mouthY = 8; c.legs = 256; c.cut = {{{1.9, -12}, {1.9, 30}, {1.4, 12}, {1.7, -20}, {0.9, 9}}}; c.outfit = tealJacket; add(c); }
     { Cast c; c.name = "ivy"; c.body = {.wt = 48, .wm = 62, .wb = 76, .h = 236, .cr = 0.8, .ch = 0.08, .col = "#e8625a"}; c.hair = bob(); c.legs = 210; c.outfit = coralCoat; c.extra = earrings; c.eyeY = 2; c.browTop = -33; add(c); }
@@ -125,5 +125,6 @@ static const std::map<std::string, Cast>& cast() {
   return lib;
 }
 const Cast& castOf(const std::string& name) { auto it = cast().find(name); if (it != cast().end()) return it->second; std::string s; for (auto& q : cast()) s += (s.empty() ? "" : ", ") + q.first; throw std::runtime_error("nobody called '" + name + "'. Have: " + s); }
+bool addCast(Cast c) { std::string n = c.name; if (!cast().emplace(n, std::move(c)).second) throw std::runtime_error("there is already somebody called '" + n + "'"); return true; }
 std::vector<std::string> castNames() { std::vector<std::string> r; for (auto& q : cast()) r.push_back(q.first); return r; }
 }  // namespace rk::people

@@ -1,0 +1,370 @@
+{
+  "story_id": "night_baker",
+  "assets": [
+    {
+      "asset_id": "audio.camera_click",
+      "version": 1,
+      "hash": "c5c03f4352a8",
+      "status": "new",
+      "used_in": [
+        "click"
+      ]
+    },
+    {
+      "asset_id": "audio.door_bell",
+      "version": 1,
+      "hash": "d58a4a35ced0",
+      "status": "new",
+      "used_in": [
+        "door",
+        "door"
+      ]
+    },
+    {
+      "asset_id": "audio.flour_pour",
+      "version": 1,
+      "hash": "738c12676788",
+      "status": "new",
+      "used_in": [
+        "flour"
+      ]
+    },
+    {
+      "asset_id": "audio.hammer_tap",
+      "version": 1,
+      "hash": "8cfc1b420743",
+      "status": "new",
+      "used_in": [
+        "roof",
+        "roof",
+        "roof",
+        "roof",
+        "roof"
+      ]
+    },
+    {
+      "asset_id": "audio.lamp_on",
+      "version": 1,
+      "hash": "7cb39ef352fb",
+      "status": "new",
+      "used_in": [
+        "lamp"
+      ]
+    },
+    {
+      "asset_id": "audio.metal_clang",
+      "version": 1,
+      "hash": "fdab85fb2582",
+      "status": "new",
+      "used_in": [
+        "lamp"
+      ]
+    },
+    {
+      "asset_id": "audio.oven_whoomp",
+      "version": 1,
+      "hash": "e65dafcc8fe0",
+      "status": "new",
+      "used_in": [
+        "oven"
+      ]
+    },
+    {
+      "asset_id": "audio.paper_flip",
+      "version": 1,
+      "hash": "6c1dcb4fe689",
+      "status": "new",
+      "used_in": [
+        "photo"
+      ]
+    },
+    {
+      "asset_id": "audio.poof",
+      "version": 1,
+      "hash": "bab5b556865f",
+      "status": "new",
+      "used_in": [
+        "flour"
+      ]
+    },
+    {
+      "asset_id": "audio.siren_chirp",
+      "version": 1,
+      "hash": "376eb23ac7ef",
+      "status": "new",
+      "used_in": [
+        "police"
+      ]
+    },
+    {
+      "asset_id": "audio.sneaky_pizzicato",
+      "version": 1,
+      "hash": "1802c57d0e03",
+      "status": "new",
+      "used_in": [
+        "all"
+      ]
+    },
+    {
+      "asset_id": "audio.sting",
+      "version": 1,
+      "hash": "8371da92373b",
+      "status": "new",
+      "used_in": [
+        "itsgus"
+      ]
+    },
+    {
+      "asset_id": "audio.whoosh",
+      "version": 1,
+      "hash": "06f158e1f39d",
+      "status": "new",
+      "used_in": [
+        "taxes",
+        "trail"
+      ]
+    },
+    {
+      "asset_id": "character.doctor_fern",
+      "version": 1,
+      "hash": "d49ca6f08fd2",
+      "status": "new",
+      "used_in": [
+        "doctor",
+        "monday"
+      ]
+    },
+    {
+      "asset_id": "character.gus",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused",
+      "used_in": [
+        "nothing",
+        "door",
+        "oven",
+        "taxes",
+        "police",
+        "arrest",
+        "flour",
+        "baguette",
+        "bed",
+        "prints",
+        "trail",
+        "bedroom",
+        "photo",
+        "itsgus",
+        "doctor",
+        "think",
+        "monday"
+      ]
+    },
+    {
+      "asset_id": "character.gus_night",
+      "version": 1,
+      "hash": "0eac43ad09a0",
+      "status": "new",
+      "used_in": [
+        "lamp",
+        "roof"
+      ]
+    },
+    {
+      "asset_id": "character.mystery_figure",
+      "version": 1,
+      "hash": "0eac43ad09a0",
+      "status": "new",
+      "used_in": [
+        "creep",
+        "click"
+      ]
+    },
+    {
+      "asset_id": "character.officer_dot",
+      "version": 1,
+      "hash": "fe2ab5cf21ca",
+      "status": "new",
+      "used_in": [
+        "notes",
+        "arrest"
+      ]
+    },
+    {
+      "asset_id": "effect.camera_flash",
+      "version": 1,
+      "hash": "d2554a188b21",
+      "status": "new",
+      "used_in": [
+        "click"
+      ]
+    },
+    {
+      "asset_id": "effect.footprints",
+      "version": 1,
+      "hash": "d2554a188b21",
+      "status": "new",
+      "used_in": [
+        "prints",
+        "trail",
+        "bedroom"
+      ]
+    },
+    {
+      "asset_id": "effect.puffs",
+      "version": 1,
+      "hash": "d2554a188b21",
+      "status": "new",
+      "used_in": [
+        "oven",
+        "flour"
+      ]
+    },
+    {
+      "asset_id": "effect.zzz",
+      "version": 1,
+      "hash": "d2554a188b21",
+      "status": "new",
+      "used_in": [
+        "bed",
+        "lamp",
+        "roof"
+      ]
+    },
+    {
+      "asset_id": "environment.attic_bedroom",
+      "version": 1,
+      "hash": "7bf6188d9dac",
+      "status": "new",
+      "used_in": [
+        "bed",
+        "bedroom"
+      ]
+    },
+    {
+      "asset_id": "environment.bakery_room",
+      "version": 1,
+      "hash": "4b17afe6eb31",
+      "status": "new",
+      "used_in": [
+        "nothing",
+        "door",
+        "oven",
+        "taxes",
+        "notes",
+        "arrest",
+        "flour",
+        "baguette",
+        "click",
+        "prints",
+        "trail",
+        "photo",
+        "itsgus"
+      ]
+    },
+    {
+      "asset_id": "environment.city_street",
+      "version": 1,
+      "hash": "a5468341f0db",
+      "status": "reused",
+      "used_in": [
+        "creep",
+        "police",
+        "lamp"
+      ]
+    },
+    {
+      "asset_id": "environment.doctor_office",
+      "version": 1,
+      "hash": "85cd0b9684a2",
+      "status": "new",
+      "used_in": [
+        "doctor",
+        "think",
+        "monday"
+      ]
+    },
+    {
+      "asset_id": "environment.rooftop_night",
+      "version": 1,
+      "hash": "608765aed8d3",
+      "status": "new",
+      "used_in": [
+        "roof"
+      ]
+    },
+    {
+      "asset_id": "prop.baguette_camera",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "baguette",
+        "click"
+      ]
+    },
+    {
+      "asset_id": "prop.flour_bag",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "flour"
+      ]
+    },
+    {
+      "asset_id": "prop.notepad",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "notes"
+      ]
+    },
+    {
+      "asset_id": "prop.paper_stack",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "taxes"
+      ]
+    },
+    {
+      "asset_id": "prop.photo_print",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "photo"
+      ]
+    },
+    {
+      "asset_id": "prop.police_car",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "police"
+      ]
+    },
+    {
+      "asset_id": "prop.toolbox",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "roof"
+      ]
+    },
+    {
+      "asset_id": "prop.wrench",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "new",
+      "used_in": [
+        "lamp",
+        "roof"
+      ]
+    }
+  ]
+}

@@ -32,6 +32,22 @@ reference with `--reference` or a different output with `--output`. The voice
 reference and Chatterbox environment are local-only and excluded from Git.
 Use a recording only when you have permission to clone that speaker's voice.
 
+## Narrated stories and the asset library
+
+`films/night_baker/` is a complete 56-second story. Reusable characters, places,
+props, effects and sounds live in `assets/library/` and are listed in
+`assets/library/asset_manifest.json`. `studio.py` searches the library, speaks the
+narration, cuts the film on the spoken words and mixes and checks the result:
+
+```powershell
+$env:CHATTERBOX_ENV = "C:\path\to\chatterbox-env"
+$env:CARTOON_VOICE = "C:\path\to\voice.wav"
+py .github\skills\cartoon-shorts\scripts\studio.py find bakery
+py .github\skills\cartoon-shorts\scripts\studio.py voice films\night_baker
+py .github\skills\cartoon-shorts\scripts\short.py film films\night_baker\night_baker.cpp
+py .github\skills\cartoon-shorts\scripts\studio.py finish films\night_baker
+```
+
 To run the renderer directly from the repository root:
 
 ```powershell

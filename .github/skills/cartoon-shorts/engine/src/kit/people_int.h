@@ -85,6 +85,7 @@ struct Cast {
   HeadCut cut;
 };
 const Cast& castOf(const std::string& name);
+bool addCast(Cast c);                                              // a character from outside the engine (assets/library/characters): from then on every Actor can use the name. A taken name is an error, so nobody changes looks by accident
 std::vector<std::string> castNames();
 
 // ------------------------------------------------------------------ poses

@@ -35,6 +35,19 @@ You are the director, the animator and the camera. The person tells you what sho
 | `SHORT preview <scene.cpp>` / `SHORT film <scene.cpp>` | the whole film, half or full size; `--voice voice.mp3` lays a recording under it |
 | `SHORT narrate <text.txt>` | generate a voice-matched WAV with the local Chatterbox environment |
 
+## Stories with narration: reuse first
+
+`STUDIO` means `python "<folder of this SKILL.md>/scripts/studio.py"`. It needs no AI calls. A story is a folder `films/<id>/`; `films/night_baker/` is a finished example to copy from.
+
+1. `STUDIO find <words> [--type character|environment|prop|effect|audio]` before you make anything. The library is `assets/library/`, its index `asset_manifest.json`. Use what is there, or extend it; only build what is missing.
+2. Write `story.json`: lines to speak, each split into shots with the words said over them.
+3. `STUDIO voice films/<id>` speaks only the lines that changed, then cuts the film on the words: `narration.wav`, `<id>_timing.txt`, `captions.inc`, `subtitles.srt`. It prints the second of every word inside its shot: put the keys of the acting on those. `STUDIO time` does the same without speaking. Set `CHATTERBOX_ENV` and `CARTOON_VOICE` if they are not in the project.
+4. Write `storyboard.json` (who, where, props, camera, action per shot, by asset id) and `<id>.cpp`. Include library parts by path: `#include "../../assets/library/environments/bakery_room.h"`, `using namespace lib;`. Captions: `f.captions = {` + `#include "captions.inc"` + `};`.
+5. Stills, preview and film as above. To change one shot: `SHORT film <scene.cpp> --only lamp` keeps every other shot file.
+6. `STUDIO finish films/<id>` mixes voice, sounds and music, checks size, length, black and frozen frames and loudness, and writes `out/<id>_final.mp4`, a contact sheet, `asset_manifest.json` and `production_report.md`.
+
+New parts go into the library, not into the scene: a header in `characters/`, `environments/`, `props/` or `effects/`, and one entry in the manifest; then `STUDIO library`. A new person is a `Cast` handed to `addCast()` (`kit/people_int.h`, example `characters/officer_dot.h`). Copy an existing `Cast` for the same person in other clothes, as `gus_night.h` does, so the face stays the same.
+
 ## How a scene is built
 
 ```cpp
@@ -64,7 +77,7 @@ RK_SCENE(my_film) { return joinShots({{"react", 2.5, reactShot}}); }   // name o
 - Names of faces, poses, looks, places and people: `reference/names.md`, with pictures in `reference/faces.jpg`, `poses.jpg`, `cast.jpg`. Look at the pictures when you choose.
 - Functions: `reference/api.md`. Fields of a struct: the header it names, in `engine/src/`. Do not guess a field; the headers are short.
 - Working examples for talk, two people, a story in fog, rain at night, a landscape, a room, a flash, a shockwave, camera moves: `reference/cookbook.md`, picture `reference/cookbook.jpg`. Finished films: `films/`.
-- Never change files in `engine/`. A new prop or a new place belongs into the scene file (or into `my_film_props.cpp` next to it: every file that starts with the film's name is built with it).
+- Never change files in `engine/`. A new prop or a new place that another story could use belongs into `assets/library/`, anything else into the scene file (or into `my_film_props.cpp` next to it: every file that starts with the film's name is built with it).
 
 ## Changing the length without touching the scene
 
