@@ -1,0 +1,469 @@
+{
+  "story_id": "trump_xi_trade_war",
+  "assets": [
+    {
+      "asset_id": "audio.camera_click",
+      "version": 1,
+      "hash": "c5c03f4352a8",
+      "status": "reused from library",
+      "used_in": [
+        "truce",
+        "truce",
+        "truce"
+      ]
+    },
+    {
+      "asset_id": "audio.impact_boom",
+      "version": 1,
+      "hash": "39fe826350d4",
+      "status": "new reusable",
+      "used_in": [
+        "trump_hook",
+        "faceoff",
+        "tariff",
+        "map",
+        "stepback",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "audio.metal_clang",
+      "version": 1,
+      "hash": "fdab85fb2582",
+      "status": "reused from library",
+      "used_in": [
+        "tariff",
+        "minerals",
+        "chips"
+      ]
+    },
+    {
+      "asset_id": "audio.paper_flip",
+      "version": 1,
+      "hash": "6c1dcb4fe689",
+      "status": "reused from library",
+      "used_in": [
+        "damage",
+        "calendar",
+        "calendar",
+        "calendar",
+        "calendar",
+        "calendar",
+        "calendar",
+        "calendar"
+      ]
+    },
+    {
+      "asset_id": "audio.ship_horn",
+      "version": 1,
+      "hash": "343a4f6849f4",
+      "status": "new reusable",
+      "used_in": [
+        "port"
+      ]
+    },
+    {
+      "asset_id": "audio.stamp_thud",
+      "version": 1,
+      "hash": "54b5bfc98bf5",
+      "status": "new reusable",
+      "used_in": [
+        "office",
+        "calendar"
+      ]
+    },
+    {
+      "asset_id": "audio.tense_pulse",
+      "version": 1,
+      "hash": "b7949e2efa4f",
+      "status": "new reusable",
+      "used_in": [
+        "all"
+      ]
+    },
+    {
+      "asset_id": "audio.whoosh",
+      "version": 1,
+      "hash": "06f158e1f39d",
+      "status": "reused from library",
+      "used_in": [
+        "xi_hook",
+        "faceoff",
+        "uses",
+        "uses",
+        "uses"
+      ]
+    },
+    {
+      "asset_id": "character.leo",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused from library",
+      "used_in": [
+        "factory"
+      ]
+    },
+    {
+      "asset_id": "character.max",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused from library",
+      "used_in": [
+        "farm"
+      ]
+    },
+    {
+      "asset_id": "character.trump_2026",
+      "version": 1,
+      "hash": "856c8314e2ea",
+      "status": "new reusable",
+      "used_in": [
+        "trump_hook",
+        "faceoff",
+        "office",
+        "meeting",
+        "pauses",
+        "damage",
+        "truce",
+        "notpeace",
+        "chips",
+        "stepback",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "character.xi_jinping_2026",
+      "version": 1,
+      "hash": "9a1489957b8d",
+      "status": "new reusable",
+      "used_in": [
+        "xi_hook",
+        "faceoff",
+        "hall",
+        "meeting",
+        "pauses",
+        "damage",
+        "truce",
+        "notpeace",
+        "chips",
+        "stepback",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "effect.camera_flash",
+      "version": 1,
+      "hash": "6a4e2b3cea19",
+      "status": "reused from library",
+      "used_in": [
+        "truce"
+      ]
+    },
+    {
+      "asset_id": "effect.puffs",
+      "version": 1,
+      "hash": "6a4e2b3cea19",
+      "status": "reused from library",
+      "used_in": [
+        "office",
+        "tariff",
+        "minerals",
+        "port"
+      ]
+    },
+    {
+      "asset_id": "effect.screen_label",
+      "version": 1,
+      "hash": "6a4e2b3cea19",
+      "status": "new reusable",
+      "used_in": [
+        "office",
+        "meeting",
+        "pauses",
+        "damage",
+        "truce",
+        "notpeace",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "effect.trade_route",
+      "version": 1,
+      "hash": "e3e73baa17fb",
+      "status": "new reusable",
+      "used_in": [
+        "map",
+        "channels",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "environment.chinese_government_hall",
+      "version": 1,
+      "hash": "6acf3c8cdcd3",
+      "status": "new reusable",
+      "used_in": [
+        "hall"
+      ]
+    },
+    {
+      "asset_id": "environment.global_trade_map",
+      "version": 1,
+      "hash": "e3e73baa17fb",
+      "status": "new reusable",
+      "used_in": [
+        "trump_hook",
+        "xi_hook",
+        "faceoff",
+        "map",
+        "channels",
+        "calendar",
+        "stepback",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "environment.global_trade_port",
+      "version": 1,
+      "hash": "8a96f08a912c",
+      "status": "new reusable",
+      "used_in": [
+        "tariff",
+        "port"
+      ]
+    },
+    {
+      "asset_id": "environment.industrial_factory",
+      "version": 1,
+      "hash": "4b25dfda7352",
+      "status": "new reusable",
+      "used_in": [
+        "uses",
+        "factory"
+      ]
+    },
+    {
+      "asset_id": "environment.neutral_meeting_room",
+      "version": 1,
+      "hash": "bb1d116bd8fa",
+      "status": "new reusable",
+      "used_in": [
+        "meeting",
+        "pauses",
+        "damage",
+        "truce",
+        "notpeace"
+      ]
+    },
+    {
+      "asset_id": "environment.rare_earth_mine",
+      "version": 1,
+      "hash": "33f480657072",
+      "status": "new reusable",
+      "used_in": [
+        "minerals"
+      ]
+    },
+    {
+      "asset_id": "environment.semiconductor_factory",
+      "version": 1,
+      "hash": "63e24d8a5fd7",
+      "status": "new reusable",
+      "used_in": [
+        "chips"
+      ]
+    },
+    {
+      "asset_id": "environment.soybean_farm",
+      "version": 1,
+      "hash": "80561035a8ae",
+      "status": "new reusable",
+      "used_in": [
+        "farm"
+      ]
+    },
+    {
+      "asset_id": "environment.us_presidential_office",
+      "version": 1,
+      "hash": "32b4c2230c94",
+      "status": "new reusable",
+      "used_in": [
+        "office"
+      ]
+    },
+    {
+      "asset_id": "prop.boom_barrier",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "minerals",
+        "port"
+      ]
+    },
+    {
+      "asset_id": "prop.cargo_ship",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "port"
+      ]
+    },
+    {
+      "asset_id": "prop.china_flag",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "hall",
+        "meeting",
+        "truce",
+        "calendar"
+      ]
+    },
+    {
+      "asset_id": "prop.city_car",
+      "version": 1,
+      "hash": "9317a336d4c3",
+      "status": "reused from library",
+      "used_in": [
+        "uses"
+      ]
+    },
+    {
+      "asset_id": "prop.microchip",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "uses",
+        "chips"
+      ]
+    },
+    {
+      "asset_id": "prop.paper_stack",
+      "version": 1,
+      "hash": "4d68d1ec7fcc",
+      "status": "reused from library",
+      "used_in": [
+        "office",
+        "notpeace"
+      ]
+    },
+    {
+      "asset_id": "prop.rare_earth_minerals",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "xi_hook",
+        "minerals",
+        "uses"
+      ]
+    },
+    {
+      "asset_id": "prop.semiconductor_wafer",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "chips"
+      ]
+    },
+    {
+      "asset_id": "prop.shipping_container",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "trump_hook",
+        "xi_hook",
+        "faceoff",
+        "tariff",
+        "port",
+        "stepback",
+        "pause"
+      ]
+    },
+    {
+      "asset_id": "prop.smartphone",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "uses"
+      ]
+    },
+    {
+      "asset_id": "prop.soybean_sack",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "farm"
+      ]
+    },
+    {
+      "asset_id": "prop.tariff_tag",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "trump_hook",
+        "tariff"
+      ]
+    },
+    {
+      "asset_id": "prop.trade_agreement",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "pauses",
+        "damage",
+        "truce"
+      ]
+    },
+    {
+      "asset_id": "prop.traffic_van",
+      "version": 1,
+      "hash": "9317a336d4c3",
+      "status": "reused from library",
+      "used_in": [
+        "minerals"
+      ]
+    },
+    {
+      "asset_id": "prop.us_flag",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "office",
+        "meeting",
+        "truce",
+        "calendar"
+      ]
+    },
+    {
+      "asset_id": "prop.wall_calendar",
+      "version": 1,
+      "hash": "b5eb31302a88",
+      "status": "new reusable",
+      "used_in": [
+        "calendar"
+      ]
+    },
+    {
+      "asset_id": "wardrobe.formal_suit",
+      "version": 1,
+      "hash": "cc7b31ac9727",
+      "status": "new reusable",
+      "used_in": []
+    }
+  ],
+  "film_specific": [
+    "control dome with padlock (chips shot, in trump_xi_trade_war.cpp)"
+  ]
+}

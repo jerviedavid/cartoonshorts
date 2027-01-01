@@ -6,10 +6,13 @@ A story is a folder films/<id>/ with story.json (what is said, shot by shot), st
   studio.py library                           check the asset manifest: files there, ids unique, fingerprints up to date
   studio.py voice  <story folder>             speak the changed lines, then do "time"
   studio.py time   <story folder>             lay the lines out: narration.wav, <id>_timing.txt, captions, subtitles.srt, times in storyboard.json
+  studio.py report <story folder>             write production_report.md again from the finished film
   studio.py finish <story folder>             mix voice, sounds and music under the finished film, check it, write sheet, manifest and report
 """
-import argparse, hashlib, json, os, re, subprocess, sys, tempfile, time, wave
+import argparse, hashlib, json, os, re, subprocess, sys, tempfile, wave
 from pathlib import Path
+
+from speak_story import split_words
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[3]
@@ -55,7 +58,7 @@ def cmd_find(a):
     for q in assets():
         if a.type and q["asset_type"] != a.type:
             continue
-        name = (q["asset_id"] + " " + q["name"] + " " + " ".join(q["tags"])).lower()
+        name = (q["asset_id"] + " " + q["name"] + " " + " ".join(q["tags"] + q.get("aliases", []))).lower()
         text = (q["description"] + " " + " ".join(q["compatible_animations"])).lower()
         score = sum(3 * (w in name) + (w in text) for w in words)
         if score or not words:
@@ -132,12 +135,13 @@ def stamp(t):
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def groups(words, most=15):
-    """Captions of one or two words. A sentence end or a pause always starts a new one."""
+def groups(words, cuts=(), most=15):
+    """Captions of one or two words. A sentence end, a pause or a new shot (cuts: when the first words of the shots start) always starts a new one."""
     out = []
     for w, f, t in words:
+        w = w.rstrip(" \u2014\u2013-")
         last = out[-1] if out else None
-        if last and len(last[0].split()) < 2 and len(last[0]) + 1 + len(w) <= most and last[0][-1] not in ".,?!" and f - last[2] < 0.25:
+        if last and len(last[0].split()) < 2 and len(last[0]) + 1 + len(w) <= most and last[0][-1] not in ".,?!" and f - last[2] < 0.25 and f not in cuts:
             last[0] += " " + w; last[2] = t
         else:
             out.append([w, f, t])
@@ -161,7 +165,7 @@ def cmd_time(a):
         x = read_wav(folder / "out/voice" / row["wav"], tempo)
         said = iter(row["words"])
         for shot in line["shots"]:
-            mine = [next(said) for _ in shot.get("say", "").split()]
+            mine = [next(said) for _ in split_words(shot.get("say", ""))]
             starts.append((shot["shot"], t + mine[0][1] / tempo))
             words += [(w, t + f / tempo, t + e / tempo) for w, f, e in mine]
         gap = line.get("gap", v.get("gap", 0.16))
@@ -177,7 +181,7 @@ def cmd_time(a):
     rows = [(n, cuts[k] / FPS, cuts[k + 1] / FPS) for k, (n, _) in enumerate(starts)]
     timing = [f"# Written by studio.py time from the spoken words. Do not edit: change story.json. {name}.cpp"] + [f"{n:<12} {e - f:.4f} 1" for n, f, e in rows]
     (folder / f"{name}_timing.txt").write_text("\n".join(timing) + "\n", encoding="utf-8")
-    caps = groups(words)
+    caps = groups(words, {s for _, s in starts})
     for _, f, _ in rows[1:]:  # a caption never hangs over a cut: the first word of a shot comes with its picture
         k = min(range(len(caps)), key=lambda i: abs(caps[i][1] - f))
         if 0 < caps[k][1] - f < 0.2:
@@ -249,16 +253,9 @@ def check_film(path, length):
     return facts, bad
 
 
-def cmd_finish(a):
-    folder = Path(a.story).resolve()
-    story, board = load(folder / "story.json"), load(folder / "storyboard.json")
-    name, out = story["id"], folder / "out" / story["id"]
-    silent = out / f"{name}.mp4"
-    if not silent.exists():
-        stop(f"There is no film yet: short.py film {folder / (name + '.cpp')}")
-    rows, length = [(s["scene_id"], s["start"], s["end"]) for s in board["scenes"]], board["duration"]
-    book = {q["asset_id"]: q for q in assets()}
-    used = {}
+def placements(story, board):
+    """Asset id -> every shot it is placed in. What an asset is built from (its dependencies) is listed with no shot of its own."""
+    book, used = {q["asset_id"]: q for q in assets()}, {}
     for s in board["scenes"]:
         for i in [s["environment_id"], *[c["asset_id"] for c in s.get("characters", [])], *s.get("props", []), *s.get("effects", [])]:
             used.setdefault(i, []).append(s["scene_id"])
@@ -267,28 +264,62 @@ def cmd_finish(a):
     lost = [i for i in used if i not in book]
     if lost:
         stop(f"Not in the asset manifest: {', '.join(lost)}")
+    todo = list(used)
+    while todo:
+        for d in book[todo.pop()].get("dependencies", []):
+            if d not in used:
+                used[d] = []; todo.append(d)
+    return book, used
 
-    final = folder / "out" / f"{name}_final.mp4"
+
+def write_report(folder, story, board, facts, bad):
+    name, out, final = story["id"], folder / "out" / story["id"], folder / "out" / f"{story['id']}_final.mp4"
+    book, used = placements(story, board)
+    new = sorted(i for i in used if book[i]["source_story"] == name)
+    old = sorted(set(used) - set(new))
+    placed, own = sum(len(v) for v in used.values()), story.get("film_assets", [])
+    again = placed - sum(1 for v in used.values() if v)
+    speech = load(folder / "out/voice/lines.json")
+    shots = sorted((out / "shots").glob("[0-9][0-9]_*.mp4"))
+    spent = [float(p.read_text()) for p in (out / "shots/.keys").glob("*.seconds")]
+    acts = len({s["scene"] for s in board["scenes"] if "scene" in s})
+    lines = [f"# Production report: {story['title']}", "", f"- Film: `{final.relative_to(PROJECT).as_posix()}`", f"- Duration: {facts['seconds']} s, {f'{acts} scenes, ' if acts else ''}{len(board['scenes'])} shots, {facts['size']}, {facts['fps'].split('/')[0]} fps, {facts['video']} + {facts['audio']}, {facts['megabytes']} MB",
+             f"- Sound: {facts['loudness_lufs']} LUFS, true peak {facts['true_peak_db']} dB", f"- Checks: {'all passed' if not bad else 'PROBLEMS: ' + '; '.join(bad)}", "",
+             "## Assets", "", f"- Reused from the library, made before this film ({len(old)}): {', '.join(old) or 'none'}", f"- New reusable assets, now in the library ({len(new)}): {', '.join(new) or 'none'}", f"- Only for this film, not in the library ({len(own)}): {'; '.join(own) or 'none'}",
+             f"- Share of the {len(used)} library assets in this film that already existed: {100 * len(old) / len(used):.0f} %", f"- Repeated placements inside this film: {again} (an asset shown again in a later shot; this is not reuse from the library)", "",
+             "## Cost", "", "- Paid AI calls by the pipeline: 0. Speech and word timing run on local models; everything else is plain code.", "- Story, storyboard and scene code were written by the coding agent; its tokens are not visible to this script.",
+             f"- Speech lines from the cache in the last run: {sum(r['cached'] for r in speech)} of {len(speech)}", f"- Shot files in place: {len(shots)} of {len(board['scenes'])}", *([f"- Render time of the shots in place: {sum(spent):.0f} s"] if spent else [])]
+    if story.get("notes"):
+        lines += ["", "## Notes", "", *[f"- {n}" for n in story["notes"]]]
+    (folder / "production_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return book, used, new
+
+
+def cmd_report(a):
+    """Only the report, from the finished film as it is."""
+    folder = Path(a.story).resolve()
+    story, board = load(folder / "story.json"), load(folder / "storyboard.json")
+    facts, bad = check_film(folder / "out" / f"{story['id']}_final.mp4", board["duration"])
+    write_report(folder, story, board, facts, bad)
+    print(folder / "production_report.md")
+
+
+def cmd_finish(a):
+    folder = Path(a.story).resolve()
+    story, board = load(folder / "story.json"), load(folder / "storyboard.json")
+    name = story["id"]
+    silent, final = folder / "out" / name / f"{name}.mp4", folder / "out" / f"{name}_final.mp4"
+    if not silent.exists():
+        stop(f"There is no film yet: short.py film {folder / (name + '.cpp')}")
+    placements(story, board)
+    rows, length = [(s["scene_id"], s["start"], s["end"]) for s in board["scenes"]], board["duration"]
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         write_wav(Path(tmp) / "mix.wav", mix(folder, story, rows, length) * 0.7)
         run("ffmpeg", "-v", "error", "-y", "-i", silent, "-i", Path(tmp) / "mix.wav", "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-af", f"loudnorm=I=-15:TP=-1.5:LRA=11,aresample={RATE}", "-c:a", "aac", "-b:a", "192k", "-t", f"{length:.4f}", "-movflags", "+faststart", final)
     facts, bad = check_film(final, length)
     run(sys.executable, HERE / "short.py", "sheet", final, "--every", "1.0", "--cols", "10")
-
-    new = sorted(i for i in used if book[i]["source_story"] == name); old = sorted(set(used) - set(new))
-    uses = sum(len(v) for v in used.values()); again = uses - len(new)
-    save(folder / "asset_manifest.json", {"story_id": name, "assets": [{"asset_id": i, "version": book[i]["version"], "hash": book[i].get("hash"), "status": "new" if i in new else "reused", "used_in": used[i]} for i in sorted(used)]})
-    speech = load(folder / "out/voice/lines.json")
-    shots = sorted((out / "shots").glob("[0-9][0-9]_*.mp4"))
-    spent = [float(p.read_text()) for p in (out / "shots/.keys").glob("*.seconds")]
-    lines = [f"# Production report: {story['title']}", "", f"- Film: `{final.relative_to(PROJECT).as_posix()}`", f"- Duration: {facts['seconds']} s, {len(rows)} shots, {facts['size']}, {facts['fps'].split('/')[0]} fps, {facts['video']} + {facts['audio']}, {facts['megabytes']} MB",
-             f"- Sound: {facts['loudness_lufs']} LUFS, true peak {facts['true_peak_db']} dB", f"- Checks: {'all passed' if not bad else 'PROBLEMS: ' + '; '.join(bad)}", "",
-             "## Assets", "", f"- Reused from earlier work ({len(old)}): {', '.join(old) or 'none'}", f"- New, now in the library ({len(new)}): {', '.join(new) or 'none'}", f"- Share of assets that already existed: {100 * len(old) / len(used):.0f} %", f"- Share of asset uses served without making anything: {100 * again / uses:.0f} % ({again} of {uses})", "",
-             "## Cost", "", "- Paid AI calls by the pipeline: 0. Speech and word timing run on local models; everything else is plain code.", "- Story, storyboard and scene code were written by the coding agent; its tokens are not visible to this script.",
-             f"- Speech lines from the cache in the last run: {sum(r['cached'] for r in speech)} of {len(speech)}", f"- Shot files in place: {len(shots)} of {len(rows)}", *([f"- Render time of the shots in place: {sum(spent):.0f} s"] if spent else [])]
-    if story.get("notes"):
-        lines += ["", "## Notes", "", *[f"- {n}" for n in story["notes"]]]
-    (folder / "production_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    book, used, new = write_report(folder, story, board, facts, bad)
+    save(folder / "asset_manifest.json", {"story_id": name, "assets": [{"asset_id": i, "version": book[i]["version"], "hash": book[i].get("hash"), "status": "new reusable" if i in new else "reused from library", "used_in": used[i]} for i in sorted(used)], "film_specific": story.get("film_assets", [])})
     print(json.dumps(facts, indent=1)); print(final)
     if bad:
         stop("Problems:\n  " + "\n  ".join(bad))
@@ -300,7 +331,7 @@ def main():
     q = sub.add_parser("find"); q.add_argument("words", nargs="*"); q.add_argument("--type"); q.set_defaults(fn=cmd_find)
     sub.add_parser("library").set_defaults(fn=cmd_library)
     q = sub.add_parser("voice"); q.add_argument("story"); q.add_argument("--reference"); q.set_defaults(fn=cmd_voice)
-    for n, f in (("time", cmd_time), ("finish", cmd_finish)):
+    for n, f in (("time", cmd_time), ("finish", cmd_finish), ("report", cmd_report)):
         q = sub.add_parser(n); q.add_argument("story"); q.set_defaults(fn=f)
     a = p.parse_args()
     a.fn(a)

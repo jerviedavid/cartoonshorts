@@ -1,0 +1,23 @@
+# Written by studio.py time from the spoken words. Do not edit: change story.json. trump_xi_trade_war.cpp
+trump_hook   1.4000 1
+xi_hook      1.4000 1
+faceoff      2.6333 1
+office       3.3333 1
+tariff       2.5667 1
+hall         2.2000 1
+minerals     1.8667 1
+uses         3.4333 1
+map          3.1667 1
+factory      0.6333 1
+farm         0.6333 1
+port         2.9000 1
+meeting      1.5333 1
+pauses       2.4333 1
+channels     1.2667 1
+damage       2.3333 1
+truce        3.7000 1
+calendar     1.9000 1
+notpeace     3.1000 1
+chips        3.8667 1
+stepback     2.7667 1
+pause        5.1333 1

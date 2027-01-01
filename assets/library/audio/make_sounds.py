@@ -59,10 +59,26 @@ def sneaky_pizzicato():
     for k in range(64): t = T(.05); at(out, (.05 if k % 2 else .025) * band(noise(t), 5000, 12000) * fall(t, 80), k * beat / 2)
     out[:RATE] += out[n:]; return out[:n]
 
+def impact_boom():
+    t = T(1.8); return (tone(38 + 60 * fall(t, 14), t) * fall(t, 2.6) + .6 * low(noise(t), 300) * fall(t, 5) + .25 * band(noise(t), 900, 4000) * fall(t, 40)) * rise(t, .002)
+def stamp_thud():
+    t = T(.45); return tone(85 + 60 * fall(t, 30), t) * fall(t, 13) + .5 * low(noise(t), 1400) * fall(t, 38)
+def ship_horn():
+    t = T(1.8); return low(sum(a * np.sign(tone(f, t)) for f, a in ((92, 1), (116, .7), (138, .5))), 700) * rise(t, .12) * np.clip((1.8 - t) / .5, 0, 1)
+def tense_pulse():
+    """Documentary underscore: eight bars in A minor, 100 beats a minute, low pulse, soft strings, a clock. Runs in a circle."""
+    beat = .6; n = int(32 * beat * RATE); out = np.zeros(n + 2 * RATE); chords = [(110, 130.81, 164.81), (110, 130.81, 164.81), (87.31, 130.81, 174.61), (98, 146.83, 196), (110, 130.81, 164.81), (73.42, 146.83, 174.61), (82.41, 123.47, 164.81), (82.41, 123.47, 207.65)]
+    for b, c in enumerate(chords):
+        t = T(4 * beat + .7); pad = sum(tone(f * d, t, k) for k, f in enumerate(c) for d in (.997, 1.003, 2.001)) * np.minimum(rise(t, .7), np.clip((4 * beat + .7 - t) / .7, 0, 1)); at(out, .075 * pad, b * 4 * beat)
+        for k in range(8): u = T(.32); at(out, (.5 if k % 4 == 0 else .3) * (tone(c[0] / 2, u) + .5 * tone(c[0], u)) * fall(u, 9) * rise(u, .004), (b * 4 + k / 2) * beat)
+        for k, f in enumerate((c[2] * 2, c[1] * 2, c[0] * 4, c[1] * 2)): at(out, .10 * pluck(f, .5), (b * 4 + k + .5) * beat)
+    for k in range(64): u = T(.03); at(out, (.05 if k % 2 else .08) * band(noise(u), 3000, 9000) * fall(u, 170), k * beat / 2)
+    out[:2 * RATE] += out[n:]; return out[:n]
 
-for make in (door_bell, camera_click, oven_whoomp, flour_pour, poof, siren_chirp, metal_clang, lamp_on, hammer_tap, whoosh, sting, paper_flip, sneaky_pizzicato):
+
+for make in (door_bell, camera_click, oven_whoomp, flour_pour, poof, siren_chirp, metal_clang, lamp_on, hammer_tap, whoosh, sting, paper_flip, sneaky_pizzicato, impact_boom, stamp_thud, ship_horn, tense_pulse):
     x = make(); x = x / np.abs(x).max() * .9
-    if make is not sneaky_pizzicato: x[-480:] *= np.linspace(1, 0, 480)
+    if make not in (sneaky_pizzicato, tense_pulse): x[-480:] *= np.linspace(1, 0, 480)
     with wave.open(str(HERE / f"{make.__name__}.wav"), "wb") as f:
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(RATE); f.writeframes((x * 32767).astype("<i2").tobytes())
     print(f"{make.__name__:<18} {len(x) / RATE:.2f} s")

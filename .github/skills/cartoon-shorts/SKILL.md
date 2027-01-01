@@ -40,11 +40,13 @@ You are the director, the animator and the camera. The person tells you what sho
 `STUDIO` means `python "<folder of this SKILL.md>/scripts/studio.py"`. It needs no AI calls. A story is a folder `films/<id>/`; `films/night_baker/` is a finished example to copy from.
 
 1. `STUDIO find <words> [--type character|environment|prop|effect|audio]` before you make anything. The library is `assets/library/`, its index `asset_manifest.json`. Use what is there, or extend it; only build what is missing.
-2. Write `story.json`: lines to speak, each split into shots with the words said over them.
+2. Write `story.json`: lines to speak, each split into shots with the words said over them. Names and numbers the voice gets wrong go into `"pronounce": {"Xi": "Shee"}`: only the speech changes, captions keep the written word.
 3. `STUDIO voice films/<id>` speaks only the lines that changed, then cuts the film on the words: `narration.wav`, `<id>_timing.txt`, `captions.inc`, `subtitles.srt`. It prints the second of every word inside its shot: put the keys of the acting on those. `STUDIO time` does the same without speaking. Set `CHATTERBOX_ENV` and `CARTOON_VOICE` if they are not in the project.
 4. Write `storyboard.json` (who, where, props, camera, action per shot, by asset id) and `<id>.cpp`. Include library parts by path: `#include "../../assets/library/environments/bakery_room.h"`, `using namespace lib;`. Captions: `f.captions = {` + `#include "captions.inc"` + `};`.
 5. Stills, preview and film as above. To change one shot: `SHORT film <scene.cpp> --only lamp` keeps every other shot file.
-6. `STUDIO finish films/<id>` mixes voice, sounds and music, checks size, length, black and frozen frames and loudness, and writes `out/<id>_final.mp4`, a contact sheet, `asset_manifest.json` and `production_report.md`.
+6. `STUDIO finish films/<id>` mixes voice, sounds and music, checks size, length, black and frozen frames and loudness, and writes `out/<id>_final.mp4`, a contact sheet, `asset_manifest.json` and `production_report.md`. Things built only for this film are named in `story.json` under `film_assets`. `STUDIO report` writes only the report again.
+
+Real people are caricatures: give them no invented quotes, and put `screenLabel(*w, {"ANIMATED RECONSTRUCTION"})` on scenes that stand for a real event. Example: `films/trump_xi_trade_war/`.
 
 New parts go into the library, not into the scene: a header in `characters/`, `environments/`, `props/` or `effects/`, and one entry in the manifest; then `STUDIO library`. A new person is a `Cast` handed to `addCast()` (`kit/people_int.h`, example `characters/officer_dot.h`). Copy an existing `Cast` for the same person in other clothes, as `gus_night.h` does, so the face stays the same.
 

@@ -1,6 +1,8 @@
 # Generated shorts, previews, stills, and per-scene build files
 films/out/
 films/*/out/
+assets/library/previews/out/
+__pycache__/
 .github/skills/cartoon-shorts/engine/build/
 
 # Local voice references and the Chatterbox virtual environment

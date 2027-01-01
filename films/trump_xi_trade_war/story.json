@@ -1,0 +1,331 @@
+{
+ "id": "trump_xi_trade_war",
+ "title": "TRUMP vs. XI: The Trade War That Held the World Hostage",
+ "logline": "Tariffs against rare earths: how the US-China trade fight escalated, and why the December 2026 extension is a pause, not a peace.",
+ "voice": {
+  "exaggeration": 0.5,
+  "tempo": 1.06,
+  "gap": 0.2,
+  "tail": 1.9
+ },
+ "pronounce": {
+  "Xi": "Shee",
+  "2025": "twenty-twenty-five",
+  "2026": "twenty-twenty-six",
+  "10": "tenth",
+  "2027": "twenty-twenty-seven"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "shots": [
+    {
+     "shot": "trump_hook",
+     "say": "Trump had the tariffs."
+    },
+    {
+     "shot": "xi_hook",
+     "say": "Xi had the rare earths."
+    },
+    {
+     "shot": "faceoff",
+     "say": "And suddenly, neither side could afford to blink."
+    }
+   ]
+  },
+  {
+   "id": "escalate",
+   "shots": [
+    {
+     "shot": "office",
+     "say": "In 2025, their trade fight escalated."
+    },
+    {
+     "shot": "tariff",
+     "say": "Washington hit Chinese goods with tariffs."
+    }
+   ]
+  },
+  {
+   "id": "response",
+   "shots": [
+    {
+     "shot": "hall",
+     "say": "Beijing answered with its own measures —"
+    },
+    {
+     "shot": "minerals",
+     "say": "and tightened control over minerals"
+    },
+    {
+     "shot": "uses",
+     "say": "vital to cars, electronics, and modern technology."
+    }
+   ]
+  },
+  {
+   "id": "impact",
+   "shots": [
+    {
+     "shot": "map",
+     "say": "The pressure reached far beyond two capitals."
+    },
+    {
+     "shot": "factory",
+     "say": "Factories,"
+    },
+    {
+     "shot": "farm",
+     "say": "farmers, and"
+    },
+    {
+     "shot": "port",
+     "say": "global supply chains were caught in the crossfire."
+    }
+   ]
+  },
+  {
+   "id": "talks",
+   "shots": [
+    {
+     "shot": "meeting",
+     "say": "Then came the meetings."
+    },
+    {
+     "shot": "pauses",
+     "say": "Trump and Xi negotiated pauses,"
+    },
+    {
+     "shot": "channels",
+     "say": "reopened channels,"
+    },
+    {
+     "shot": "damage",
+     "say": "and tried to stop the economic damage."
+    }
+   ]
+  },
+  {
+   "id": "truce",
+   "shots": [
+    {
+     "shot": "truce",
+     "say": "In December 2026, they extended the trade truce for six more months,"
+    },
+    {
+     "shot": "calendar",
+     "say": "through July 10, 2027."
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "shots": [
+    {
+     "shot": "notpeace",
+     "say": "But this was not a final peace deal."
+    },
+    {
+     "shot": "chips",
+     "say": "Disputes over advanced chips and technology controls remained."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "shots": [
+    {
+     "shot": "stepback",
+     "say": "Two powerful leaders had stepped back from the edge."
+    },
+    {
+     "shot": "pause",
+     "say": "For now, the world gets a pause — not a solution."
+    }
+   ]
+  }
+ ],
+ "music": {
+  "asset": "audio.tense_pulse",
+  "gain": -15
+ },
+ "sounds": [
+  {
+   "asset": "audio.impact_boom",
+   "shot": "trump_hook",
+   "at": 0.62,
+   "gain": -9
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "xi_hook",
+   "at": 0,
+   "gain": -14
+  },
+  {
+   "asset": "audio.impact_boom",
+   "shot": "faceoff",
+   "at": 0.05,
+   "gain": -14
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "faceoff",
+   "at": 1.45,
+   "gain": -17
+  },
+  {
+   "asset": "audio.stamp_thud",
+   "shot": "office",
+   "at": 2.55,
+   "gain": -6
+  },
+  {
+   "asset": "audio.impact_boom",
+   "shot": "tariff",
+   "at": 0.78,
+   "gain": -8
+  },
+  {
+   "asset": "audio.metal_clang",
+   "shot": "tariff",
+   "at": 0.8,
+   "gain": -18
+  },
+  {
+   "asset": "audio.metal_clang",
+   "shot": "minerals",
+   "at": 0.85,
+   "gain": -19
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "uses",
+   "at": 0.45,
+   "gain": -20
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "uses",
+   "at": 1.25,
+   "gain": -20
+  },
+  {
+   "asset": "audio.whoosh",
+   "shot": "uses",
+   "at": 2.35,
+   "gain": -20
+  },
+  {
+   "asset": "audio.impact_boom",
+   "shot": "map",
+   "at": 0.8,
+   "gain": -15
+  },
+  {
+   "asset": "audio.ship_horn",
+   "shot": "port",
+   "at": 0.25,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "damage",
+   "at": 0.35,
+   "gain": -16
+  },
+  {
+   "asset": "audio.camera_click",
+   "shot": "truce",
+   "at": 0.55,
+   "gain": -16
+  },
+  {
+   "asset": "audio.camera_click",
+   "shot": "truce",
+   "at": 1.9,
+   "gain": -18
+  },
+  {
+   "asset": "audio.camera_click",
+   "shot": "truce",
+   "at": 2.35,
+   "gain": -20
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.08,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.175,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.27,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.36500000000000005,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.46,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.5549999999999999,
+   "gain": -17
+  },
+  {
+   "asset": "audio.paper_flip",
+   "shot": "calendar",
+   "at": 0.65,
+   "gain": -17
+  },
+  {
+   "asset": "audio.stamp_thud",
+   "shot": "calendar",
+   "at": 1.1,
+   "gain": -14
+  },
+  {
+   "asset": "audio.metal_clang",
+   "shot": "chips",
+   "at": 2.72,
+   "gain": -14
+  },
+  {
+   "asset": "audio.impact_boom",
+   "shot": "stepback",
+   "at": 0.05,
+   "gain": -17
+  },
+  {
+   "asset": "audio.impact_boom",
+   "shot": "pause",
+   "at": 2.42,
+   "gain": -10
+  }
+ ],
+ "film_assets": [
+  "control dome with padlock (chips shot, in trump_xi_trade_war.cpp)"
+ ],
+ "notes": [
+  "Shots marked \"Animated reconstruction\" in storyboard.json carry that label on screen. They stand for the meetings in general and do not copy a photographed event. The leaders never speak; there are no quotes.",
+  "Facts come from the brief and are listed in research.md. As instructed, no research was done, so they were not checked against the sources during production.",
+  "Narration wording is unchanged. Speech only: Xi, 2025, 2026, 2027 and 10 are respelled for the voice model (story.json, \"pronounce\"); captions show the original text without the dashes.",
+  "The world map colours no countries and draws no borders."
+ ]
+}

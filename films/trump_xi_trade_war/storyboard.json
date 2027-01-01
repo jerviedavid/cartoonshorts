@@ -1,0 +1,768 @@
+{
+  "story_id": "trump_xi_trade_war",
+  "scenes": [
+    {
+      "scene_id": "trump_hook",
+      "scene": "1 Hook",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point",
+          "expression": "stern to angry",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.tariff_tag",
+        "prop.shipping_container"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "snap_push_in"
+      },
+      "action": "Trump in cold light; a tariff tag crashes down behind him.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 0.0,
+      "end": 1.4,
+      "narration": "Trump had the tariffs.",
+      "subtitles": [
+        "Trump had",
+        "the tariffs."
+      ]
+    },
+    {
+      "scene_id": "xi_hook",
+      "scene": "1 Hook",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "rest_hand",
+          "expression": "stern to smug",
+          "screen_position": "left"
+        }
+      ],
+      "props": [
+        "prop.rare_earth_minerals",
+        "prop.shipping_container"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_up",
+        "movement": "snap_push_in"
+      },
+      "action": "Xi in warm light, a hand on a crate of rare earths.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 1.4,
+      "end": 2.8,
+      "narration": "Xi had the rare earths.",
+      "subtitles": [
+        "Xi had",
+        "the rare",
+        "earths."
+      ]
+    },
+    {
+      "scene_id": "faceoff",
+      "scene": "1 Hook",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "lean_in",
+          "expression": "angry",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "lean_in",
+          "expression": "stern",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.shipping_container"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "split_two_shot",
+        "movement": "push_in"
+      },
+      "action": "Split stage: blue half, red half, a glowing gap. Neither of them blinks.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 2.8,
+      "end": 5.433,
+      "narration": "And suddenly, neither side could afford to blink.",
+      "subtitles": [
+        "And suddenly,",
+        "neither side",
+        "could afford",
+        "to blink."
+      ]
+    },
+    {
+      "scene_id": "office",
+      "scene": "2 The fight begins",
+      "environment_id": "environment.us_presidential_office",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "slam",
+          "expression": "stern to angry",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.paper_stack",
+        "prop.us_flag"
+      ],
+      "effects": [
+        "effect.puffs",
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "action": "Trump lifts a stack of tariff papers and slams it on the desk.",
+      "depiction": "Animated symbol, no real event",
+      "transition": "hard_cut",
+      "start": 5.433,
+      "end": 8.767,
+      "narration": "In 2025, their trade fight escalated.",
+      "subtitles": [
+        "In 2025,",
+        "their trade",
+        "fight",
+        "escalated."
+      ]
+    },
+    {
+      "scene_id": "tariff",
+      "scene": "2 The fight begins",
+      "environment_id": "environment.global_trade_port",
+      "characters": [],
+      "props": [
+        "prop.shipping_container",
+        "prop.tariff_tag"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "A tariff tag lands on a container of Chinese goods.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 8.767,
+      "end": 11.333,
+      "narration": "Washington hit Chinese goods with tariffs.",
+      "subtitles": [
+        "Washington hit",
+        "Chinese goods",
+        "with tariffs."
+      ]
+    },
+    {
+      "scene_id": "hall",
+      "scene": "3 The answer",
+      "environment_id": "environment.chinese_government_hall",
+      "characters": [
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "wave",
+          "expression": "deadpan to stern",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.china_flag"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "wide_to_medium",
+        "movement": "push_in"
+      },
+      "action": "Xi at a lectern, gestures, no speech.",
+      "depiction": "Animated symbol, no real event",
+      "transition": "hard_cut",
+      "start": 11.333,
+      "end": 13.533,
+      "narration": "Beijing answered with its own measures —",
+      "subtitles": [
+        "Beijing",
+        "answered with",
+        "its own",
+        "measures"
+      ]
+    },
+    {
+      "scene_id": "minerals",
+      "scene": "3 The answer",
+      "environment_id": "environment.rare_earth_mine",
+      "characters": [],
+      "props": [
+        "prop.rare_earth_minerals",
+        "prop.boom_barrier",
+        "prop.traffic_van"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "A barrier with the sign LICENSE REQUIRED comes down in front of the crates: control, not a stop.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 13.533,
+      "end": 15.4,
+      "narration": "and tightened control over minerals",
+      "subtitles": [
+        "and tightened",
+        "control over",
+        "minerals"
+      ]
+    },
+    {
+      "scene_id": "uses",
+      "scene": "3 The answer",
+      "environment_id": "environment.industrial_factory",
+      "characters": [],
+      "props": [
+        "prop.rare_earth_minerals",
+        "prop.city_car",
+        "prop.smartphone",
+        "prop.microchip"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "track_right"
+      },
+      "action": "Car, phone and chip appear on the belt on their words.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 15.4,
+      "end": 18.833,
+      "narration": "vital to cars, electronics, and modern technology.",
+      "subtitles": [
+        "vital to",
+        "cars,",
+        "electronics,",
+        "and modern",
+        "technology."
+      ]
+    },
+    {
+      "scene_id": "map",
+      "scene": "4 Crossfire",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [],
+      "effects": [
+        "effect.trade_route"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "pan_right"
+      },
+      "action": "Routes turn red and stop while shock rings leave both capitals.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 18.833,
+      "end": 22.0,
+      "narration": "The pressure reached far beyond two capitals.",
+      "subtitles": [
+        "The pressure",
+        "reached far",
+        "beyond two",
+        "capitals."
+      ]
+    },
+    {
+      "scene_id": "factory",
+      "scene": "4 Crossfire",
+      "environment_id": "environment.industrial_factory",
+      "characters": [
+        {
+          "asset_id": "character.leo",
+          "animation": "shrug",
+          "expression": "nervous",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "action": "A worker at a stopped belt, warning lamp flashing.",
+      "depiction": "Illustrative",
+      "transition": "hard_cut",
+      "start": 22.0,
+      "end": 22.633,
+      "narration": "Factories,",
+      "subtitles": [
+        "Factories,"
+      ]
+    },
+    {
+      "scene_id": "farm",
+      "scene": "4 Crossfire",
+      "environment_id": "environment.soybean_farm",
+      "characters": [
+        {
+          "asset_id": "character.max",
+          "animation": "slump",
+          "expression": "sad to nervous",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.soybean_sack"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "action": "A farmer between unsold sacks.",
+      "depiction": "Illustrative",
+      "transition": "hard_cut",
+      "start": 22.633,
+      "end": 23.267,
+      "narration": "farmers, and",
+      "subtitles": [
+        "farmers,",
+        "and"
+      ]
+    },
+    {
+      "scene_id": "port",
+      "scene": "4 Crossfire",
+      "environment_id": "environment.global_trade_port",
+      "characters": [],
+      "props": [
+        "prop.cargo_ship",
+        "prop.shipping_container",
+        "prop.boom_barrier"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "crane_up"
+      },
+      "action": "Ships queue behind a closed barrier.",
+      "depiction": "Illustrative",
+      "transition": "hard_cut",
+      "start": 23.267,
+      "end": 26.167,
+      "narration": "global supply chains were caught in the crossfire.",
+      "subtitles": [
+        "global supply",
+        "chains were",
+        "caught in",
+        "the crossfire."
+      ]
+    },
+    {
+      "scene_id": "meeting",
+      "scene": "5 The talks",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "sit",
+          "expression": "stern",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "sit",
+          "expression": "deadpan",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "effects": [
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "Both leaders at a neutral table.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 26.167,
+      "end": 27.7,
+      "narration": "Then came the meetings.",
+      "subtitles": [
+        "Then came",
+        "the meetings."
+      ]
+    },
+    {
+      "scene_id": "pauses",
+      "scene": "5 The talks",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point",
+          "expression": "suspicious",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "shrug",
+          "expression": "suspicious",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.trade_agreement"
+      ],
+      "effects": [
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "close_up",
+        "movement": "pan_right"
+      },
+      "action": "From one to the other, then the paper between them.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 27.7,
+      "end": 30.133,
+      "narration": "Trump and Xi negotiated pauses,",
+      "subtitles": [
+        "Trump and",
+        "Xi negotiated",
+        "pauses,"
+      ]
+    },
+    {
+      "scene_id": "channels",
+      "scene": "5 The talks",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [],
+      "effects": [
+        "effect.trade_route"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "The routes turn green and run again.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 30.133,
+      "end": 31.4,
+      "narration": "reopened channels,",
+      "subtitles": [
+        "reopened",
+        "channels,"
+      ]
+    },
+    {
+      "scene_id": "damage",
+      "scene": "5 The talks",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "push_paper",
+          "expression": "deadpan to nervous",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "accept",
+          "expression": "suspicious to relieved",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.trade_agreement"
+      ],
+      "effects": [
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "high_medium",
+        "movement": "push_in"
+      },
+      "action": "A proposal moves to the middle of the table.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 31.4,
+      "end": 33.733,
+      "narration": "and tried to stop the economic damage.",
+      "subtitles": [
+        "and tried",
+        "to stop",
+        "the economic",
+        "damage."
+      ]
+    },
+    {
+      "scene_id": "truce",
+      "scene": "6 The extension",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "wave",
+          "expression": "content",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "nod",
+          "expression": "content",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.trade_agreement",
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "effects": [
+        "effect.camera_flash",
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "wide_to_medium",
+        "movement": "push_in"
+      },
+      "action": "The extension stands between them, cameras flash.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 33.733,
+      "end": 37.433,
+      "narration": "In December 2026, they extended the trade truce for six more months,",
+      "subtitles": [
+        "In December",
+        "2026,",
+        "they extended",
+        "the trade",
+        "truce for",
+        "six more",
+        "months,"
+      ]
+    },
+    {
+      "scene_id": "calendar",
+      "scene": "6 The extension",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [
+        "prop.wall_calendar",
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium_to_close",
+        "movement": "push_in"
+      },
+      "action": "Pages flip from December 2026 to July 2027; the 10th is ringed.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 37.433,
+      "end": 39.333,
+      "narration": "through July 10, 2027.",
+      "subtitles": [
+        "through July",
+        "10,",
+        "2027."
+      ]
+    },
+    {
+      "scene_id": "notpeace",
+      "scene": "7 Not solved",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "look",
+          "expression": "suspicious",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "look",
+          "expression": "suspicious",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.paper_stack"
+      ],
+      "effects": [
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "close_up",
+        "movement": "tilt_up"
+      },
+      "action": "The paper is stamped 6 MONTHS; the two glance at each other.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 39.333,
+      "end": 42.433,
+      "narration": "But this was not a final peace deal.",
+      "subtitles": [
+        "But",
+        "this was",
+        "not a",
+        "final peace",
+        "deal."
+      ]
+    },
+    {
+      "scene_id": "chips",
+      "scene": "7 Not solved",
+      "environment_id": "environment.semiconductor_factory",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point",
+          "expression": "suspicious to stern",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "think",
+          "expression": "stern",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.microchip",
+        "prop.semiconductor_wafer"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_to_wide",
+        "movement": "pull_back"
+      },
+      "action": "A glass dome with a padlock drops over an AI chip.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 42.433,
+      "end": 46.3,
+      "narration": "Disputes over advanced chips and technology controls remained.",
+      "subtitles": [
+        "Disputes over",
+        "advanced chips",
+        "and technology",
+        "controls",
+        "remained."
+      ]
+    },
+    {
+      "scene_id": "stepback",
+      "scene": "8 The message",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "walk",
+          "expression": "nervous to relieved",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "walk",
+          "expression": "nervous to relieved",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.shipping_container"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "two_shot",
+        "movement": "pull_back"
+      },
+      "action": "Both look down into the gap and step back from it.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 46.3,
+      "end": 49.067,
+      "narration": "Two powerful leaders had stepped back from the edge.",
+      "subtitles": [
+        "Two powerful",
+        "leaders had",
+        "stepped back",
+        "from the",
+        "edge."
+      ]
+    },
+    {
+      "scene_id": "pause",
+      "scene": "8 The message",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "look",
+          "expression": "deadpan to suspicious",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "look",
+          "expression": "deadpan to suspicious",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.shipping_container"
+      ],
+      "effects": [
+        "effect.trade_route",
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "slow_pull_back"
+      },
+      "action": "The gap still glows between them. A PAUSE, NOT A SOLUTION.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 49.067,
+      "end": 54.2,
+      "narration": "For now, the world gets a pause — not a solution.",
+      "subtitles": [
+        "For now,",
+        "the world",
+        "gets a",
+        "pause",
+        "not a",
+        "solution."
+      ]
+    }
+  ],
+  "duration": 54.2
+}

@@ -14,6 +14,23 @@ def clean(word):
     return re.sub(r"[^A-Z']", "", word.upper().replace("\u2019", "'"))
 
 
+def split_words(text):
+    """The words of a text. A dash that stands alone belongs to the word before it."""
+    out = []
+    for w in text.split():
+        if out and not any(c.isalnum() for c in w):
+            out[-1] += " " + w
+        else:
+            out.append(w)
+    return out
+
+
+def sound_of(word, table):
+    """How a word is spoken, from story.json "pronounce": {"Xi": "Shee"}. Punctuation round it stays. A spoken form must not hold blanks."""
+    core = word.strip(".,?!:;\u2014 ")
+    return word.replace(core, table[core], 1) if core in table else word
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--story", required=True)
@@ -31,10 +48,13 @@ def main():
     voice = hashlib.sha1(Path(a.reference).read_bytes()).hexdigest()
     exaggeration = story["voice"].get("exaggeration", 0.5)
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    jobs = []
+    table = story.get("pronounce", {})
+    jobs, written = [], {}
     for line in story["lines"]:
         text = " ".join(s["say"] for s in line["shots"] if s.get("say"))
         if text:
+            written[line["id"]] = split_words(text)
+            text = " ".join(sound_of(w, table) for w in written[line["id"]])
             key = hashlib.sha1(json.dumps([VERSION, text, line.get("take", 0), voice, exaggeration]).encode()).hexdigest()[:16]
             jobs.append((line["id"], text, line.get("take", 0), out / f"{line['id']}_{key}.wav"))
     missing = [j for j in jobs if not j[3].with_suffix(".json").exists()]
@@ -48,7 +68,7 @@ def main():
 
     def listen(audio, rate, text):
         """When each word is said, and how clearly (0..1)."""
-        words = [w for w in text.split() if clean(w)]
+        words = split_words(text)
         target, owner = [], []
         for k, w in enumerate(words):
             if k:
@@ -87,6 +107,8 @@ def main():
 
     fresh = {j[0] for j in missing}
     rows = [{"id": n, "wav": w.name, "cached": n not in fresh, **json.loads(w.with_suffix(".json").read_text(encoding="utf-8"))} for n, _, _, w in jobs]
+    for r in rows:  # captions and timing use the words as written
+        r["words"] = [[w, f, t] for w, (_, f, t) in zip(written[r["id"]], r["words"], strict=True)]
     (out / "lines.json").write_text(json.dumps(rows, indent=1), encoding="utf-8")
     print(f"{sum(r['seconds'] for r in rows):.2f} s of speech, {len(jobs) - len(missing)} lines from the cache.")
 

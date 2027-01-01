@@ -752,7 +752,7 @@
       "source_story": "night_baker",
       "reusable": true,
       "version": 1,
-      "hash": "d2554a188b21"
+      "hash": "6a4e2b3cea19"
     },
     {
       "asset_id": "effect.puffs",
@@ -774,7 +774,7 @@
       "source_story": "night_baker",
       "reusable": true,
       "version": 1,
-      "hash": "d2554a188b21"
+      "hash": "6a4e2b3cea19"
     },
     {
       "asset_id": "effect.camera_flash",
@@ -794,7 +794,7 @@
       "source_story": "night_baker",
       "reusable": true,
       "version": 1,
-      "hash": "d2554a188b21"
+      "hash": "6a4e2b3cea19"
     },
     {
       "asset_id": "effect.footprints",
@@ -814,7 +814,7 @@
       "source_story": "night_baker",
       "reusable": true,
       "version": 1,
-      "hash": "d2554a188b21"
+      "hash": "6a4e2b3cea19"
     },
     {
       "asset_id": "audio.door_bell",
@@ -1076,6 +1076,912 @@
       "reusable": true,
       "version": 1,
       "hash": "1802c57d0e03"
+    },
+    {
+      "asset_id": "wardrobe.formal_suit",
+      "asset_type": "wardrobe",
+      "name": "Formal suit",
+      "aliases": [
+        "business suit"
+      ],
+      "description": "Dark suit, white shirt and tie in any colours for any character.",
+      "file_path": "assets/library/characters/formal_suit.h",
+      "tags": [
+        "suit",
+        "tie",
+        "clothes",
+        "politician",
+        "business"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "cc7b31ac9727"
+    },
+    {
+      "asset_id": "character.trump_2026",
+      "asset_type": "character",
+      "name": "Donald Trump (caricature)",
+      "aliases": [
+        "trump",
+        "donald trump",
+        "us president"
+      ],
+      "description": "Documentary caricature of Donald Trump: swept blond hair, narrow eyes, navy suit, long red tie.",
+      "file_path": "assets/library/characters/trump_2026.h",
+      "tags": [
+        "man",
+        "politician",
+        "president",
+        "usa",
+        "leader",
+        "documentary"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head",
+        "sit",
+        "walk"
+      ],
+      "dependencies": [
+        "wardrobe.formal_suit"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "preview": "assets/library/previews/leaders_2026_trump.jpg",
+      "identity": {
+        "actor_name": "trump_2026",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses; seated behind a table with sitAt()",
+        "views": "yaw -1.2 to 1.2: front, three-quarter, near side",
+        "hair": "swept blond",
+        "clothes": "navy suit, white shirt, long red tie",
+        "colors": [
+          "#22345c",
+          "#d0232c",
+          "#ecbc55"
+        ],
+        "height_scale": 1.04
+      },
+      "hash": "856c8314e2ea"
+    },
+    {
+      "asset_id": "character.xi_jinping_2026",
+      "asset_type": "character",
+      "name": "Xi Jinping (caricature)",
+      "aliases": [
+        "xi",
+        "xi jinping",
+        "chinese president"
+      ],
+      "description": "Documentary caricature of Xi Jinping: black side-parted hair, broad calm face, slate suit, dark red tie.",
+      "file_path": "assets/library/characters/xi_jinping_2026.h",
+      "tags": [
+        "man",
+        "politician",
+        "president",
+        "china",
+        "leader",
+        "documentary"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point",
+        "think",
+        "shrug",
+        "wave",
+        "look_around",
+        "surprised",
+        "scared",
+        "angry",
+        "asleep",
+        "duck",
+        "react",
+        "turn_head",
+        "sit",
+        "walk"
+      ],
+      "dependencies": [
+        "wardrobe.formal_suit"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "preview": "assets/library/previews/leaders_2026_xi.jpg",
+      "identity": {
+        "actor_name": "xi_jinping_2026",
+        "expressions": "all 30 faces of the engine",
+        "poses": "all standing poses; seated behind a table with sitAt()",
+        "views": "yaw -1.2 to 1.2: front, three-quarter, near side",
+        "hair": "black, side parting",
+        "clothes": "slate suit, white shirt, dark red tie",
+        "colors": [
+          "#3b4152",
+          "#8e2233",
+          "#26242e"
+        ],
+        "height_scale": 1.0
+      },
+      "hash": "9a1489957b8d"
+    },
+    {
+      "asset_id": "environment.us_presidential_office",
+      "asset_type": "environment",
+      "name": "US presidential office",
+      "aliases": [
+        "oval office",
+        "white house"
+      ],
+      "description": "Stylised oval office with desk, tall windows, gold curtains, two flags, star carpet.",
+      "file_path": "assets/library/environments/us_presidential_office.h",
+      "tags": [
+        "office",
+        "government",
+        "washington",
+        "white",
+        "house",
+        "interior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.us_flag"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "32b4c2230c94"
+    },
+    {
+      "asset_id": "environment.chinese_government_hall",
+      "asset_type": "environment",
+      "name": "Chinese government hall",
+      "aliases": [
+        "great hall",
+        "beijing"
+      ],
+      "description": "State hall with red columns, red carpet, mountain painting, lectern and flags.",
+      "file_path": "assets/library/environments/chinese_government_hall.h",
+      "tags": [
+        "hall",
+        "government",
+        "beijing",
+        "interior",
+        "speech",
+        "lectern"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.china_flag"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "6acf3c8cdcd3"
+    },
+    {
+      "asset_id": "environment.neutral_meeting_room",
+      "asset_type": "environment",
+      "name": "Neutral meeting room",
+      "aliases": [
+        "summit room",
+        "conference room"
+      ],
+      "description": "Negotiation room: long table, two chairs, US and Chinese flag. sitAt() seats people.",
+      "file_path": "assets/library/environments/neutral_meeting_room.h",
+      "tags": [
+        "meeting",
+        "negotiation",
+        "summit",
+        "diplomacy",
+        "table",
+        "interior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "bb1d116bd8fa"
+    },
+    {
+      "asset_id": "environment.global_trade_map",
+      "asset_type": "environment",
+      "name": "World map hall",
+      "aliases": [
+        "world map",
+        "prop.world_map_trade_routes"
+      ],
+      "description": "Dark hall with a 14 m world map, no borders. mapAt(lon, lat) finds a city. split = true: floor in two halves with a glowing gap.",
+      "file_path": "assets/library/environments/global_trade_map.h",
+      "tags": [
+        "map",
+        "world",
+        "globe",
+        "trade",
+        "countries",
+        "geography",
+        "versus"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "e3e73baa17fb"
+    },
+    {
+      "asset_id": "environment.global_trade_port",
+      "asset_type": "environment",
+      "name": "Container port",
+      "aliases": [
+        "harbour",
+        "docks"
+      ],
+      "description": "Port by day with quay, sea, gantry crane and container stacks.",
+      "file_path": "assets/library/environments/global_trade_port.h",
+      "tags": [
+        "port",
+        "harbor",
+        "ship",
+        "container",
+        "trade",
+        "crane",
+        "exterior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.shipping_container"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "8a96f08a912c"
+    },
+    {
+      "asset_id": "environment.industrial_factory",
+      "asset_type": "environment",
+      "name": "Factory hall",
+      "aliases": [
+        "assembly line",
+        "plant"
+      ],
+      "description": "Factory with running conveyor belt, machines, robot arms, warning lamp.",
+      "file_path": "assets/library/environments/industrial_factory.h",
+      "tags": [
+        "factory",
+        "industry",
+        "conveyor",
+        "robot",
+        "machine",
+        "interior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "4b25dfda7352"
+    },
+    {
+      "asset_id": "environment.semiconductor_factory",
+      "asset_type": "environment",
+      "name": "Chip factory",
+      "aliases": [
+        "clean room",
+        "fab",
+        "lab"
+      ],
+      "description": "White clean room with wafer machines and a test table.",
+      "file_path": "assets/library/environments/semiconductor_factory.h",
+      "tags": [
+        "factory",
+        "chip",
+        "clean",
+        "room",
+        "technology",
+        "laboratory",
+        "interior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "63e24d8a5fd7"
+    },
+    {
+      "asset_id": "environment.rare_earth_mine",
+      "asset_type": "environment",
+      "name": "Open pit mine",
+      "aliases": [
+        "quarry"
+      ],
+      "description": "Terraced open pit with ore heap and conveyor.",
+      "file_path": "assets/library/environments/rare_earth_mine.h",
+      "tags": [
+        "mine",
+        "pit",
+        "minerals",
+        "desert",
+        "exterior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "33f480657072"
+    },
+    {
+      "asset_id": "environment.soybean_farm",
+      "asset_type": "environment",
+      "name": "Soybean farm",
+      "aliases": [
+        "countryside",
+        "field"
+      ],
+      "description": "Rows of soy, red barn, silo, dirt track.",
+      "file_path": "assets/library/environments/soybean_farm.h",
+      "tags": [
+        "farm",
+        "field",
+        "agriculture",
+        "barn",
+        "countryside",
+        "exterior"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "80561035a8ae"
+    },
+    {
+      "asset_id": "prop.us_flag",
+      "asset_type": "prop",
+      "name": "US flag",
+      "aliases": [
+        "american flag"
+      ],
+      "description": "Flag of the United States on an indoor pole.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "flag",
+        "usa",
+        "america"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.china_flag",
+      "asset_type": "prop",
+      "name": "Chinese flag",
+      "aliases": [],
+      "description": "Flag of China on an indoor pole.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "flag",
+        "china"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.shipping_container",
+      "asset_type": "prop",
+      "name": "Shipping container",
+      "aliases": [
+        "freight box"
+      ],
+      "description": "Container in any colour with any name on it.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "container",
+        "cargo",
+        "freight",
+        "trade"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.tariff_tag",
+      "asset_type": "prop",
+      "name": "Tariff tag",
+      "aliases": [
+        "price tag"
+      ],
+      "description": "Big red price tag on a chain, any word.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "tariff",
+        "tax",
+        "price",
+        "sign",
+        "trade"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.cargo_ship",
+      "asset_type": "prop",
+      "name": "Cargo ship",
+      "aliases": [
+        "container ship"
+      ],
+      "description": "Container ship, 17 m, any hull colour.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "ship",
+        "cargo",
+        "freight",
+        "sea"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.rare_earth_minerals",
+      "asset_type": "prop",
+      "name": "Rare earth ore",
+      "aliases": [
+        "rare earths"
+      ],
+      "description": "Crate of coloured ore, or one sample on a stand.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "minerals",
+        "ore",
+        "rocks",
+        "mine"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.microchip",
+      "asset_type": "prop",
+      "name": "Microchip",
+      "aliases": [
+        "processor",
+        "ai chip"
+      ],
+      "description": "Large square chip with any letters.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "chip",
+        "semiconductor",
+        "ai",
+        "technology",
+        "electronics"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.semiconductor_wafer",
+      "asset_type": "prop",
+      "name": "Silicon wafer",
+      "aliases": [
+        "silicon"
+      ],
+      "description": "Shining wafer with dies.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "wafer",
+        "chip",
+        "semiconductor",
+        "technology"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.smartphone",
+      "asset_type": "prop",
+      "name": "Smartphone",
+      "aliases": [
+        "mobile phone"
+      ],
+      "description": "Show model of a phone with app icons.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "phone",
+        "electronics",
+        "gadget"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.trade_agreement",
+      "asset_type": "prop",
+      "name": "Agreement",
+      "aliases": [
+        "contract",
+        "treaty"
+      ],
+      "description": "Paper with both flags, any two heading lines, empty signature lines.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "document",
+        "contract",
+        "treaty",
+        "paper",
+        "deal"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.wall_calendar",
+      "asset_type": "prop",
+      "name": "Wall calendar",
+      "aliases": [
+        "prop.calendar_july_10_2027"
+      ],
+      "description": "Real months with pages that flip, one marked day. July 10, 2027: wallCalendar(2026, 12, 8, 10).",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "calendar",
+        "date",
+        "time",
+        "deadline"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.soybean_sack",
+      "asset_type": "prop",
+      "name": "Soybean sack",
+      "aliases": [
+        "prop.soybean_cargo"
+      ],
+      "description": "Open sack of soybeans.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "food",
+        "farm",
+        "sack",
+        "soy"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.boom_barrier",
+      "asset_type": "prop",
+      "name": "Boom barrier",
+      "aliases": [
+        "customs gate"
+      ],
+      "description": "Red and white barrier that lifts, with an optional sign.",
+      "file_path": "assets/library/props/trade.h",
+      "tags": [
+        "gate",
+        "border",
+        "customs",
+        "control",
+        "checkpoint"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b5eb31302a88"
+    },
+    {
+      "asset_id": "prop.city_car",
+      "asset_type": "prop",
+      "name": "City car",
+      "aliases": [
+        "automobile"
+      ],
+      "description": "Detailed car of the engine: coupe, sedan, estate, van or wagon, any colour.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/car.cpp",
+      "tags": [
+        "car",
+        "vehicle",
+        "traffic"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "hash": "9317a336d4c3"
+    },
+    {
+      "asset_id": "prop.traffic_van",
+      "asset_type": "prop",
+      "name": "Traffic car",
+      "aliases": [
+        "delivery van"
+      ],
+      "description": "Simple moving car or van of the engine.",
+      "file_path": ".github/skills/cartoon-shorts/engine/src/kit/car.cpp",
+      "tags": [
+        "car",
+        "van",
+        "truck",
+        "vehicle",
+        "traffic"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-25",
+      "source_story": "engine",
+      "reusable": true,
+      "version": 1,
+      "hash": "9317a336d4c3"
+    },
+    {
+      "asset_id": "effect.screen_label",
+      "asset_type": "effect",
+      "name": "Screen label",
+      "aliases": [
+        "lower third",
+        "title card"
+      ],
+      "description": "Words fixed on the screen: date, place, notice or a closing line.",
+      "file_path": "assets/library/effects/effects.h",
+      "tags": [
+        "text",
+        "title",
+        "label",
+        "caption",
+        "notice"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "6a4e2b3cea19"
+    },
+    {
+      "asset_id": "effect.trade_route",
+      "asset_type": "effect",
+      "name": "Trade route",
+      "aliases": [
+        "shipping lane"
+      ],
+      "description": "Arc with cargo running over the world map; flow 0 = stopped and red, 1 = running and green.",
+      "file_path": "assets/library/environments/global_trade_map.h",
+      "tags": [
+        "route",
+        "trade",
+        "arrow",
+        "map"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [
+        "environment.global_trade_map"
+      ],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "e3e73baa17fb"
+    },
+    {
+      "asset_id": "audio.impact_boom",
+      "asset_type": "audio",
+      "name": "Impact boom",
+      "aliases": [],
+      "description": "Deep hit.",
+      "file_path": "assets/library/audio/impact_boom.wav",
+      "tags": [
+        "sound",
+        "hit",
+        "impact",
+        "drama"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "39fe826350d4"
+    },
+    {
+      "asset_id": "audio.stamp_thud",
+      "asset_type": "audio",
+      "name": "Stamp thud",
+      "aliases": [],
+      "description": "Something heavy set down on wood.",
+      "file_path": "assets/library/audio/stamp_thud.wav",
+      "tags": [
+        "sound",
+        "stamp",
+        "paper",
+        "desk"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "54b5bfc98bf5"
+    },
+    {
+      "asset_id": "audio.ship_horn",
+      "asset_type": "audio",
+      "name": "Ship horn",
+      "aliases": [],
+      "description": "Low horn of a big ship.",
+      "file_path": "assets/library/audio/ship_horn.wav",
+      "tags": [
+        "sound",
+        "ship",
+        "port"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "343a4f6849f4"
+    },
+    {
+      "asset_id": "audio.tense_pulse",
+      "asset_type": "audio",
+      "name": "Tense pulse",
+      "aliases": [],
+      "description": "Documentary underscore, 19 s loop, A minor, 100 bpm.",
+      "file_path": "assets/library/audio/tense_pulse.wav",
+      "tags": [
+        "sound",
+        "music",
+        "loop",
+        "documentary",
+        "tension",
+        "news"
+      ],
+      "style": "inked-cutout-3d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2026-12-28",
+      "source_story": "trump_xi_trade_war",
+      "reusable": true,
+      "version": 1,
+      "hash": "b7949e2efa4f"
     }
   ]
 }
