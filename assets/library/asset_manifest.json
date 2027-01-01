@@ -1982,6 +1982,250 @@
       "reusable": true,
       "version": 1,
       "hash": "b7949e2efa4f"
+    },
+    {
+      "asset_id": "effect.stage2d",
+      "asset_type": "effect",
+      "name": "Flat 2D stage",
+      "description": "Pure 2D drawing kit: a full-screen card shot, 2D camera moves, figures as flat drawings, headline plates, reconstruction and source tags, glows, motes, smoke.",
+      "file_path": "assets/library/effects/stage2d.h",
+      "tags": [
+        "2d",
+        "flat",
+        "camera",
+        "caption",
+        "label",
+        "text"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [],
+      "dependencies": [],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "efa8dfed4f06"
+    },
+    {
+      "asset_id": "prop.flat_flags",
+      "asset_type": "prop",
+      "name": "Flat US and Cuban flags",
+      "description": "Waving 2D US and Cuban flags, flag poles and stars.",
+      "file_path": "assets/library/props/flat_flags.h",
+      "tags": [
+        "2d",
+        "flag",
+        "usa",
+        "cuba"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [
+        "wave"
+      ],
+      "dependencies": [
+        "effect.stage2d"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "3b6e80491bfb"
+    },
+    {
+      "asset_id": "prop.flat_military",
+      "asset_type": "prop",
+      "name": "Flat military props",
+      "description": "2D jet, drone, missile and cartoon blast. Generic shapes, no gore.",
+      "file_path": "assets/library/props/flat_military.h",
+      "tags": [
+        "2d",
+        "jet",
+        "drone",
+        "missile",
+        "explosion",
+        "military"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [
+        "fly",
+        "burst"
+      ],
+      "dependencies": [
+        "prop.flat_flags"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "a57e84b085dc"
+    },
+    {
+      "asset_id": "prop.flat_objects",
+      "asset_type": "prop",
+      "name": "Flat story objects",
+      "description": "2D classic car, tanker, barrel, fuel gauge, balance scale, stamp, lectern, candle, document, magnifier, snapping rope and dove.",
+      "file_path": "assets/library/props/flat_objects.h",
+      "tags": [
+        "2d",
+        "car",
+        "ship",
+        "oil",
+        "scale",
+        "stamp",
+        "lectern",
+        "candle",
+        "dove",
+        "rope"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [
+        "drive",
+        "sail",
+        "snap",
+        "fly",
+        "flicker"
+      ],
+      "dependencies": [
+        "prop.flat_flags"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "16259c310971"
+    },
+    {
+      "asset_id": "environment.flat_caribbean_map",
+      "asset_type": "environment",
+      "name": "Flat Caribbean map",
+      "description": "2D map of Florida, Cuba and neighbours with lon/lat projection and map pins. Simplified outlines, not for navigation.",
+      "file_path": "assets/library/environments/flat_caribbean_map.h",
+      "tags": [
+        "2d",
+        "map",
+        "caribbean",
+        "cuba",
+        "florida",
+        "havana"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [],
+      "dependencies": [
+        "effect.stage2d"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "8692c4c91aa9"
+    },
+    {
+      "asset_id": "environment.flat_havana",
+      "asset_type": "environment",
+      "name": "Flat Havana",
+      "description": "2D Havana: skies for dawn, day and night, old town, Capitolio, malecon, palms, street, harbour crane and patrol ship.",
+      "file_path": "assets/library/environments/flat_havana.h",
+      "tags": [
+        "2d",
+        "havana",
+        "cuba",
+        "city",
+        "harbour",
+        "street"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.flat_flags"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "cb2eda64a194"
+    },
+    {
+      "asset_id": "environment.flat_washington",
+      "asset_type": "environment",
+      "name": "Flat Washington",
+      "description": "2D US Capitol, White House and a press briefing room.",
+      "file_path": "assets/library/environments/flat_washington.h",
+      "tags": [
+        "2d",
+        "washington",
+        "capitol",
+        "white house",
+        "press room"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [],
+      "dependencies": [
+        "prop.flat_flags"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "c270a36281dd"
+    },
+    {
+      "asset_id": "environment.flat_interiors",
+      "asset_type": "environment",
+      "name": "Flat home and pharmacy interiors",
+      "description": "2D room during a blackout and a pharmacy with thinly stocked shelves and a counter.",
+      "file_path": "assets/library/environments/flat_interiors.h",
+      "tags": [
+        "2d",
+        "room",
+        "blackout",
+        "pharmacy",
+        "interior"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [
+        "power_flicker"
+      ],
+      "dependencies": [
+        "environment.flat_havana"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "fa40f7d4b895"
+    },
+    {
+      "asset_id": "character.diaz_canel_2027",
+      "asset_type": "character",
+      "name": "Miguel Díaz-Canel (caricature)",
+      "description": "Cuba's president as a respectful caricature: grey swept hair, dark suit, blue tie. Actor name diaz_canel_2027.",
+      "file_path": "assets/library/characters/diaz_canel_2027.h",
+      "tags": [
+        "man",
+        "politician",
+        "cuba",
+        "president",
+        "caricature",
+        "real person"
+      ],
+      "style": "inked-cutout-2d",
+      "compatible_animations": [
+        "talk",
+        "point",
+        "shrug",
+        "think",
+        "react",
+        "surprised",
+        "angry"
+      ],
+      "dependencies": [
+        "wardrobe.formal_suit"
+      ],
+      "created_at": "2027-01-01",
+      "source_story": "trump_cuba_crisis",
+      "reusable": true,
+      "version": 1,
+      "hash": "69944032d1b0"
     }
   ]
 }

@@ -1,0 +1,22 @@
+# Written by studio.py time from the spoken words. Do not edit: change story.json. trump_cuba_crisis.cpp
+hook_map     3.4667 1
+hook_faceoff 2.1333 1
+jets         2.5333 1
+strike       2.0333 1
+podium       3.4333 1
+claim        1.7333 1
+denial       2.0000 1
+crime        4.3667 1
+embargo      3.8667 1
+oil          2.4667 1
+people       1.9667 1
+blackout     2.5333 1
+pharmacy     3.0667 1
+blame        4.2333 1
+severed      4.2333 1
+capitol      3.6333 1
+cia          5.8000 1
+notdone      1.9333 1
+dialogue     3.6333 1
+edge         2.6667 1
+borders      3.9333 1

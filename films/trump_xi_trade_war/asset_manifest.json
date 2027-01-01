@@ -100,7 +100,8 @@
       "hash": "9efa154811c4",
       "status": "reused from library",
       "used_in": [
-        "factory"
+        "factory",
+        "different_links"
       ]
     },
     {
@@ -109,7 +110,8 @@
       "hash": "9efa154811c4",
       "status": "reused from library",
       "used_in": [
-        "farm"
+        "farm",
+        "exposure"
       ]
     },
     {
@@ -120,13 +122,19 @@
       "used_in": [
         "trump_hook",
         "faceoff",
+        "leverage",
         "office",
         "meeting",
         "pauses",
         "damage",
+        "pause_not_settlement",
         "truce",
+        "commitments",
         "notpeace",
         "chips",
+        "chips_equipment",
+        "technology_questions",
+        "disputes_wait",
         "stepback",
         "pause"
       ]
@@ -139,13 +147,19 @@
       "used_in": [
         "xi_hook",
         "faceoff",
+        "leverage",
         "hall",
         "meeting",
         "pauses",
         "damage",
+        "pause_not_settlement",
         "truce",
+        "commitments",
         "notpeace",
         "chips",
+        "chips_equipment",
+        "technology_questions",
+        "disputes_wait",
         "stepback",
         "pause"
       ]
@@ -156,7 +170,8 @@
       "hash": "6a4e2b3cea19",
       "status": "reused from library",
       "used_in": [
-        "truce"
+        "truce",
+        "commitments"
       ]
     },
     {
@@ -167,7 +182,10 @@
       "used_in": [
         "office",
         "tariff",
+        "routes",
+        "chain",
         "minerals",
+        "controls",
         "port"
       ]
     },
@@ -181,8 +199,12 @@
         "meeting",
         "pauses",
         "damage",
+        "pause_not_settlement",
         "truce",
+        "commitments",
         "notpeace",
+        "technology_questions",
+        "disputes_wait",
         "pause"
       ]
     },
@@ -192,8 +214,11 @@
       "hash": "e3e73baa17fb",
       "status": "new reusable",
       "used_in": [
+        "terms_of_trade",
         "map",
         "channels",
+        "channels_open",
+        "disputes_wait",
         "pause"
       ]
     },
@@ -215,9 +240,15 @@
         "trump_hook",
         "xi_hook",
         "faceoff",
+        "leverage",
+        "terms_of_trade",
         "map",
         "channels",
+        "channels_open",
         "calendar",
+        "six_months",
+        "deadline",
+        "disputes_wait",
         "stepback",
         "pause"
       ]
@@ -229,6 +260,8 @@
       "status": "new reusable",
       "used_in": [
         "tariff",
+        "routes",
+        "chain",
         "port"
       ]
     },
@@ -239,7 +272,9 @@
       "status": "new reusable",
       "used_in": [
         "uses",
-        "factory"
+        "materials",
+        "factory",
+        "different_links"
       ]
     },
     {
@@ -251,8 +286,11 @@
         "meeting",
         "pauses",
         "damage",
+        "pause_not_settlement",
         "truce",
-        "notpeace"
+        "commitments",
+        "notpeace",
+        "technology_questions"
       ]
     },
     {
@@ -261,7 +299,8 @@
       "hash": "33f480657072",
       "status": "new reusable",
       "used_in": [
-        "minerals"
+        "minerals",
+        "controls"
       ]
     },
     {
@@ -270,7 +309,8 @@
       "hash": "63e24d8a5fd7",
       "status": "new reusable",
       "used_in": [
-        "chips"
+        "chips",
+        "chips_equipment"
       ]
     },
     {
@@ -279,7 +319,8 @@
       "hash": "80561035a8ae",
       "status": "new reusable",
       "used_in": [
-        "farm"
+        "farm",
+        "exposure"
       ]
     },
     {
@@ -297,7 +338,9 @@
       "hash": "b5eb31302a88",
       "status": "new reusable",
       "used_in": [
+        "chain",
         "minerals",
+        "controls",
         "port"
       ]
     },
@@ -307,6 +350,7 @@
       "hash": "b5eb31302a88",
       "status": "new reusable",
       "used_in": [
+        "chain",
         "port"
       ]
     },
@@ -319,7 +363,10 @@
         "hall",
         "meeting",
         "truce",
-        "calendar"
+        "calendar",
+        "commitments",
+        "six_months",
+        "deadline"
       ]
     },
     {
@@ -328,7 +375,8 @@
       "hash": "9317a336d4c3",
       "status": "reused from library",
       "used_in": [
-        "uses"
+        "uses",
+        "materials"
       ]
     },
     {
@@ -338,7 +386,9 @@
       "status": "new reusable",
       "used_in": [
         "uses",
-        "chips"
+        "materials",
+        "chips",
+        "chips_equipment"
       ]
     },
     {
@@ -348,7 +398,8 @@
       "status": "reused from library",
       "used_in": [
         "office",
-        "notpeace"
+        "notpeace",
+        "technology_questions"
       ]
     },
     {
@@ -359,7 +410,9 @@
       "used_in": [
         "xi_hook",
         "minerals",
-        "uses"
+        "uses",
+        "controls",
+        "materials"
       ]
     },
     {
@@ -368,7 +421,8 @@
       "hash": "b5eb31302a88",
       "status": "new reusable",
       "used_in": [
-        "chips"
+        "chips",
+        "chips_equipment"
       ]
     },
     {
@@ -380,8 +434,12 @@
         "trump_hook",
         "xi_hook",
         "faceoff",
+        "leverage",
         "tariff",
+        "routes",
+        "chain",
         "port",
+        "disputes_wait",
         "stepback",
         "pause"
       ]
@@ -392,7 +450,8 @@
       "hash": "b5eb31302a88",
       "status": "new reusable",
       "used_in": [
-        "uses"
+        "uses",
+        "materials"
       ]
     },
     {
@@ -401,7 +460,8 @@
       "hash": "b5eb31302a88",
       "status": "new reusable",
       "used_in": [
-        "farm"
+        "farm",
+        "exposure"
       ]
     },
     {
@@ -411,7 +471,8 @@
       "status": "new reusable",
       "used_in": [
         "trump_hook",
-        "tariff"
+        "tariff",
+        "routes"
       ]
     },
     {
@@ -422,7 +483,9 @@
       "used_in": [
         "pauses",
         "damage",
-        "truce"
+        "pause_not_settlement",
+        "truce",
+        "commitments"
       ]
     },
     {
@@ -431,7 +494,8 @@
       "hash": "9317a336d4c3",
       "status": "reused from library",
       "used_in": [
-        "minerals"
+        "minerals",
+        "controls"
       ]
     },
     {
@@ -443,7 +507,10 @@
         "office",
         "meeting",
         "truce",
-        "calendar"
+        "calendar",
+        "commitments",
+        "six_months",
+        "deadline"
       ]
     },
     {
@@ -452,7 +519,9 @@
       "hash": "b5eb31302a88",
       "status": "new reusable",
       "used_in": [
-        "calendar"
+        "calendar",
+        "six_months",
+        "deadline"
       ]
     },
     {

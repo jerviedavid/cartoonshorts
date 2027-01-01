@@ -14,6 +14,10 @@ The facts and links below were supplied with the brief. As instructed, no furthe
 | "In December 2026, they extended the trade truce ... through July 10, 2027." | The truce extension was announced in December 2026 and runs through July 10, 2027. | |
 | "not a final peace deal. Disputes over advanced chips and technology controls remained." | Existing tariff arrangements and critical-mineral commitments were kept; disputes over AI chips and chip-making equipment were not settled. | Not described as the end of the trade war. |
 
+## Runtime expansion
+
+The original narration is retained verbatim and in order. Additional lines were added to meet the requested 2–2.5 minute runtime; they explain, without adding event details, that tariffs and critical minerals represented forms of leverage, that trade-chain pressure can spread unevenly, that tighter controls were not a total export halt, and that the truce left technology disputes unresolved. These are framed as context and interpretation of the supplied claims, not as new statistics, quotes, or private events.
+
 ## Sources supplied with the brief
 
 1. China Briefing, US-China relations timeline and December 2026 truce extension: https://www.china-briefing.com/news/us-china-relations-in-the-trump-2-0-implications/

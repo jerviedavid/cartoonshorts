@@ -26,7 +26,7 @@
       "depiction": "Symbolic",
       "transition": "hard_cut",
       "start": 0.0,
-      "end": 1.4,
+      "end": 1.5,
       "narration": "Trump had the tariffs.",
       "subtitles": [
         "Trump had",
@@ -57,8 +57,8 @@
       "action": "Xi in warm light, a hand on a crate of rare earths.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 1.4,
-      "end": 2.8,
+      "start": 1.5,
+      "end": 3.133,
       "narration": "Xi had the rare earths.",
       "subtitles": [
         "Xi had",
@@ -95,14 +95,85 @@
       "action": "Split stage: blue half, red half, a glowing gap. Neither of them blinks.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 2.8,
-      "end": 5.433,
+      "start": 3.133,
+      "end": 6.467,
       "narration": "And suddenly, neither side could afford to blink.",
       "subtitles": [
         "And suddenly,",
         "neither side",
         "could afford",
         "to blink."
+      ]
+    },
+    {
+      "scene_id": "leverage",
+      "scene": "1 Hook",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "lean_in",
+          "expression": "angry",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "lean_in",
+          "expression": "stern",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.shipping_container"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "split_two_shot",
+        "movement": "push_in"
+      },
+      "action": "Trump and Xi hold their ground as tariffs and minerals frame the split map.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 6.467,
+      "end": 11.3,
+      "narration": "Here, tariffs and critical minerals become two kinds of leverage.",
+      "subtitles": [
+        "Here,",
+        "tariffs and",
+        "critical",
+        "minerals become",
+        "two kinds",
+        "of leverage."
+      ]
+    },
+    {
+      "scene_id": "terms_of_trade",
+      "scene": "1 Hook",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [],
+      "effects": [
+        "effect.trade_route"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "pan_right"
+      },
+      "action": "The map links distant suppliers and ports through moving trade routes.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 11.3,
+      "end": 16.267,
+      "narration": "The contest was about more than a shipment: who could shape the terms of trade?",
+      "subtitles": [
+        "The contest",
+        "was about",
+        "more than",
+        "a shipment:",
+        "who could",
+        "shape the",
+        "terms of",
+        "trade?"
       ]
     },
     {
@@ -132,8 +203,8 @@
       "action": "Trump lifts a stack of tariff papers and slams it on the desk.",
       "depiction": "Animated symbol, no real event",
       "transition": "hard_cut",
-      "start": 5.433,
-      "end": 8.767,
+      "start": 16.267,
+      "end": 20.267,
       "narration": "In 2025, their trade fight escalated.",
       "subtitles": [
         "In 2025,",
@@ -161,13 +232,76 @@
       "action": "A tariff tag lands on a container of Chinese goods.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 8.767,
-      "end": 11.333,
+      "start": 20.267,
+      "end": 23.3,
       "narration": "Washington hit Chinese goods with tariffs.",
       "subtitles": [
         "Washington hit",
         "Chinese goods",
         "with tariffs."
+      ]
+    },
+    {
+      "scene_id": "routes",
+      "scene": "2 The fight begins",
+      "environment_id": "environment.global_trade_port",
+      "characters": [],
+      "props": [
+        "prop.shipping_container",
+        "prop.tariff_tag"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "A tariff tag overlays a container as cargo continues through the port.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 23.3,
+      "end": 28.7,
+      "narration": "Trade routes connect suppliers, ports and makers across distant borders.",
+      "subtitles": [
+        "Trade routes",
+        "connect",
+        "suppliers,",
+        "ports and",
+        "makers",
+        "across distant",
+        "borders."
+      ]
+    },
+    {
+      "scene_id": "chain",
+      "scene": "2 The fight begins",
+      "environment_id": "environment.global_trade_port",
+      "characters": [],
+      "props": [
+        "prop.cargo_ship",
+        "prop.shipping_container",
+        "prop.boom_barrier"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "crane_up"
+      },
+      "action": "A barrier slows movement at one port while other routes remain open.",
+      "depiction": "Illustrative",
+      "transition": "hard_cut",
+      "start": 28.7,
+      "end": 32.167,
+      "narration": "Pressure in one place can travel through the larger chain.",
+      "subtitles": [
+        "Pressure in",
+        "one place",
+        "can travel",
+        "through the",
+        "larger chain."
       ]
     },
     {
@@ -193,8 +327,8 @@
       "action": "Xi at a lectern, gestures, no speech.",
       "depiction": "Animated symbol, no real event",
       "transition": "hard_cut",
-      "start": 11.333,
-      "end": 13.533,
+      "start": 32.167,
+      "end": 34.9,
       "narration": "Beijing answered with its own measures —",
       "subtitles": [
         "Beijing",
@@ -223,8 +357,8 @@
       "action": "A barrier with the sign LICENSE REQUIRED comes down in front of the crates: control, not a stop.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 13.533,
-      "end": 15.4,
+      "start": 34.9,
+      "end": 37.033,
       "narration": "and tightened control over minerals",
       "subtitles": [
         "and tightened",
@@ -251,8 +385,8 @@
       "action": "Car, phone and chip appear on the belt on their words.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 15.4,
-      "end": 18.833,
+      "start": 37.033,
+      "end": 40.9,
       "narration": "vital to cars, electronics, and modern technology.",
       "subtitles": [
         "vital to",
@@ -260,6 +394,70 @@
         "electronics,",
         "and modern",
         "technology."
+      ]
+    },
+    {
+      "scene_id": "controls",
+      "scene": "3 The answer",
+      "environment_id": "environment.rare_earth_mine",
+      "characters": [],
+      "props": [
+        "prop.rare_earth_minerals",
+        "prop.boom_barrier",
+        "prop.traffic_van"
+      ],
+      "effects": [
+        "effect.puffs"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "A LICENSE REQUIRED barrier signals tighter controls, not a total export halt.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 40.9,
+      "end": 44.767,
+      "narration": "Tighter controls did not mean every export stopped.",
+      "subtitles": [
+        "Tighter",
+        "controls did",
+        "not mean",
+        "every export",
+        "stopped."
+      ]
+    },
+    {
+      "scene_id": "materials",
+      "scene": "3 The answer",
+      "environment_id": "environment.industrial_factory",
+      "characters": [],
+      "props": [
+        "prop.rare_earth_minerals",
+        "prop.city_car",
+        "prop.smartphone",
+        "prop.microchip"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "track_right"
+      },
+      "action": "Minerals travel toward a car, phone and chip on a factory belt.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 44.767,
+      "end": 50.233,
+      "narration": "But they placed new uncertainty around materials used far beyond the mine.",
+      "subtitles": [
+        "But they",
+        "placed new",
+        "uncertainty",
+        "around",
+        "materials",
+        "used far",
+        "beyond the",
+        "mine."
       ]
     },
     {
@@ -275,17 +473,16 @@
         "shot": "wide",
         "movement": "pan_right"
       },
-      "action": "Routes turn red and stop while shock rings leave both capitals.",
+      "action": "Routes slow and shift toward amber while shock rings leave both capitals.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 18.833,
-      "end": 22.0,
-      "narration": "The pressure reached far beyond two capitals.",
+      "start": 50.233,
+      "end": 52.367,
+      "narration": "The pressure reached far beyond",
       "subtitles": [
         "The pressure",
         "reached far",
-        "beyond two",
-        "capitals."
+        "beyond"
       ]
     },
     {
@@ -309,10 +506,11 @@
       "action": "A worker at a stopped belt, warning lamp flashing.",
       "depiction": "Illustrative",
       "transition": "hard_cut",
-      "start": 22.0,
-      "end": 22.633,
-      "narration": "Factories,",
+      "start": 52.367,
+      "end": 54.633,
+      "narration": "two capitals. Factories,",
       "subtitles": [
+        "two capitals.",
         "Factories,"
       ]
     },
@@ -339,12 +537,13 @@
       "action": "A farmer between unsold sacks.",
       "depiction": "Illustrative",
       "transition": "hard_cut",
-      "start": 22.633,
-      "end": 23.267,
-      "narration": "farmers, and",
+      "start": 54.633,
+      "end": 56.4,
+      "narration": "farmers, and global supply",
       "subtitles": [
         "farmers,",
-        "and"
+        "and global",
+        "supply"
       ]
     },
     {
@@ -364,17 +563,85 @@
         "shot": "wide",
         "movement": "crane_up"
       },
-      "action": "Ships queue behind a closed barrier.",
+      "action": "Some ships wait at one port barrier while cargo continues along other routes.",
       "depiction": "Illustrative",
       "transition": "hard_cut",
-      "start": 23.267,
-      "end": 26.167,
-      "narration": "global supply chains were caught in the crossfire.",
+      "start": 56.4,
+      "end": 58.633,
+      "narration": "chains were caught in the crossfire.",
       "subtitles": [
-        "global supply",
         "chains were",
         "caught in",
         "the crossfire."
+      ]
+    },
+    {
+      "scene_id": "different_links",
+      "scene": "4 Crossfire",
+      "environment_id": "environment.industrial_factory",
+      "characters": [
+        {
+          "asset_id": "character.leo",
+          "animation": "shrug",
+          "expression": "nervous",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "action": "A worker watches one production line; this is an illustration, not a measured loss.",
+      "depiction": "Illustrative",
+      "transition": "hard_cut",
+      "start": 58.633,
+      "end": 63.2,
+      "narration": "Factories, farmers and shippers occupy different links.",
+      "subtitles": [
+        "Factories,",
+        "farmers",
+        "and shippers",
+        "occupy",
+        "different",
+        "links."
+      ]
+    },
+    {
+      "scene_id": "exposure",
+      "scene": "4 Crossfire",
+      "environment_id": "environment.soybean_farm",
+      "characters": [
+        {
+          "asset_id": "character.max",
+          "animation": "slump",
+          "expression": "sad to nervous",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.soybean_sack"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "action": "A farmer stands among soybean sacks; impacts are not shown as universal.",
+      "depiction": "Illustrative",
+      "transition": "hard_cut",
+      "start": 63.2,
+      "end": 68.667,
+      "narration": "Their exposure was not identical; each depends on trade moving predictably.",
+      "subtitles": [
+        "Their exposure",
+        "was not",
+        "identical;",
+        "each depends",
+        "on trade",
+        "moving",
+        "predictably."
       ]
     },
     {
@@ -409,8 +676,8 @@
       "action": "Both leaders at a neutral table.",
       "depiction": "Animated reconstruction",
       "transition": "hard_cut",
-      "start": 26.167,
-      "end": 27.7,
+      "start": 68.667,
+      "end": 70.767,
       "narration": "Then came the meetings.",
       "subtitles": [
         "Then came",
@@ -448,8 +715,8 @@
       "action": "From one to the other, then the paper between them.",
       "depiction": "Animated reconstruction",
       "transition": "hard_cut",
-      "start": 27.7,
-      "end": 30.133,
+      "start": 70.767,
+      "end": 73.567,
       "narration": "Trump and Xi negotiated pauses,",
       "subtitles": [
         "Trump and",
@@ -473,12 +740,13 @@
       "action": "The routes turn green and run again.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 30.133,
-      "end": 31.4,
-      "narration": "reopened channels,",
+      "start": 73.567,
+      "end": 75.133,
+      "narration": "reopened channels, and",
       "subtitles": [
         "reopened",
-        "channels,"
+        "channels,",
+        "and"
       ]
     },
     {
@@ -512,14 +780,87 @@
       "action": "A proposal moves to the middle of the table.",
       "depiction": "Animated reconstruction",
       "transition": "hard_cut",
-      "start": 31.4,
-      "end": 33.733,
-      "narration": "and tried to stop the economic damage.",
+      "start": 75.133,
+      "end": 77.667,
+      "narration": "tried to stop the economic damage.",
       "subtitles": [
-        "and tried",
-        "to stop",
-        "the economic",
+        "tried to",
+        "stop the",
+        "economic",
         "damage."
+      ]
+    },
+    {
+      "scene_id": "channels_open",
+      "scene": "5 The talks",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [],
+      "effects": [
+        "effect.trade_route"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "Trade-route lights return as communication channels reopen.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 77.667,
+      "end": 80.7,
+      "narration": "Meetings offered a way to keep channels open",
+      "subtitles": [
+        "Meetings",
+        "offered a",
+        "way to",
+        "keep channels",
+        "open"
+      ]
+    },
+    {
+      "scene_id": "pause_not_settlement",
+      "scene": "5 The talks",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point",
+          "expression": "suspicious",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "shrug",
+          "expression": "suspicious",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.trade_agreement"
+      ],
+      "effects": [
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "close_up",
+        "movement": "pan_right"
+      },
+      "action": "At an animated-reconstruction table, a draft pause sits between the leaders.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 80.7,
+      "end": 87.2,
+      "narration": "and limit immediate damage. A pause can ease pressure without resolving its causes.",
+      "subtitles": [
+        "and limit",
+        "immediate",
+        "damage.",
+        "A pause",
+        "can ease",
+        "pressure",
+        "without",
+        "resolving its",
+        "causes."
       ]
     },
     {
@@ -556,8 +897,8 @@
       "action": "The extension stands between them, cameras flash.",
       "depiction": "Animated reconstruction",
       "transition": "hard_cut",
-      "start": 33.733,
-      "end": 37.433,
+      "start": 87.2,
+      "end": 92.7,
       "narration": "In December 2026, they extended the trade truce for six more months,",
       "subtitles": [
         "In December",
@@ -587,13 +928,90 @@
       "action": "Pages flip from December 2026 to July 2027; the 10th is ringed.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 37.433,
-      "end": 39.333,
+      "start": 92.7,
+      "end": 95.433,
       "narration": "through July 10, 2027.",
       "subtitles": [
         "through July",
         "10,",
         "2027."
+      ]
+    },
+    {
+      "scene_id": "commitments",
+      "scene": "6 The extension",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "wave",
+          "expression": "content",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "nod",
+          "expression": "content",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.trade_agreement",
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "effects": [
+        "effect.camera_flash",
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "wide_to_medium",
+        "movement": "push_in"
+      },
+      "action": "The leaders review a limited extension, not a final peace agreement.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 95.433,
+      "end": 102.433,
+      "narration": "The extension kept existing tariff arrangements and critical-mineral commitments in place.",
+      "subtitles": [
+        "The extension",
+        "kept existing",
+        "tariff",
+        "arrangements",
+        "and",
+        "critical-mineral",
+        "commitments in",
+        "place."
+      ]
+    },
+    {
+      "scene_id": "six_months",
+      "scene": "6 The extension",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [
+        "prop.wall_calendar",
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium_to_close",
+        "movement": "push_in"
+      },
+      "action": "Calendar pages mark the six-month window and its July 2027 endpoint.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 102.433,
+      "end": 106.7,
+      "narration": "Six months created time, not a final settlement.",
+      "subtitles": [
+        "Six months",
+        "created time,",
+        "not a",
+        "final",
+        "settlement."
       ]
     },
     {
@@ -627,15 +1045,14 @@
       "action": "The paper is stamped 6 MONTHS; the two glance at each other.",
       "depiction": "Animated reconstruction",
       "transition": "hard_cut",
-      "start": 39.333,
-      "end": 42.433,
+      "start": 106.7,
+      "end": 109.167,
       "narration": "But this was not a final peace deal.",
       "subtitles": [
-        "But",
-        "this was",
-        "not a",
-        "final peace",
-        "deal."
+        "But this",
+        "was not",
+        "a final",
+        "peace deal."
       ]
     },
     {
@@ -668,8 +1085,8 @@
       "action": "A glass dome with a padlock drops over an AI chip.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 42.433,
-      "end": 46.3,
+      "start": 109.167,
+      "end": 113.433,
       "narration": "Disputes over advanced chips and technology controls remained.",
       "subtitles": [
         "Disputes over",
@@ -677,6 +1094,164 @@
         "and technology",
         "controls",
         "remained."
+      ]
+    },
+    {
+      "scene_id": "chips_equipment",
+      "scene": "7 Not solved",
+      "environment_id": "environment.semiconductor_factory",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point",
+          "expression": "suspicious to stern",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "think",
+          "expression": "stern",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.microchip",
+        "prop.semiconductor_wafer"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "close_to_wide",
+        "movement": "pull_back"
+      },
+      "action": "A control dome covers an AI chip as technology restrictions remain contested.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 113.433,
+      "end": 119.433,
+      "narration": "Advanced AI chips and the equipment used to make semiconductors remained disputed.",
+      "subtitles": [
+        "Advanced AI",
+        "chips",
+        "and the",
+        "equipment used",
+        "to make",
+        "semiconductors",
+        "remained",
+        "disputed."
+      ]
+    },
+    {
+      "scene_id": "technology_questions",
+      "scene": "7 Not solved",
+      "environment_id": "environment.neutral_meeting_room",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "look",
+          "expression": "suspicious",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "look",
+          "expression": "suspicious",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.paper_stack"
+      ],
+      "effects": [
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "close_up",
+        "movement": "tilt_up"
+      },
+      "action": "The leaders face an unresolved technology question across the table.",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 119.433,
+      "end": 122.933,
+      "narration": "One truce could not settle every technology question.",
+      "subtitles": [
+        "One truce",
+        "could not",
+        "settle every",
+        "technology",
+        "question."
+      ]
+    },
+    {
+      "scene_id": "deadline",
+      "scene": "8 The message",
+      "environment_id": "environment.global_trade_map",
+      "characters": [],
+      "props": [
+        "prop.wall_calendar",
+        "prop.us_flag",
+        "prop.china_flag"
+      ],
+      "effects": [],
+      "camera": {
+        "shot": "medium_to_close",
+        "movement": "push_in"
+      },
+      "action": "The calendar gives the pause an end date.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 122.933,
+      "end": 125.633,
+      "narration": "A pause has a date on the calendar;",
+      "subtitles": [
+        "A pause",
+        "has a",
+        "date on",
+        "the calendar;"
+      ]
+    },
+    {
+      "scene_id": "disputes_wait",
+      "scene": "8 The message",
+      "environment_id": "environment.global_trade_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "look",
+          "expression": "deadpan to suspicious",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.xi_jinping_2026",
+          "animation": "look",
+          "expression": "deadpan to suspicious",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.shipping_container"
+      ],
+      "effects": [
+        "effect.trade_route",
+        "effect.screen_label"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "slow_pull_back"
+      },
+      "action": "The map stays open; its trade routes continue moving.",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 125.633,
+      "end": 130.167,
+      "narration": "a solution would have to answer the disputes still waiting beyond it.",
+      "subtitles": [
+        "a solution",
+        "would have",
+        "to answer",
+        "the disputes",
+        "still waiting",
+        "beyond it."
       ]
     },
     {
@@ -708,8 +1283,8 @@
       "action": "Both look down into the gap and step back from it.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 46.3,
-      "end": 49.067,
+      "start": 130.167,
+      "end": 133.6,
       "narration": "Two powerful leaders had stepped back from the edge.",
       "subtitles": [
         "Two powerful",
@@ -751,8 +1326,8 @@
       "action": "The gap still glows between them. A PAUSE, NOT A SOLUTION.",
       "depiction": "Symbolic",
       "transition": "hard_cut",
-      "start": 49.067,
-      "end": 54.2,
+      "start": 133.6,
+      "end": 139.4,
       "narration": "For now, the world gets a pause — not a solution.",
       "subtitles": [
         "For now,",
@@ -764,5 +1339,5 @@
       ]
     }
   ],
-  "duration": 54.2
+  "duration": 139.4
 }

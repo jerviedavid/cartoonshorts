@@ -1,0 +1,138 @@
+{
+ "id": "trump_cuba_crisis",
+ "title": "TRUMP VS. CUBA: The Crisis That Could Change the Caribbean",
+ "logline": "US jets struck Havana on 28 December 2026. What each side says, what is doubted, and what it means for the people living between them.",
+ "voice": {
+  "exaggeration": 0.5,
+  "tempo": 1.04,
+  "gap": 0.2,
+  "tail": 1.9
+ },
+ "length": [60, 70],
+ "pronounce": {
+  "28th": "twenty-eighth",
+  "Díaz-Canel": "Dee-ahz-Kah-nell",
+  "US": "U-S",
+  "1962": "nineteen-sixty-two",
+  "UN": "U-N",
+  "CIA": "C-I-A",
+  "CBS": "C-B-S"
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "shots": [
+    {"shot": "hook_map", "say": "Just ninety miles from Florida, a crisis is unfolding"},
+    {"shot": "hook_faceoff", "say": "that could change the Caribbean forever."}
+   ]
+  },
+  {
+   "id": "attack",
+   "shots": [
+    {"shot": "jets", "say": "Before dawn on December 28th,"},
+    {"shot": "strike", "say": "American jets struck Havana."}
+   ]
+  },
+  {
+   "id": "claim",
+   "shots": [
+    {"shot": "podium", "say": "President Trump says they hit a drone and missile program"},
+    {"shot": "claim", "say": "threatening the United States."}
+   ]
+  },
+  {
+   "id": "denial",
+   "shots": [
+    {"shot": "denial", "say": "Cuba denies it has offensive weapons,"},
+    {"shot": "crime", "say": "and President Díaz-Canel calls the attack an international crime."}
+   ]
+  },
+  {
+   "id": "roots",
+   "shots": [
+    {"shot": "embargo", "say": "The roots go deep: a US embargo since 1962,"},
+    {"shot": "oil", "say": "and a year-long squeeze on Cuba's oil."}
+   ]
+  },
+  {
+   "id": "people",
+   "shots": [
+    {"shot": "people", "say": "But look past the politicians."},
+    {"shot": "blackout", "say": "Families were already enduring long blackouts,"},
+    {"shot": "pharmacy", "say": "and the UN says most essential medicines were missing."}
+   ]
+  },
+  {
+   "id": "blame",
+   "shots": [
+    {"shot": "blame", "say": "Analysts point to US sanctions — and to Cuba's state-run economy."}
+   ]
+  },
+  {
+   "id": "severed",
+   "shots": [
+    {"shot": "severed", "say": "After the strikes, Cuba cut its remaining diplomatic ties with Washington."}
+   ]
+  },
+  {
+   "id": "doubts",
+   "shots": [
+    {"shot": "capitol", "say": "Democratic intelligence leaders say they saw no imminent threat,"},
+    {"shot": "cia", "say": "and officials told CBS the CIA doubted Cuban drones could even reach America."}
+   ]
+  },
+  {
+   "id": "next",
+   "shots": [
+    {"shot": "notdone", "say": "Mr. Trump says, we're not finished."},
+    {"shot": "dialogue", "say": "Havana says respectful dialogue is still possible."}
+   ]
+  },
+  {
+   "id": "end",
+   "shots": [
+    {"shot": "edge", "say": "Because when two countries stand this close to the edge,"},
+    {"shot": "borders", "say": "the consequences never stop at their borders."}
+   ]
+  }
+ ],
+ "music": {"asset": "audio.tense_pulse", "gain": -15},
+ "sounds": [
+  {"asset": "audio.impact_boom", "shot": "hook_map", "at": 0.0, "gain": -15},
+  {"asset": "audio.whoosh", "shot": "hook_faceoff", "at": 0.0, "gain": -21},
+  {"asset": "audio.whoosh", "shot": "jets", "at": 0.1, "gain": -9},
+  {"asset": "audio.whoosh", "shot": "jets", "at": 0.9, "gain": -12},
+  {"asset": "audio.impact_boom", "shot": "strike", "at": 1.0, "gain": -8},
+  {"asset": "audio.impact_boom", "shot": "strike", "at": 1.32, "gain": -14},
+  {"asset": "audio.camera_click", "shot": "podium", "at": 1.79, "gain": -13},
+  {"asset": "audio.camera_click", "shot": "podium", "at": 2.5, "gain": -13},
+  {"asset": "audio.whoosh", "shot": "claim", "at": 0.05, "gain": -15},
+  {"asset": "audio.stamp_thud", "shot": "denial", "at": 0.46, "gain": -11},
+  {"asset": "audio.stamp_thud", "shot": "embargo", "at": 1.85, "gain": -11},
+  {"asset": "audio.ship_horn", "shot": "oil", "at": 0.2, "gain": -18},
+  {"asset": "audio.whoosh", "shot": "people", "at": 0.45, "gain": -14},
+  {"asset": "audio.lamp_on", "shot": "blackout", "at": 1.58, "gain": -10},
+  {"asset": "audio.paper_flip", "shot": "pharmacy", "at": 0.9, "gain": -13},
+  {"asset": "audio.metal_clang", "shot": "blame", "at": 1.19, "gain": -20},
+  {"asset": "audio.metal_clang", "shot": "blame", "at": 2.9, "gain": -20},
+  {"asset": "audio.metal_clang", "shot": "severed", "at": 1.47, "gain": -15},
+  {"asset": "audio.stamp_thud", "shot": "severed", "at": 2.95, "gain": -11},
+  {"asset": "audio.paper_flip", "shot": "capitol", "at": 0.35, "gain": -12},
+  {"asset": "audio.stamp_thud", "shot": "capitol", "at": 2.38, "gain": -11},
+  {"asset": "audio.whoosh", "shot": "cia", "at": 3.2, "gain": -15},
+  {"asset": "audio.impact_boom", "shot": "notdone", "at": 1.05, "gain": -17},
+  {"asset": "audio.impact_boom", "shot": "edge", "at": 2.4, "gain": -13},
+  {"asset": "audio.whoosh", "shot": "borders", "at": 0.05, "gain": -13}
+ ],
+ "film_assets": [
+  "Scene trump_cuba_crisis.cpp: 21 shot layouts, map paths and range circle, evidence cards, boom barrier, balance weights, desk and empty chair, cliffs"
+ ],
+ "notes": [
+  "Pure 2D: every shot is one flat drawing on the engine's canvas, shown as a full-screen card. No 3D sets or 3D cameras are used.",
+  "Facts are as of 1 January 2027; sources and attribution are in research.md. Strikes, statements and reactions are shown as animated reconstructions, maps and ranges are simplified illustrations.",
+  "Real people are caricatures. On-screen quotes are the reported words only; the residents, pharmacist and family are invented illustrative characters.",
+  "Narration was generated locally with Chatterbox from the reference recording assets/library/narration_voice/zd3.wav in the user's roblox-style-video project. Confirm you own or may clone that voice before publishing.",
+  "The Chatterbox environment used is a temporary one from an earlier session; set CHATTERBOX_ENV to a permanent install before re-speaking any line.",
+  "studio.py gained an optional story.json \"length\" range (default stays 40 to 60 s) so this 60 to 70 s film can pass its length check."
+ ]
+}

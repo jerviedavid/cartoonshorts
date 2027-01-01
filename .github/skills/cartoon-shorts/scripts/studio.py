@@ -203,8 +203,9 @@ def cmd_time(a):
         inside = " ".join(f"{w}@{s - f:.2f}" for w, s, _ in words if f <= s + 0.05 < e)
         print(f"{n:<10} {f:6.2f}  {e - f:5.2f} s   {inside}")
     print(f"\n{rows[-1][2]:.2f} s, {len(rows)} shots, {len(words)} words.")
-    if not 40 <= rows[-1][2] < 60:
-        stop("The film has to last 40 to 60 seconds: change the text or voice.tempo.")
+    lo, hi = limits(story)
+    if not lo <= rows[-1][2] < hi:
+        stop(f"The film has to last {lo} to {hi} seconds: change the text or voice.tempo.")
 
 
 # ---------------------------------------------------------------- finish
@@ -230,7 +231,12 @@ def mix(folder, story, rows, length):
     return voice + bed
 
 
-def check_film(path, length):
+def limits(story):
+    """Allowed film length in seconds: story.json "length": [from, to], default 40 to 60."""
+    return story.get("length", [40, 60])
+
+
+def check_film(path, length, allowed=(40, 60)):
     """Facts about the finished file. Returns (facts, problems)."""
     info = json.loads(run("ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", path).stdout)
     v = next(s for s in info["streams"] if s["codec_type"] == "video"); au = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
@@ -240,7 +246,7 @@ def check_film(path, length):
     facts = {"seconds": round(float(info["format"]["duration"]), 3), "size": f"{v['width']}x{v['height']}", "fps": v["r_frame_rate"], "video": v["codec_name"], "pixels": v["pix_fmt"], "audio": au and au["codec_name"], "frames": int(v.get("nb_frames", 0)), "loudness_lufs": float(loud[-1]) if loud else None, "true_peak_db": float(peak[-1]) if peak else None, "black_at": black, "frozen_at": frozen, "megabytes": round(int(info["format"]["size"]) / 1e6, 1)}
     want = {"size": "1080x1920", "fps": "30/1", "video": "h264", "audio": "aac"}
     bad = [f"{k} is {facts[k]}, not {w}" for k, w in want.items() if facts[k] != w]
-    if not 40 <= facts["seconds"] <= 60:
+    if not allowed[0] <= facts["seconds"] <= allowed[1]:
         bad.append(f"it lasts {facts['seconds']} s")
     if abs(facts["seconds"] - length) > 0.1:
         bad.append(f"it lasts {facts['seconds']} s, the storyboard {length} s")
@@ -299,7 +305,7 @@ def cmd_report(a):
     """Only the report, from the finished film as it is."""
     folder = Path(a.story).resolve()
     story, board = load(folder / "story.json"), load(folder / "storyboard.json")
-    facts, bad = check_film(folder / "out" / f"{story['id']}_final.mp4", board["duration"])
+    facts, bad = check_film(folder / "out" / f"{story['id']}_final.mp4", board["duration"], limits(story))
     write_report(folder, story, board, facts, bad)
     print(folder / "production_report.md")
 
@@ -316,7 +322,7 @@ def cmd_finish(a):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         write_wav(Path(tmp) / "mix.wav", mix(folder, story, rows, length) * 0.7)
         run("ffmpeg", "-v", "error", "-y", "-i", silent, "-i", Path(tmp) / "mix.wav", "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-af", f"loudnorm=I=-15:TP=-1.5:LRA=11,aresample={RATE}", "-c:a", "aac", "-b:a", "192k", "-t", f"{length:.4f}", "-movflags", "+faststart", final)
-    facts, bad = check_film(final, length)
+    facts, bad = check_film(final, length, limits(story))
     run(sys.executable, HERE / "short.py", "sheet", final, "--every", "1.0", "--cols", "10")
     book, used, new = write_report(folder, story, board, facts, bad)
     save(folder / "asset_manifest.json", {"story_id": name, "assets": [{"asset_id": i, "version": book[i]["version"], "hash": book[i].get("hash"), "status": "new reusable" if i in new else "reused from library", "used_in": used[i]} for i in sorted(used)], "film_specific": story.get("film_assets", [])})

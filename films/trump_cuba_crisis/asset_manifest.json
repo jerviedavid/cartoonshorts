@@ -1,0 +1,317 @@
+{
+  "story_id": "trump_cuba_crisis",
+  "assets": [
+    {
+      "asset_id": "audio.camera_click",
+      "version": 1,
+      "hash": "c5c03f4352a8",
+      "status": "reused from library",
+      "used_in": [
+        "podium",
+        "podium"
+      ]
+    },
+    {
+      "asset_id": "audio.impact_boom",
+      "version": 1,
+      "hash": "39fe826350d4",
+      "status": "reused from library",
+      "used_in": [
+        "hook_map",
+        "strike",
+        "strike",
+        "notdone",
+        "edge"
+      ]
+    },
+    {
+      "asset_id": "audio.lamp_on",
+      "version": 1,
+      "hash": "7cb39ef352fb",
+      "status": "reused from library",
+      "used_in": [
+        "blackout"
+      ]
+    },
+    {
+      "asset_id": "audio.metal_clang",
+      "version": 1,
+      "hash": "fdab85fb2582",
+      "status": "reused from library",
+      "used_in": [
+        "blame",
+        "blame",
+        "severed"
+      ]
+    },
+    {
+      "asset_id": "audio.paper_flip",
+      "version": 1,
+      "hash": "6c1dcb4fe689",
+      "status": "reused from library",
+      "used_in": [
+        "pharmacy",
+        "capitol"
+      ]
+    },
+    {
+      "asset_id": "audio.ship_horn",
+      "version": 1,
+      "hash": "343a4f6849f4",
+      "status": "reused from library",
+      "used_in": [
+        "oil"
+      ]
+    },
+    {
+      "asset_id": "audio.stamp_thud",
+      "version": 1,
+      "hash": "54b5bfc98bf5",
+      "status": "reused from library",
+      "used_in": [
+        "denial",
+        "embargo",
+        "severed",
+        "capitol"
+      ]
+    },
+    {
+      "asset_id": "audio.tense_pulse",
+      "version": 1,
+      "hash": "b7949e2efa4f",
+      "status": "reused from library",
+      "used_in": [
+        "all"
+      ]
+    },
+    {
+      "asset_id": "audio.whoosh",
+      "version": 1,
+      "hash": "06f158e1f39d",
+      "status": "reused from library",
+      "used_in": [
+        "hook_faceoff",
+        "jets",
+        "jets",
+        "claim",
+        "people",
+        "cia",
+        "borders"
+      ]
+    },
+    {
+      "asset_id": "character.diaz_canel_2027",
+      "version": 1,
+      "hash": "69944032d1b0",
+      "status": "new reusable",
+      "used_in": [
+        "hook_faceoff",
+        "denial",
+        "crime",
+        "people",
+        "dialogue",
+        "edge"
+      ]
+    },
+    {
+      "asset_id": "character.doctor_fern",
+      "version": 1,
+      "hash": "d49ca6f08fd2",
+      "status": "reused from library",
+      "used_in": [
+        "pharmacy"
+      ]
+    },
+    {
+      "asset_id": "character.gus",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused from library",
+      "used_in": [
+        "people",
+        "pharmacy",
+        "blame"
+      ]
+    },
+    {
+      "asset_id": "character.ivy",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused from library",
+      "used_in": [
+        "people",
+        "blackout",
+        "blame"
+      ]
+    },
+    {
+      "asset_id": "character.leo",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused from library",
+      "used_in": [
+        "people",
+        "blackout",
+        "blame"
+      ]
+    },
+    {
+      "asset_id": "character.max",
+      "version": 1,
+      "hash": "9efa154811c4",
+      "status": "reused from library",
+      "used_in": [
+        "people"
+      ]
+    },
+    {
+      "asset_id": "character.trump_2026",
+      "version": 1,
+      "hash": "856c8314e2ea",
+      "status": "reused from library",
+      "used_in": [
+        "hook_faceoff",
+        "podium",
+        "people",
+        "notdone",
+        "edge"
+      ]
+    },
+    {
+      "asset_id": "effect.stage2d",
+      "version": 1,
+      "hash": "efa8dfed4f06",
+      "status": "new reusable",
+      "used_in": [
+        "hook_map",
+        "hook_faceoff",
+        "jets",
+        "strike",
+        "podium",
+        "claim",
+        "denial",
+        "crime",
+        "embargo",
+        "oil",
+        "people",
+        "blackout",
+        "pharmacy",
+        "blame",
+        "severed",
+        "capitol",
+        "cia",
+        "notdone",
+        "dialogue",
+        "edge",
+        "borders"
+      ]
+    },
+    {
+      "asset_id": "environment.flat_caribbean_map",
+      "version": 1,
+      "hash": "8692c4c91aa9",
+      "status": "new reusable",
+      "used_in": [
+        "hook_map",
+        "hook_faceoff",
+        "claim",
+        "cia",
+        "borders"
+      ]
+    },
+    {
+      "asset_id": "environment.flat_havana",
+      "version": 1,
+      "hash": "cb2eda64a194",
+      "status": "new reusable",
+      "used_in": [
+        "jets",
+        "strike",
+        "crime",
+        "embargo",
+        "oil",
+        "people",
+        "blame",
+        "dialogue",
+        "edge"
+      ]
+    },
+    {
+      "asset_id": "environment.flat_interiors",
+      "version": 1,
+      "hash": "fa40f7d4b895",
+      "status": "new reusable",
+      "used_in": [
+        "blackout",
+        "pharmacy"
+      ]
+    },
+    {
+      "asset_id": "environment.flat_washington",
+      "version": 1,
+      "hash": "c270a36281dd",
+      "status": "new reusable",
+      "used_in": [
+        "podium",
+        "denial",
+        "severed",
+        "capitol",
+        "notdone"
+      ]
+    },
+    {
+      "asset_id": "prop.flat_flags",
+      "version": 1,
+      "hash": "3b6e80491bfb",
+      "status": "new reusable",
+      "used_in": [
+        "hook_map",
+        "hook_faceoff",
+        "podium",
+        "denial",
+        "crime",
+        "severed"
+      ]
+    },
+    {
+      "asset_id": "prop.flat_military",
+      "version": 1,
+      "hash": "a57e84b085dc",
+      "status": "new reusable",
+      "used_in": [
+        "jets",
+        "strike",
+        "podium",
+        "claim",
+        "cia"
+      ]
+    },
+    {
+      "asset_id": "prop.flat_objects",
+      "version": 1,
+      "hash": "16259c310971",
+      "status": "new reusable",
+      "used_in": [
+        "podium",
+        "denial",
+        "embargo",
+        "oil",
+        "blackout",
+        "blame",
+        "severed",
+        "capitol",
+        "dialogue"
+      ]
+    },
+    {
+      "asset_id": "wardrobe.formal_suit",
+      "version": 1,
+      "hash": "cc7b31ac9727",
+      "status": "reused from library",
+      "used_in": []
+    }
+  ],
+  "film_specific": [
+    "Scene trump_cuba_crisis.cpp: 21 shot layouts, map paths and range circle, evidence cards, boom barrier, balance weights, desk and empty chair, cliffs"
+  ]
+}

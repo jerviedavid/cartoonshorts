@@ -119,7 +119,7 @@ void routes(World& w, std::function<double(double)> flow) {
   }
 }
 W mapShot() {
-  auto w = std::make_shared<World>("office"); tradeMapLight(*w); w->add(globalTradeMap().node); routes(*w, [](double t) { return 1 - smoothstep(0.7, 1.3, t); });
+  auto w = std::make_shared<World>("office"); tradeMapLight(*w); w->add(globalTradeMap().node); routes(*w, [](double t) { return 0.65 - 0.15 * smoothstep(0.7, 1.3, t); });
   w->camera = cameraPath({{.t = 0, .p = {-2.6, 4.0, -0.7}, .look = vec3{-2.4, 4.0, -4}, .fov = 66, .creep = 0.2}, {.t = 1.6, .p = {0.4, 3.9, 0.4}, .look = vec3{0.4, 3.75, -4}, .fov = 72, .move = 1.2, .creep = -0.1, .ease = "soft"}, {.t = 2.9, .p = {3.2, 3.8, -0.1}, .look = vec3{3.3, 3.6, -4}, .fov = 72, .move = 0.95, .creep = 0.1, .ease = "soft"}}); return w;
 }
 W factoryShot() {
@@ -230,7 +230,7 @@ W pauseShot() {
 }  // namespace
 
 RK_SCENE(trump_xi_trade_war) {
-  Film f = joinShots({{"trump_hook", 1.4, trumpHookShot}, {"xi_hook", 1.4, xiHookShot}, {"faceoff", 2.6, faceoffShot}, {"office", 3.3, officeShot}, {"tariff", 2.6, tariffShot}, {"hall", 2.2, hallShot}, {"minerals", 1.9, mineralsShot}, {"uses", 3.4, usesShot}, {"map", 3.2, mapShot}, {"factory", 0.6, factoryShot}, {"farm", 0.7, farmShot}, {"port", 2.9, portShot}, {"meeting", 1.5, meetingShot}, {"pauses", 2.4, pausesShot}, {"channels", 1.2, channelsShot}, {"damage", 2.3, damageShot}, {"truce", 3.7, truceShot}, {"calendar", 1.9, calendarShot}, {"notpeace", 3.0, notpeaceShot}, {"chips", 3.9, chipsShot}, {"stepback", 2.7, stepbackShot}, {"pause", 5.0, pauseShot}});
+  Film f = joinShots({{"trump_hook", 1.4, trumpHookShot}, {"xi_hook", 1.4, xiHookShot}, {"faceoff", 2.6, faceoffShot}, {"leverage", 3.8, faceoffShot}, {"terms_of_trade", 3.8, mapShot}, {"office", 3.3, officeShot}, {"tariff", 2.6, tariffShot}, {"routes", 3.8, tariffShot}, {"chain", 3.8, portShot}, {"hall", 2.2, hallShot}, {"minerals", 1.9, mineralsShot}, {"uses", 3.4, usesShot}, {"controls", 3.8, mineralsShot}, {"materials", 3.8, usesShot}, {"map", 3.2, mapShot}, {"factory", 0.6, factoryShot}, {"farm", 0.7, farmShot}, {"port", 2.9, portShot}, {"different_links", 3.8, factoryShot}, {"exposure", 3.8, farmShot}, {"meeting", 1.5, meetingShot}, {"pauses", 2.4, pausesShot}, {"channels", 1.2, channelsShot}, {"damage", 2.3, damageShot}, {"channels_open", 3.8, channelsShot}, {"pause_not_settlement", 3.8, pausesShot}, {"truce", 3.7, truceShot}, {"calendar", 1.9, calendarShot}, {"commitments", 3.8, truceShot}, {"six_months", 3.8, calendarShot}, {"notpeace", 3.0, notpeaceShot}, {"chips", 3.9, chipsShot}, {"chips_equipment", 3.8, chipsShot}, {"technology_questions", 3.8, notpeaceShot}, {"stepback", 2.7, stepbackShot}, {"deadline", 3.8, calendarShot}, {"disputes_wait", 3.8, pauseShot}, {"pause", 5.0, pauseShot}});
   f.captions = {
 #include "captions.inc"
   };

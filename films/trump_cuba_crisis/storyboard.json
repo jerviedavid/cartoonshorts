@@ -1,0 +1,850 @@
+{
+  "story_id": "trump_cuba_crisis",
+  "scenes": [
+    {
+      "scene_id": "hook_map",
+      "scene": "1 Hook",
+      "environment_id": "environment.flat_caribbean_map",
+      "characters": [],
+      "props": [
+        "prop.flat_flags"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide_map",
+        "movement": "push_in"
+      },
+      "action": "Title lands; a dashed line measures Key West to Havana; Cuba turns red.",
+      "background": "Caribbean Sea, Florida and Cuba",
+      "foreground": "Title, pins, distance label",
+      "visual_emphasis": "TRUMP VS. CUBA / ABOUT 90 MILES",
+      "sfx": "impact on the title",
+      "music_cue": "tense pulse starts",
+      "depiction": "Map, simplified",
+      "transition": "hard_cut",
+      "start": 0.0,
+      "end": 3.467,
+      "narration": "Just ninety miles from Florida, a crisis is unfolding",
+      "subtitles": [
+        "Just ninety",
+        "miles from",
+        "Florida,",
+        "a crisis",
+        "is unfolding"
+      ]
+    },
+    {
+      "scene_id": "hook_faceoff",
+      "scene": "1 Hook",
+      "environment_id": "environment.flat_caribbean_map",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "slide_in_hips",
+          "expression": "stern",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.diaz_canel_2027",
+          "animation": "slide_in_hips",
+          "expression": "stern",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.flat_flags"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "medium_two",
+        "movement": "slow_push_in"
+      },
+      "action": "Both leaders slide in from opposite sides; a lightning seam and VS badge split the frame.",
+      "background": "Red and blue halves with the two flags",
+      "foreground": "Name plates",
+      "visual_emphasis": "VS",
+      "sfx": "whoosh",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 3.467,
+      "end": 5.6,
+      "narration": "that could change the Caribbean forever.",
+      "subtitles": [
+        "that could",
+        "change the",
+        "Caribbean",
+        "forever."
+      ]
+    },
+    {
+      "scene_id": "jets",
+      "scene": "2 The strikes",
+      "environment_id": "environment.flat_havana",
+      "characters": [],
+      "props": [
+        "prop.flat_military"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "drift"
+      },
+      "action": "Three jets cross the pre-dawn sky over Havana.",
+      "background": "Havana skyline, Capitolio, sea",
+      "foreground": "Jets and contrails",
+      "visual_emphasis": "BEFORE DAWN / MONDAY DEC. 28, 2026",
+      "sfx": "jet whoosh",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 5.6,
+      "end": 8.133,
+      "narration": "Before dawn on December 28th,",
+      "subtitles": [
+        "Before dawn",
+        "on December",
+        "28th,"
+      ]
+    },
+    {
+      "scene_id": "strike",
+      "scene": "2 The strikes",
+      "environment_id": "environment.flat_havana",
+      "characters": [],
+      "props": [
+        "prop.flat_military"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide_harbour",
+        "movement": "push_in_shake"
+      },
+      "action": "A missile falls on the shipyard; flash, shake, smoke.",
+      "background": "Harbour, cranes, patrol ship",
+      "foreground": "Malecon and palms",
+      "visual_emphasis": "U.S. STRIKES HIT HAVANA",
+      "sfx": "two impact booms",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "flash_cut",
+      "start": 8.133,
+      "end": 10.167,
+      "narration": "American jets struck Havana.",
+      "subtitles": [
+        "American jets",
+        "struck Havana."
+      ]
+    },
+    {
+      "scene_id": "podium",
+      "scene": "3 What each side says",
+      "environment_id": "environment.flat_washington",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point",
+          "expression": "stern",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.flat_flags",
+        "prop.flat_military",
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "slow_push_in"
+      },
+      "action": "Trump at a lectern; DRONES and MISSILES cards pop as the words are said.",
+      "background": "Press briefing room with flags",
+      "foreground": "Lectern and evidence cards",
+      "visual_emphasis": "PRESIDENT TRUMP'S CLAIM",
+      "sfx": "camera clicks",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 10.167,
+      "end": 13.6,
+      "narration": "President Trump says they hit a drone and missile program",
+      "subtitles": [
+        "President Trump",
+        "says",
+        "they hit",
+        "a drone",
+        "and missile",
+        "program"
+      ]
+    },
+    {
+      "scene_id": "claim",
+      "scene": "3 What each side says",
+      "environment_id": "environment.flat_caribbean_map",
+      "characters": [],
+      "props": [
+        "prop.flat_military"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "map",
+        "movement": "push_toward_florida"
+      },
+      "action": "A drone traces the claimed path toward Florida under a large question mark.",
+      "background": "Map",
+      "foreground": "Dashed path and drone",
+      "visual_emphasis": "SAID TO THREATEN THE U.S. / NO EVIDENCE MADE PUBLIC",
+      "sfx": "whoosh",
+      "music_cue": "pulse continues",
+      "depiction": "Illustration of a claim",
+      "transition": "hard_cut",
+      "start": 13.6,
+      "end": 15.333,
+      "narration": "threatening the United States.",
+      "subtitles": [
+        "threatening the",
+        "United States."
+      ]
+    },
+    {
+      "scene_id": "denial",
+      "scene": "3 What each side says",
+      "environment_id": "environment.flat_washington",
+      "characters": [
+        {
+          "asset_id": "character.diaz_canel_2027",
+          "animation": "head_shake_shrug",
+          "expression": "stern to angry",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.flat_flags",
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "slow_push_in"
+      },
+      "action": "Díaz-Canel shakes his head at a lectern; CUBA DENIES IT stamps down.",
+      "background": "Cuban flag",
+      "foreground": "Lectern and stamp",
+      "visual_emphasis": "CUBA DENIES IT / \"NO OFFENSIVE WEAPONS\"",
+      "sfx": "stamp thud",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 15.333,
+      "end": 17.333,
+      "narration": "Cuba denies it has offensive weapons,",
+      "subtitles": [
+        "Cuba denies",
+        "it has",
+        "offensive",
+        "weapons,"
+      ]
+    },
+    {
+      "scene_id": "crime",
+      "scene": "3 What each side says",
+      "environment_id": "environment.flat_havana",
+      "characters": [
+        {
+          "asset_id": "character.diaz_canel_2027",
+          "animation": "point",
+          "expression": "stern to angry",
+          "screen_position": "center"
+        }
+      ],
+      "props": [
+        "prop.flat_flags"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "close_medium",
+        "movement": "push_in"
+      },
+      "action": "Díaz-Canel speaks on a Havana street and points as the quote lands.",
+      "background": "Old Havana, palms, flag",
+      "foreground": "Name plate",
+      "visual_emphasis": "\"AN INTERNATIONAL CRIME\"",
+      "sfx": "none",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 17.333,
+      "end": 21.7,
+      "narration": "and President Díaz-Canel calls the attack an international crime.",
+      "subtitles": [
+        "and President",
+        "Díaz-Canel",
+        "calls the",
+        "attack an",
+        "international",
+        "crime."
+      ]
+    },
+    {
+      "scene_id": "embargo",
+      "scene": "4 The roots",
+      "environment_id": "environment.flat_havana",
+      "characters": [],
+      "props": [
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "street_wide",
+        "movement": "pull_back"
+      },
+      "action": "A classic car rolls up; a barrier drops; U.S. EMBARGO stamps; SINCE 1962 pops.",
+      "background": "Old Havana street",
+      "foreground": "Barrier",
+      "visual_emphasis": "SINCE 1962",
+      "sfx": "stamp thud",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 21.7,
+      "end": 25.567,
+      "narration": "The roots go deep: a US embargo since 1962,",
+      "subtitles": [
+        "The roots",
+        "go deep:",
+        "a US",
+        "embargo since",
+        "1962,"
+      ]
+    },
+    {
+      "scene_id": "oil",
+      "scene": "4 The roots",
+      "environment_id": "environment.flat_havana",
+      "characters": [],
+      "props": [
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "drift"
+      },
+      "action": "A tanker sails away while a fuel gauge drains to empty.",
+      "background": "Evening sea",
+      "foreground": "Oil barrels and gauge",
+      "visual_emphasis": "A SQUEEZE ON CUBA'S OIL",
+      "sfx": "ship horn",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 25.567,
+      "end": 28.033,
+      "narration": "and a year-long squeeze on Cuba's oil.",
+      "subtitles": [
+        "and a",
+        "year-long",
+        "squeeze on",
+        "Cuba's oil."
+      ]
+    },
+    {
+      "scene_id": "people",
+      "scene": "5 The people",
+      "environment_id": "environment.flat_havana",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "slide_out",
+          "expression": "stern",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.diaz_canel_2027",
+          "animation": "slide_out",
+          "expression": "stern",
+          "screen_position": "right"
+        },
+        {
+          "asset_id": "character.ivy",
+          "animation": "walk_slide",
+          "expression": "tired",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.leo",
+          "animation": "wave",
+          "expression": "content",
+          "screen_position": "center_left"
+        },
+        {
+          "asset_id": "character.gus",
+          "animation": "slump",
+          "expression": "sad",
+          "screen_position": "center_right"
+        },
+        {
+          "asset_id": "character.max",
+          "animation": "walk_slide",
+          "expression": "nervous",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide_group",
+        "movement": "pull_back"
+      },
+      "action": "The two presidents slide apart to reveal ordinary people on the street.",
+      "background": "Old Havana street",
+      "foreground": "Residents",
+      "visual_emphasis": "AND THE PEOPLE?",
+      "sfx": "whoosh",
+      "music_cue": "pulse softens",
+      "depiction": "Illustrative characters, not real individuals",
+      "transition": "wipe_by_characters",
+      "start": 28.033,
+      "end": 30.0,
+      "narration": "But look past the politicians.",
+      "subtitles": [
+        "But look",
+        "past the",
+        "politicians."
+      ]
+    },
+    {
+      "scene_id": "blackout",
+      "scene": "5 The people",
+      "environment_id": "environment.flat_interiors",
+      "characters": [
+        {
+          "asset_id": "character.ivy",
+          "animation": "look_up",
+          "expression": "content to sad",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.leo",
+          "animation": "look_up",
+          "expression": "content to nervous",
+          "screen_position": "right"
+        }
+      ],
+      "props": [
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "medium_room",
+        "movement": "push_in"
+      },
+      "action": "The lamp flickers out; a candle lights two faces.",
+      "background": "Room with a city window",
+      "foreground": "Table and candle",
+      "visual_emphasis": "FAMILIES IN THE DARK / SOME OUTAGES LASTED 30+ HOURS",
+      "sfx": "none",
+      "music_cue": "pulse continues",
+      "depiction": "Illustrative scene",
+      "transition": "hard_cut",
+      "start": 30.0,
+      "end": 32.533,
+      "narration": "Families were already enduring long blackouts,",
+      "subtitles": [
+        "Families were",
+        "already",
+        "enduring long",
+        "blackouts,"
+      ]
+    },
+    {
+      "scene_id": "pharmacy",
+      "scene": "5 The people",
+      "environment_id": "environment.flat_interiors",
+      "characters": [
+        {
+          "asset_id": "character.gus",
+          "animation": "lean_wait",
+          "expression": "nervous to sad",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.doctor_fern",
+          "animation": "head_shake",
+          "expression": "sad",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "medium",
+        "movement": "pull_back"
+      },
+      "action": "A pharmacist has nothing to give; the 76% figure counts up.",
+      "background": "Thinly stocked shelves",
+      "foreground": "Counter and figure card",
+      "visual_emphasis": "76% OF ESSENTIAL MEDICINES UNAVAILABLE",
+      "sfx": "paper flip",
+      "music_cue": "pulse continues",
+      "depiction": "Illustrative scene",
+      "transition": "hard_cut",
+      "start": 32.533,
+      "end": 35.6,
+      "narration": "and the UN says most essential medicines were missing.",
+      "subtitles": [
+        "and the",
+        "UN says",
+        "most essential",
+        "medicines were",
+        "missing."
+      ]
+    },
+    {
+      "scene_id": "blame",
+      "scene": "5 The people",
+      "environment_id": "environment.flat_havana",
+      "characters": [
+        {
+          "asset_id": "character.ivy",
+          "animation": "look_up",
+          "expression": "tired",
+          "screen_position": "bottom_left"
+        },
+        {
+          "asset_id": "character.leo",
+          "animation": "look_around",
+          "expression": "nervous",
+          "screen_position": "bottom_center"
+        },
+        {
+          "asset_id": "character.gus",
+          "animation": "look_up",
+          "expression": "sad",
+          "screen_position": "bottom_right"
+        }
+      ],
+      "props": [
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide_symbolic",
+        "movement": "slow_push_in"
+      },
+      "action": "Two weights drop into a balance: U.S. sanctions and the state-run economy.",
+      "background": "Rays on an evening sky",
+      "foreground": "Balance scale",
+      "visual_emphasis": "WHY IS LIFE SO HARD? / ANALYSTS POINT TO BOTH",
+      "sfx": "two metal clangs",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 35.6,
+      "end": 39.833,
+      "narration": "Analysts point to US sanctions — and to Cuba's state-run economy.",
+      "subtitles": [
+        "Analysts point",
+        "to US",
+        "sanctions",
+        "and to",
+        "Cuba's",
+        "state-run",
+        "economy."
+      ]
+    },
+    {
+      "scene_id": "severed",
+      "scene": "6 Ties cut",
+      "environment_id": "environment.flat_washington",
+      "characters": [],
+      "props": [
+        "prop.flat_flags",
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide_two_shores",
+        "movement": "pull_back"
+      },
+      "action": "The rope between Washington and Havana snaps; CUT BY CUBA stamps.",
+      "background": "Both capitals across the sea",
+      "foreground": "Rope and stamp",
+      "visual_emphasis": "DIPLOMATIC TIES / CUT BY CUBA",
+      "sfx": "metal snap, stamp",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 39.833,
+      "end": 44.067,
+      "narration": "After the strikes, Cuba cut its remaining diplomatic ties with Washington.",
+      "subtitles": [
+        "After the",
+        "strikes,",
+        "Cuba cut",
+        "its remaining",
+        "diplomatic ties",
+        "with",
+        "Washington."
+      ]
+    },
+    {
+      "scene_id": "capitol",
+      "scene": "7 The doubts",
+      "environment_id": "environment.flat_washington",
+      "characters": [],
+      "props": [
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide",
+        "movement": "push_in"
+      },
+      "action": "A document rises and a magnifier searches it; NONE SEEN stamps.",
+      "background": "US Capitol",
+      "foreground": "Document and magnifier",
+      "visual_emphasis": "IMMINENT THREAT? NONE SEEN",
+      "sfx": "paper flip, stamp",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 44.067,
+      "end": 47.7,
+      "narration": "Democratic intelligence leaders say they saw no imminent threat,",
+      "subtitles": [
+        "Democratic",
+        "intelligence",
+        "leaders say",
+        "they saw",
+        "no imminent",
+        "threat,"
+      ]
+    },
+    {
+      "scene_id": "cia",
+      "scene": "7 The doubts",
+      "environment_id": "environment.flat_caribbean_map",
+      "characters": [],
+      "props": [
+        "prop.flat_military"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "map",
+        "movement": "pull_back"
+      },
+      "action": "A range circle grows; a drone falls short of the mainland and a red X marks the gap.",
+      "background": "Map",
+      "foreground": "Range circle, drone, red X",
+      "visual_emphasis": "TWO U.S. OFFICIALS TOLD CBS / COULD NOT REACH THE MAINLAND",
+      "sfx": "whoosh, thud",
+      "music_cue": "pulse continues",
+      "depiction": "Illustration, not to scale",
+      "transition": "hard_cut",
+      "start": 47.7,
+      "end": 53.5,
+      "narration": "and officials told CBS the CIA doubted Cuban drones could even reach America.",
+      "subtitles": [
+        "and officials",
+        "told CBS",
+        "the CIA",
+        "doubted Cuban",
+        "drones could",
+        "even reach",
+        "America."
+      ]
+    },
+    {
+      "scene_id": "notdone",
+      "scene": "8 What next",
+      "environment_id": "environment.flat_washington",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "point_talk",
+          "expression": "stern",
+          "screen_position": "center"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "close_up",
+        "movement": "snap_push_in"
+      },
+      "action": "Trump points at the viewer and speaks the line.",
+      "background": "Red rays",
+      "foreground": "Quote plate",
+      "visual_emphasis": "\"WE'RE NOT FINISHED.\"",
+      "sfx": "impact",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 53.5,
+      "end": 55.433,
+      "narration": "Mr. Trump says, we're not finished.",
+      "subtitles": [
+        "Mr.",
+        "Trump says,",
+        "we're not",
+        "finished."
+      ]
+    },
+    {
+      "scene_id": "dialogue",
+      "scene": "8 What next",
+      "environment_id": "environment.flat_havana",
+      "characters": [
+        {
+          "asset_id": "character.diaz_canel_2027",
+          "animation": "open_hand",
+          "expression": "deadpan to content",
+          "screen_position": "left"
+        }
+      ],
+      "props": [
+        "prop.flat_objects"
+      ],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "medium_wide",
+        "movement": "pull_back"
+      },
+      "action": "An empty chair waits across a table; a dove flies in.",
+      "background": "Bright Havana bay",
+      "foreground": "Table, empty chair, dove",
+      "visual_emphasis": "\"RESPECTFUL, SERIOUS AND RESPONSIBLE DIALOGUE\"",
+      "sfx": "none",
+      "music_cue": "pulse continues",
+      "depiction": "Animated reconstruction",
+      "transition": "hard_cut",
+      "start": 55.433,
+      "end": 59.067,
+      "narration": "Havana says respectful dialogue is still possible.",
+      "subtitles": [
+        "Havana says",
+        "respectful",
+        "dialogue is",
+        "still possible."
+      ]
+    },
+    {
+      "scene_id": "edge",
+      "scene": "9 Ending",
+      "environment_id": "environment.flat_havana",
+      "characters": [
+        {
+          "asset_id": "character.trump_2026",
+          "animation": "teeter",
+          "expression": "stern to nervous",
+          "screen_position": "left"
+        },
+        {
+          "asset_id": "character.diaz_canel_2027",
+          "animation": "teeter",
+          "expression": "stern to nervous",
+          "screen_position": "right"
+        }
+      ],
+      "props": [],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "wide_symbolic",
+        "movement": "pull_back"
+      },
+      "action": "Both leaders wobble on two cliff edges over a storm sea; lightning.",
+      "background": "Storm sky and sea",
+      "foreground": "Cliffs and falling stones",
+      "visual_emphasis": "ONE STEP FROM THE EDGE",
+      "sfx": "impact on lightning",
+      "music_cue": "pulse continues",
+      "depiction": "Symbolic",
+      "transition": "hard_cut",
+      "start": 59.067,
+      "end": 61.733,
+      "narration": "Because when two countries stand this close to the edge,",
+      "subtitles": [
+        "Because when",
+        "two countries",
+        "stand this",
+        "close to",
+        "the edge,"
+      ]
+    },
+    {
+      "scene_id": "borders",
+      "scene": "9 Ending",
+      "environment_id": "environment.flat_caribbean_map",
+      "characters": [],
+      "props": [],
+      "effects": [
+        "effect.stage2d"
+      ],
+      "camera": {
+        "shot": "map",
+        "movement": "pull_back_from_havana"
+      },
+      "action": "Rings spread from Havana; pins light up across the region.",
+      "background": "Caribbean map",
+      "foreground": "Rings, pins, closing question",
+      "visual_emphasis": "WHAT HAPPENS NEXT?",
+      "sfx": "whoosh",
+      "music_cue": "pulse fades out",
+      "depiction": "Symbolic",
+      "transition": "end",
+      "start": 61.733,
+      "end": 65.667,
+      "narration": "the consequences never stop at their borders.",
+      "subtitles": [
+        "the",
+        "consequences",
+        "never stop",
+        "at their",
+        "borders."
+      ]
+    }
+  ],
+  "duration": 65.667
+}

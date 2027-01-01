@@ -2,9 +2,10 @@
  "id": "trump_xi_trade_war",
  "title": "TRUMP vs. XI: The Trade War That Held the World Hostage",
  "logline": "Tariffs against rare earths: how the US-China trade fight escalated, and why the December 2026 extension is a pause, not a peace.",
+ "length": [120, 150],
  "voice": {
   "exaggeration": 0.5,
-  "tempo": 1.06,
+  "tempo": 0.88,
   "gap": 0.2,
   "tail": 1.9
  },
@@ -34,6 +35,19 @@
    ]
   },
   {
+   "id": "leverage_context",
+   "shots": [
+    {
+     "shot": "leverage",
+     "say": "Here, tariffs and critical minerals become two kinds of leverage."
+    },
+    {
+     "shot": "terms_of_trade",
+     "say": "The contest was about more than a shipment: who could shape the terms of trade?"
+    }
+   ]
+  },
+  {
    "id": "escalate",
    "shots": [
     {
@@ -43,6 +57,19 @@
     {
      "shot": "tariff",
      "say": "Washington hit Chinese goods with tariffs."
+    }
+   ]
+  },
+  {
+   "id": "trade_context",
+   "shots": [
+    {
+     "shot": "routes",
+     "say": "Trade routes connect suppliers, ports and makers across distant borders."
+    },
+    {
+     "shot": "chain",
+     "say": "Pressure in one place can travel through the larger chain."
     }
    ]
   },
@@ -64,23 +91,49 @@
    ]
   },
   {
+   "id": "minerals_context",
+   "shots": [
+    {
+     "shot": "controls",
+     "say": "Tighter controls did not mean every export stopped."
+    },
+    {
+     "shot": "materials",
+     "say": "But they placed new uncertainty around materials used far beyond the mine."
+    }
+   ]
+  },
+  {
    "id": "impact",
    "shots": [
     {
      "shot": "map",
-     "say": "The pressure reached far beyond two capitals."
+     "say": "The pressure reached far beyond"
     },
     {
      "shot": "factory",
-     "say": "Factories,"
+     "say": "two capitals. Factories,"
     },
     {
      "shot": "farm",
-     "say": "farmers, and"
+     "say": "farmers, and global supply"
     },
     {
      "shot": "port",
-     "say": "global supply chains were caught in the crossfire."
+     "say": "chains were caught in the crossfire."
+    }
+   ]
+  },
+  {
+   "id": "supply_context",
+   "shots": [
+    {
+     "shot": "different_links",
+     "say": "Factories, farmers and shippers occupy different links."
+    },
+    {
+     "shot": "exposure",
+     "say": "Their exposure was not identical; each depends on trade moving predictably."
     }
    ]
   },
@@ -97,11 +150,24 @@
     },
     {
      "shot": "channels",
-     "say": "reopened channels,"
+     "say": "reopened channels, and"
     },
     {
      "shot": "damage",
-     "say": "and tried to stop the economic damage."
+     "say": "tried to stop the economic damage."
+    }
+   ]
+  },
+  {
+   "id": "pause_context",
+   "shots": [
+    {
+     "shot": "channels_open",
+     "say": "Meetings offered a way to keep channels open"
+    },
+    {
+     "shot": "pause_not_settlement",
+     "say": "and limit immediate damage. A pause can ease pressure without resolving its causes."
     }
    ]
   },
@@ -119,6 +185,19 @@
    ]
   },
   {
+   "id": "commitment_context",
+   "shots": [
+    {
+     "shot": "commitments",
+     "say": "The extension kept existing tariff arrangements and critical-mineral commitments in place."
+    },
+    {
+     "shot": "six_months",
+     "say": "Six months created time, not a final settlement."
+    }
+   ]
+  },
+  {
    "id": "limits",
    "shots": [
     {
@@ -128,6 +207,32 @@
     {
      "shot": "chips",
      "say": "Disputes over advanced chips and technology controls remained."
+    }
+   ]
+  },
+  {
+   "id": "tech_context",
+   "shots": [
+    {
+     "shot": "chips_equipment",
+     "say": "Advanced AI chips and the equipment used to make semiconductors remained disputed."
+    },
+    {
+     "shot": "technology_questions",
+     "say": "One truce could not settle every technology question."
+    }
+   ]
+  },
+  {
+   "id": "ending_context",
+   "shots": [
+    {
+     "shot": "deadline",
+     "say": "A pause has a date on the calendar;"
+    },
+    {
+     "shot": "disputes_wait",
+     "say": "a solution would have to answer the disputes still waiting beyond it."
     }
    ]
   },
@@ -325,7 +430,7 @@
  "notes": [
   "Shots marked \"Animated reconstruction\" in storyboard.json carry that label on screen. They stand for the meetings in general and do not copy a photographed event. The leaders never speak; there are no quotes.",
   "Facts come from the brief and are listed in research.md. As instructed, no research was done, so they were not checked against the sources during production.",
-  "Narration wording is unchanged. Speech only: Xi, 2025, 2026, 2027 and 10 are respelled for the voice model (story.json, \"pronounce\"); captions show the original text without the dashes.",
+ "The original narration is preserved verbatim and in order. Additional narration extends the runtime using only the supplied factual background; no web research was done. Speech only: Xi, 2025, 2026, 2027 and 10 are respelled for the voice model (story.json, \"pronounce\"); captions show the original text without the dashes.",
   "The world map colours no countries and draws no borders."
  ]
 }
