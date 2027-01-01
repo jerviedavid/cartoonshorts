@@ -28,9 +28,33 @@ py .github\skills\cartoon-shorts\scripts\short.py preview films\my_film.cpp --vo
 ```
 
 The generated WAV is saved beside the text file. You can set a different
-reference with `--reference` or a different output with `--output`. The voice
-reference and Chatterbox environment are local-only and excluded from Git.
+reference with `--reference` or a different output with `--output`. The
+`assets/narration_voice/` directory and Chatterbox environment are excluded from Git.
 Use a recording only when you have permission to clone that speaker's voice.
+
+### Experimental Filipino fine-tuning
+
+The local Filipino LoRA workflow uses the installed `chatterbox-tts` model and
+the `ms` language tag as an approximation; Filipino is not a natively supported
+language. The preparation step downloads the Filipino FLEURS training shard
+(CC BY 4.0), keeps 1.5–15 second clips, and writes 24 kHz mono WAVs and metadata
+to `data/fil_ph/`. Training and inference use cached weights locally.
+
+From the workspace root, with the local Chatterbox environment prepared:
+
+```powershell
+.\chatterbox-env\Scripts\python.exe .\prepare_filipino_data.py
+.\chatterbox-env\Scripts\python.exe .\training\train_filipino.py --steps 5 --save-every 5 --output .\chatterbox-finetuning-multilingual\checkpoints_dry_run
+.\chatterbox-env\Scripts\python.exe .\training\train_filipino.py --steps 2000 --save-every 500 --output .\chatterbox-finetuning-multilingual\checkpoints_filipino
+.\chatterbox-env\Scripts\python.exe .\training\merge_filipino.py .\chatterbox-finetuning-multilingual\checkpoints_filipino\checkpoint-2000
+.\chatterbox-env\Scripts\python.exe .\test_filipino_tts.py C:\path\to\authorized-reference.wav --output .\taglish_test.wav
+```
+
+Omit the reference argument to use the model's built-in voice. The trainer
+refuses to overwrite a nonempty output directory and logs training loss at each
+step and held-out loss at checkpoints. The held-out check uses up to ten clips;
+it does not establish speech quality or rule out overfitting. The cloned trainer
+repository and model/data files are local artifacts, not part of this repository.
 
 ## Narrated stories and the asset library
 
